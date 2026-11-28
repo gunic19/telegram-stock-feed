@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-28T14:31:59.851280+00:00",
+  "updated_at": "2026-11-28T15:24:10.248867+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-27T21:31:37.830029+00:00",
@@ -9694,10 +9694,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137552,
+      "newest_id": 137554,
       "gap_detected": false,
-      "checked_at": "2026-11-28T14:31:59.851280+00:00",
-      "last_success": "2026-11-28T14:31:59.851280+00:00"
+      "checked_at": "2026-11-28T15:24:10.248867+00:00",
+      "last_success": "2026-11-28T15:24:10.248867+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9705,8 +9705,8 @@
       "pages": 1,
       "newest_id": 18570,
       "gap_detected": false,
-      "checked_at": "2026-11-28T14:31:59.851280+00:00",
-      "last_success": "2026-11-28T14:31:59.851280+00:00"
+      "checked_at": "2026-11-28T15:24:10.248867+00:00",
+      "last_success": "2026-11-28T15:24:10.248867+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9714,17 +9714,17 @@
       "pages": 1,
       "newest_id": 44621,
       "gap_detected": false,
-      "checked_at": "2026-11-28T14:31:59.851280+00:00",
-      "last_success": "2026-11-28T14:31:59.851280+00:00"
+      "checked_at": "2026-11-28T15:24:10.248867+00:00",
+      "last_success": "2026-11-28T15:24:10.248867+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113287,
+      "newest_id": 113289,
       "gap_detected": false,
-      "checked_at": "2026-11-28T14:31:59.851280+00:00",
-      "last_success": "2026-11-28T14:31:59.851280+00:00"
+      "checked_at": "2026-11-28T15:24:10.248867+00:00",
+      "last_success": "2026-11-28T15:24:10.248867+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 155456,
       "gap_detected": false,
-      "checked_at": "2026-11-28T14:31:59.851280+00:00",
-      "last_success": "2026-11-28T14:31:59.851280+00:00"
+      "checked_at": "2026-11-28T15:24:10.248867+00:00",
+      "last_success": "2026-11-28T15:24:10.248867+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 65031,
       "gap_detected": false,
-      "checked_at": "2026-11-28T14:31:59.851280+00:00",
-      "last_success": "2026-11-28T14:31:59.851280+00:00"
+      "checked_at": "2026-11-28T15:24:10.248867+00:00",
+      "last_success": "2026-11-28T15:24:10.248867+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 13723,
       "gap_detected": false,
-      "checked_at": "2026-11-28T14:31:59.851280+00:00",
-      "last_success": "2026-11-28T14:31:59.851280+00:00"
+      "checked_at": "2026-11-28T15:24:10.248867+00:00",
+      "last_success": "2026-11-28T15:24:10.248867+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9759,22 +9759,66 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-11-28T14:31:59.851280+00:00",
+      "checked_at": "2026-11-28T15:24:10.248867+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-11-28",
-    "requests_today": 1,
+    "requests_today": 2,
     "cooldown_until": null,
-    "last_success": "2026-11-28T06:01:53.242839+00:00",
-    "last_attempt": "2026-11-28T06:01:53.242839+00:00",
+    "last_success": "2026-11-28T15:24:10.248867+00:00",
+    "last_attempt": "2026-11-28T15:24:10.248867+00:00",
     "last_error": null,
     "pending": 0,
-    "status": "idle",
-    "message": "No text shortlisted for AI."
+    "status": "ok",
+    "message": "AI processed 1/1 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 113289,
+      "posted_at": "2026-11-28T14:43:05+00:00",
+      "excerpt": "With the End of NOVEMBER SERIES 2026 Below is the Report Card Total Calls Advised 27 (includes Future / Options / Cash - includes theme stocks) Target Hit 💚 🎯 23 Stop Loss Triggered / loss Booked 💔 😢 4 Gurupurima Theme 1 🎯 🏹 Accuracy Percentage 85%",
+      "has_media": false,
+      "version": "81d7cc4f7305ec0f",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-11-28T15:24:10.248867+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-28T15:24:10.248867+00:00"
+      }
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137554,
+      "posted_at": "2026-11-28T14:36:27+00:00",
+      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 3 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "af4ac1bdd6576dba",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-28T15:24:10.248867+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113288,
+      "posted_at": "2026-11-28T14:35:08+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-11-28T15:24:10.248867+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65031,
@@ -33516,50 +33560,6 @@
       "category": "review",
       "reason": "Media or no readable text; open the original post.",
       "observed_at": "2026-11-16T13:13:24.473123+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13586,
-      "posted_at": "2026-11-12T12:37:36+00:00",
-      "excerpt": "Clean Max Enviro Energy Solutions Ltd – MOU SIGNED FOR CLEAN ENERGY COMPLEX Company signs MoU with Andhra Pradesh to invest in an integrated clean energy complex: - Investment amount of ₹50,000 Cr - Project to power a 2 GW Compute Factory - Focus on integrated clean energy complex development",
-      "has_media": false,
-      "version": "60c68e010bc3c42a",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13585,
-      "posted_at": "2026-11-12T11:02:58+00:00",
-      "excerpt": "🛑",
-      "has_media": true,
-      "version": "28de1a7fdc7b250c",
-      "category": "review",
-      "reason": "Media attached; image contents not read. Open original.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13584,
-      "posted_at": "2026-11-12T09:39:44+00:00",
-      "excerpt": "DLF Good contraction Trade ban sakta hai 4% SL - 8-10% TP ke sath",
-      "has_media": true,
-      "version": "5429e4eeba6d2290",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "DLF",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-17T01:41:01.210885+00:00"
-      }
     }
   ]
 }
