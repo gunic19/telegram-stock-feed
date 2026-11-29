@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T14:08:10.063745+00:00",
+  "updated_at": "2026-11-29T15:06:18.793370+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-28T22:21:32.962352+00:00",
@@ -9694,10 +9694,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137573,
+      "newest_id": 137577,
       "gap_detected": false,
-      "checked_at": "2026-11-29T14:08:10.063745+00:00",
-      "last_success": "2026-11-29T14:08:10.063745+00:00"
+      "checked_at": "2026-11-29T15:06:18.793370+00:00",
+      "last_success": "2026-11-29T15:06:18.793370+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9705,8 +9705,8 @@
       "pages": 1,
       "newest_id": 18570,
       "gap_detected": false,
-      "checked_at": "2026-11-29T14:08:10.063745+00:00",
-      "last_success": "2026-11-29T14:08:10.063745+00:00"
+      "checked_at": "2026-11-29T15:06:18.793370+00:00",
+      "last_success": "2026-11-29T15:06:18.793370+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9714,17 +9714,17 @@
       "pages": 1,
       "newest_id": 44622,
       "gap_detected": false,
-      "checked_at": "2026-11-29T14:08:10.063745+00:00",
-      "last_success": "2026-11-29T14:08:10.063745+00:00"
+      "checked_at": "2026-11-29T15:06:18.793370+00:00",
+      "last_success": "2026-11-29T15:06:18.793370+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113291,
+      "newest_id": 113294,
       "gap_detected": false,
-      "checked_at": "2026-11-29T14:08:10.063745+00:00",
-      "last_success": "2026-11-29T14:08:10.063745+00:00"
+      "checked_at": "2026-11-29T15:06:18.793370+00:00",
+      "last_success": "2026-11-29T15:06:18.793370+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 155456,
       "gap_detected": false,
-      "checked_at": "2026-11-29T14:08:10.063745+00:00",
-      "last_success": "2026-11-29T14:08:10.063745+00:00"
+      "checked_at": "2026-11-29T15:06:18.793370+00:00",
+      "last_success": "2026-11-29T15:06:18.793370+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 65046,
       "gap_detected": false,
-      "checked_at": "2026-11-29T14:08:10.063745+00:00",
-      "last_success": "2026-11-29T14:08:10.063745+00:00"
+      "checked_at": "2026-11-29T15:06:18.793370+00:00",
+      "last_success": "2026-11-29T15:06:18.793370+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 13723,
       "gap_detected": false,
-      "checked_at": "2026-11-29T14:08:10.063745+00:00",
-      "last_success": "2026-11-29T14:08:10.063745+00:00"
+      "checked_at": "2026-11-29T15:06:18.793370+00:00",
+      "last_success": "2026-11-29T15:06:18.793370+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9759,7 +9759,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-11-29T14:08:10.063745+00:00",
+      "checked_at": "2026-11-29T15:06:18.793370+00:00",
       "last_success": null
     }
   },
@@ -9775,6 +9775,61 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 113294,
+      "posted_at": "2026-11-29T14:49:22+00:00",
+      "excerpt": "Met one big bull 🐂 of bullion... A dip towards $ 3400 likely before upward moves in Gold And dip towards $ 33 in silver 🥈 also Let's see how his analysis works out",
+      "has_media": false,
+      "version": "7bb84e5b208ee504",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T15:06:18.793370+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137577,
+      "posted_at": "2026-11-29T14:48:45+00:00",
+      "excerpt": "🚀 THE WEALTH ON AUTOPILOT 2.0 – EXCLUSIVE SESSION (for the 1st time it's open for all earlier this was accessible for StockPro's Course Members only) 💸 A Special Pre-Launch Event for StockPro Members & Their Families! 📅 Tuesday, 1st December 2026 ⏰ 7:00…",
+      "has_media": false,
+      "version": "e9f75d1ae71c73d2",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T15:06:18.793370+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137576,
+      "posted_at": "2026-11-29T14:48:39+00:00",
+      "excerpt": "🚀 THE WEALTH ON AUTOPILOT 2.0 – EXCLUSIVE SESSION (for the 1st time it's open for all earlier this was accessible for StockPro's Course Members only) 💸 A Special Pre-Launch Event for StockPro Members & Their Families! 📅 Tuesday, 1st December 2026 ⏰ 7:00 PM – 8:30 PM 🎟 Only 500 Seats Available 💰 Entry Fee: Just ₹49! Discover an algorithm-based approach to systematic trading, understand how automation works, and explore a new way of analysing market opportunities. The Algo follows a low-frequency approach, placing approximately 4 trades per month, helping keep brokerage costs relatively low; past performance claims of 12–14% over last four weeks should be independently verified and appropriate",
+      "has_media": false,
+      "version": "00e7aa769219f0c4",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T15:06:18.793370+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113293,
+      "posted_at": "2026-11-29T14:40:18+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-11-29T15:06:18.793370+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113292,
+      "posted_at": "2026-11-29T14:22:07+00:00",
+      "excerpt": "Key Events This Week: 1. November ISM Manufacturing PMI data - Tuesday 2. October JOLTS Job Openings data - Tuesday 3. Jensen Huang Faces Closed-Door Questioning by US House - Tuesday 4. November ADP Nonfarm Employment Change data - Wednesday 5. November ISM Non-Manufacturing PMI data - Thursday 6. Jensen Huang Publicly Testifies Before Senate Banking Committee - Thursday 7. November Jobs Report - Friday A highly eventful week is ahead of us",
+      "has_media": false,
+      "version": "fd03d7cc610b5a45",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T15:06:18.793370+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65046,
@@ -33389,105 +33444,6 @@
         "stop_loss": null,
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-16T23:25:19.872264+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44486,
-      "posted_at": "2026-11-16T02:55:17+00:00",
-      "excerpt": "📊 FII & DII CASH ACTIVITY 📅 13 NOV 2026 🔵 FII ACTIVITY 🟢 Buy: ₹18,340 Cr 🔴 Sell: ₹12,603 Cr ✅ Net Buying: +₹5,737 Cr 🟠 DII ACTIVITY 🟢 Buy: ₹11,746 Cr 🔴 Sell: ₹14,000 Cr ❌ Net Selling: -₹2,254 Cr ━━━━━━━━━━━━━━━━━━ 📌 MARKET INSIGHT FIIs ने strong buying दिखाई जबकि DIIs net sellers रहे. 💰 Combined Institutional Net Buying: +₹3,483 Cr FII buying ने overall institutional flows को positive बनाए रखा.",
-      "has_media": false,
-      "version": "e29877659bc0ea0e",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T23:25:19.872264+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13597,
-      "posted_at": "2026-11-16T02:54:29+00:00",
-      "excerpt": "ADANI GROUP – JEFFERIES Buy on all six covered companies: Adani Enterprises: TP ₹3,830 Adani Ports: TP ₹2,180 Adani Power: TP ₹240 Adani Green Energy: TP ₹1,695 Adani Energy Solutions: TP ₹1,980 Ambuja Cements: TP ₹475 Expects 23% EBITDA and EPS CAGR over FY26–29. Plans approximately US$51 billion capex over FY27–29. Nearly 60% of planned capex directed towards power utilities. Key risks: High leverage, execution-intensive capex and interconnected group exposures.",
-      "has_media": false,
-      "version": "a55b3c3ef387dfa6",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "ADANI GROUP",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T23:25:19.872264+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13596,
-      "posted_at": "2026-11-16T02:53:17+00:00",
-      "excerpt": "Stocks Watchlist POSITIVE Textile Stocks- India, US agree on preferential market access for Indian goods Pricol- Warburg Pincus to acquire promoters stake in the demerged DICVS business Karnataka Bank- B.S Sankaranarayanan appointed as MD, CEO JSW Infra- Port Capacity expected to grow to 400 MTPA by 2030 Bharat Electronics-Rs 619cr order win Meesho-Fidelity, GIC buyers in block Westlife Foodworld, RK Forgings, Star Cement -Promoter buying Texmaco Rail-Rs 363cr order win Hindalco-Arm Novelis to sell China Units For $265 Mn Alembic Pharma-USFDA nod for skin cancer drug NEGATIVE VA Tech Wabag-$272mn order cancelled from Saudi Arabia Zydus Life-4 observations from USFDA at UK unit",
-      "has_media": false,
-      "version": "a63fe88bf0ab1e3b",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-17T00:19:27.584773+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13594,
-      "posted_at": "2026-11-16T02:52:44+00:00",
-      "excerpt": "💐 GOOD MORNING 😊 🙏 🌄",
-      "has_media": false,
-      "version": "f064367430620c51",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13595,
-      "posted_at": "2026-11-16T02:52:44+00:00",
-      "excerpt": "SEBI SOCIAL MEDIA MANDATE & MANDATORY DISCLAIMER AS REQUIRED BY SEBI KIND ATTENTION OF ALL MEMBERS Disclaimer from Admins as per SEBI norms: Equity Investment are subject to 100% market risks. Refer your financial consultant advice before Investing. This group/channel is only for Educational and Learning, Knowledge Purposes. Admins have no responsibility for your intended decision & financial losses. Keep calculated & always analyzed your cash position and risk bearing capacity before following msg of our group postings. Stock market investments are VERY RISKY and being part of this group, you agree that you understand the Market risks involved. Profits and Losses are part of Share market. K",
-      "has_media": false,
-      "version": "10b65f956b8430d8",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-17T00:19:27.584773+00:00"
       }
     }
   ]
