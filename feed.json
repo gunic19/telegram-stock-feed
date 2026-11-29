@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T15:06:18.793370+00:00",
+  "updated_at": "2026-11-29T15:52:23.770333+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-28T22:21:32.962352+00:00",
@@ -9696,8 +9696,8 @@
       "pages": 1,
       "newest_id": 137577,
       "gap_detected": false,
-      "checked_at": "2026-11-29T15:06:18.793370+00:00",
-      "last_success": "2026-11-29T15:06:18.793370+00:00"
+      "checked_at": "2026-11-29T15:52:23.770333+00:00",
+      "last_success": "2026-11-29T15:52:23.770333+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9705,8 +9705,8 @@
       "pages": 1,
       "newest_id": 18570,
       "gap_detected": false,
-      "checked_at": "2026-11-29T15:06:18.793370+00:00",
-      "last_success": "2026-11-29T15:06:18.793370+00:00"
+      "checked_at": "2026-11-29T15:52:23.770333+00:00",
+      "last_success": "2026-11-29T15:52:23.770333+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9714,8 +9714,8 @@
       "pages": 1,
       "newest_id": 44622,
       "gap_detected": false,
-      "checked_at": "2026-11-29T15:06:18.793370+00:00",
-      "last_success": "2026-11-29T15:06:18.793370+00:00"
+      "checked_at": "2026-11-29T15:52:23.770333+00:00",
+      "last_success": "2026-11-29T15:52:23.770333+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9723,8 +9723,8 @@
       "pages": 1,
       "newest_id": 113294,
       "gap_detected": false,
-      "checked_at": "2026-11-29T15:06:18.793370+00:00",
-      "last_success": "2026-11-29T15:06:18.793370+00:00"
+      "checked_at": "2026-11-29T15:52:23.770333+00:00",
+      "last_success": "2026-11-29T15:52:23.770333+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9732,17 +9732,17 @@
       "pages": 1,
       "newest_id": 155456,
       "gap_detected": false,
-      "checked_at": "2026-11-29T15:06:18.793370+00:00",
-      "last_success": "2026-11-29T15:06:18.793370+00:00"
+      "checked_at": "2026-11-29T15:52:23.770333+00:00",
+      "last_success": "2026-11-29T15:52:23.770333+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65046,
+      "newest_id": 65051,
       "gap_detected": false,
-      "checked_at": "2026-11-29T15:06:18.793370+00:00",
-      "last_success": "2026-11-29T15:06:18.793370+00:00"
+      "checked_at": "2026-11-29T15:52:23.770333+00:00",
+      "last_success": "2026-11-29T15:52:23.770333+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 13723,
       "gap_detected": false,
-      "checked_at": "2026-11-29T15:06:18.793370+00:00",
-      "last_success": "2026-11-29T15:06:18.793370+00:00"
+      "checked_at": "2026-11-29T15:52:23.770333+00:00",
+      "last_success": "2026-11-29T15:52:23.770333+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9759,7 +9759,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-11-29T15:06:18.793370+00:00",
+      "checked_at": "2026-11-29T15:52:23.770333+00:00",
       "last_success": null
     }
   },
@@ -9775,6 +9775,50 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65051,
+      "posted_at": "2026-11-29T15:49:26+00:00",
+      "excerpt": "Capital gain tax can be reduced in budget FY28 : Indian express Let's see",
+      "has_media": true,
+      "version": "beb6c976c70f9452",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T15:52:23.770333+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65050,
+      "posted_at": "2026-11-29T15:37:23+00:00",
+      "excerpt": "🚨 India will release GDP data for Q2 FY27 (July–Sep) tomorrow. Economists expect real GDP growth of around 7.5-7.7% for Q2 FY27 (July-Sep), slightly below Q1's 7.8%.",
+      "has_media": false,
+      "version": "5dfee62107c5be90",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T15:52:23.770333+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65049,
+      "posted_at": "2026-11-29T15:28:25+00:00",
+      "excerpt": "Defence sector is picking momentum",
+      "has_media": true,
+      "version": "07eaa646e4f5ac2b",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T15:52:23.770333+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65048,
+      "posted_at": "2026-11-29T15:12:06+00:00",
+      "excerpt": "Railway stocks are again trying to pick momentum 👀",
+      "has_media": true,
+      "version": "be7624c3770cc25b",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T15:52:23.770333+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113294,
@@ -33351,94 +33395,6 @@
         "kind": "watch",
         "side": "NONE",
         "stock_text": "Chaman Lal Setia",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T23:25:19.872264+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44490,
-      "posted_at": "2026-11-16T03:09:46+00:00",
-      "excerpt": "🌍 PRE MARKET UPDATE 📅 16 NOV 2026 🚀 GIFT NIFTY Trading 95 points higher at 25,261 संकेत दे रहा है कि घरेलू बाजार की शुरुआत मजबूत हो सकती है. 🌏 GLOBAL CUES 🔻 Asian markets में कमजोरी 🔻 Nikkei down 0.6% 🔻 KOSPI down 0.2% 🇺🇸 US MARKET Nasdaq falls 0.9% जबकि Dow Jones में marginal gain रहा. 📊 FII DII ACTIVITY 🟢 FIIs: Net Buyers ₹5,736 Cr 🔴 DIIs: Net Sellers ₹2,253 Cr 👀 KEY TRIGGERS 🔸 Nvidia earnings पर नजर 🔸 US Fed meeting minutes Wednesday को आएंगे 🔸 Brent Crude near $95.69 📌 MARKET OUTLOOK Global uncertainty के बावजूद GIFT Nifty positive संकेत दे रहा है. आज market opening और global cues पर खास नजर रहेगी. Source: Moneycontrol | 16 Nov 2026",
-      "has_media": false,
-      "version": "ff059c27df4cf555",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T23:25:19.872264+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44489,
-      "posted_at": "2026-11-16T03:05:12+00:00",
-      "excerpt": "💰 BULK & BLOCK DEALS 📅 16 NOV 2026 🔹 MEESHO SoftBank sells 1.65% stake worth ₹1,885.17 Cr at ₹246.75 per share. 🔹 IIFL CAPITAL SERVICES Alpha Alternatives, Neo Group and Arvesta Financial collectively sell 1.69% stake worth ₹224.12 Cr. 🔹 RALLIS INDIA ASK Investment Managers sells 0.65% stake worth ₹24.23 Cr at ₹189.42 per share. ━━━━━━━━━━━━━━━━━━ 📅 CORPORATE ACTIONS 🔸 Ex-Dividend: ASM Technologies Cochin Shipyard Indag Rubber Shipping Corporation of India 🔸 Stock Split: BN Agrochem Source: Moneycontrol | 16 Nov 2026",
-      "has_media": false,
-      "version": "ec55fcbe29d9983b",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "MEESHO",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T23:25:19.872264+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44488,
-      "posted_at": "2026-11-16T02:59:57+00:00",
-      "excerpt": "📈 STOCKS TO FOCUS TODAY 📅 16 NOV 2026 🔹 HINDALCO Novelis agrees to sell its China business units for approximately $265 million. 🔹 REDINGTON Enters distribution partnership with Spanish company Salicru for Middle East and Africa markets. 🔹 FUSION CX Agrees to acquire three Germany-based companies marking its entry into the German market. 👀 इन stocks में corporate developments के चलते आज action देखने को मिल सकता है. Source: Moneycontrol | 16 Nov 2026",
-      "has_media": false,
-      "version": "e563a305a786eb61",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "HINDALCO",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T23:25:19.872264+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44487,
-      "posted_at": "2026-11-16T02:57:08+00:00",
-      "excerpt": "📊 QUARTERLY RESULTS | 16 NOV 2026 🔹 Godrej Industries: Profit jumps 130.8% to ₹559.6 Cr 🔹 Deepak Fertilisers: Profit surges 84% to ₹393.8 Cr 🔹 Hero Motors: Profit rises 65.1% to ₹18.2 Cr 🔹 Tata Motors PV: Reports ₹5,531 Cr loss against previous year profit 🔹 Zaggle Prepaid: Profit declines 30.1% to ₹24.5 Cr despite 34.2% revenue growth 📌 Other Results: Eicher Motors | Ashok Leyland | ABB India | Zetwerk | Inox Green Source: Moneycontrol | 16 Nov 2026",
-      "has_media": false,
-      "version": "76ce940a4150dd7a",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "Godrej Industries",
         "entry_as_posted": null,
         "first_target": null,
         "stop_loss": null,
