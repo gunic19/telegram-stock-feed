@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T07:59:45.494221+00:00",
+  "updated_at": "2026-11-29T08:54:12.930579+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-28T22:21:32.962352+00:00",
@@ -9694,10 +9694,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137565,
+      "newest_id": 137567,
       "gap_detected": false,
-      "checked_at": "2026-11-29T07:59:45.494221+00:00",
-      "last_success": "2026-11-29T07:59:45.494221+00:00"
+      "checked_at": "2026-11-29T08:54:12.930579+00:00",
+      "last_success": "2026-11-29T08:54:12.930579+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9705,8 +9705,8 @@
       "pages": 1,
       "newest_id": 18570,
       "gap_detected": false,
-      "checked_at": "2026-11-29T07:59:45.494221+00:00",
-      "last_success": "2026-11-29T07:59:45.494221+00:00"
+      "checked_at": "2026-11-29T08:54:12.930579+00:00",
+      "last_success": "2026-11-29T08:54:12.930579+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9714,8 +9714,8 @@
       "pages": 1,
       "newest_id": 44622,
       "gap_detected": false,
-      "checked_at": "2026-11-29T07:59:45.494221+00:00",
-      "last_success": "2026-11-29T07:59:45.494221+00:00"
+      "checked_at": "2026-11-29T08:54:12.930579+00:00",
+      "last_success": "2026-11-29T08:54:12.930579+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9723,8 +9723,8 @@
       "pages": 1,
       "newest_id": 113291,
       "gap_detected": false,
-      "checked_at": "2026-11-29T07:59:45.494221+00:00",
-      "last_success": "2026-11-29T07:59:45.494221+00:00"
+      "checked_at": "2026-11-29T08:54:12.930579+00:00",
+      "last_success": "2026-11-29T08:54:12.930579+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 155456,
       "gap_detected": false,
-      "checked_at": "2026-11-29T07:59:45.494221+00:00",
-      "last_success": "2026-11-29T07:59:45.494221+00:00"
+      "checked_at": "2026-11-29T08:54:12.930579+00:00",
+      "last_success": "2026-11-29T08:54:12.930579+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 65036,
       "gap_detected": false,
-      "checked_at": "2026-11-29T07:59:45.494221+00:00",
-      "last_success": "2026-11-29T07:59:45.494221+00:00"
+      "checked_at": "2026-11-29T08:54:12.930579+00:00",
+      "last_success": "2026-11-29T08:54:12.930579+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 13723,
       "gap_detected": false,
-      "checked_at": "2026-11-29T07:59:45.494221+00:00",
-      "last_success": "2026-11-29T07:59:45.494221+00:00"
+      "checked_at": "2026-11-29T08:54:12.930579+00:00",
+      "last_success": "2026-11-29T08:54:12.930579+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9759,7 +9759,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-11-29T07:59:45.494221+00:00",
+      "checked_at": "2026-11-29T08:54:12.930579+00:00",
       "last_success": null
     }
   },
@@ -9775,6 +9775,28 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 137567,
+      "posted_at": "2026-11-29T08:22:06+00:00",
+      "excerpt": "🚨 FINAL CALL – ADMISSIONS CLOSING TODAY! 🎓 MASTER TRADER COURSE | NOVEMBER 2026 BATCH 🔥 Only 3 Seats Remaining! This is your last opportunity to enroll for the November batch WITH DISCOUNTED FEE. 👉 Fill out the Google Form below to receive complete course details from our team. ⏳ Hurry! Registrations close today! 🔗 [Google Form Link] [link]",
+      "has_media": false,
+      "version": "50092eb7abecd6e8",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T08:54:12.930579+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137566,
+      "posted_at": "2026-11-29T08:22:05+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-11-29T08:54:12.930579+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 137565,
@@ -33478,28 +33500,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-17T00:19:27.584773+00:00"
       }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112874,
-      "posted_at": "2026-11-13T12:47:41+00:00",
-      "excerpt": "bitcoin on crash mode",
-      "has_media": false,
-      "version": "5dc8678be6535fc0",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112873,
-      "posted_at": "2026-11-13T12:44:43+00:00",
-      "excerpt": "Some US Based scripts which are interesting Broadcom TQQQ Anthropic ipo if anyone wants to subscribe",
-      "has_media": false,
-      "version": "02562076b0fd93dd",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
     }
   ]
 }
