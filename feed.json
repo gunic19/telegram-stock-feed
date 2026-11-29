@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T10:54:59.006048+00:00",
+  "updated_at": "2026-11-29T11:52:11.969113+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-28T22:21:32.962352+00:00",
@@ -9694,10 +9694,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137568,
+      "newest_id": 137571,
       "gap_detected": false,
-      "checked_at": "2026-11-29T10:54:59.006048+00:00",
-      "last_success": "2026-11-29T10:54:59.006048+00:00"
+      "checked_at": "2026-11-29T11:52:11.969113+00:00",
+      "last_success": "2026-11-29T11:52:11.969113+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9705,8 +9705,8 @@
       "pages": 1,
       "newest_id": 18570,
       "gap_detected": false,
-      "checked_at": "2026-11-29T10:54:59.006048+00:00",
-      "last_success": "2026-11-29T10:54:59.006048+00:00"
+      "checked_at": "2026-11-29T11:52:11.969113+00:00",
+      "last_success": "2026-11-29T11:52:11.969113+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9714,8 +9714,8 @@
       "pages": 1,
       "newest_id": 44622,
       "gap_detected": false,
-      "checked_at": "2026-11-29T10:54:59.006048+00:00",
-      "last_success": "2026-11-29T10:54:59.006048+00:00"
+      "checked_at": "2026-11-29T11:52:11.969113+00:00",
+      "last_success": "2026-11-29T11:52:11.969113+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9723,8 +9723,8 @@
       "pages": 1,
       "newest_id": 113291,
       "gap_detected": false,
-      "checked_at": "2026-11-29T10:54:59.006048+00:00",
-      "last_success": "2026-11-29T10:54:59.006048+00:00"
+      "checked_at": "2026-11-29T11:52:11.969113+00:00",
+      "last_success": "2026-11-29T11:52:11.969113+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 155456,
       "gap_detected": false,
-      "checked_at": "2026-11-29T10:54:59.006048+00:00",
-      "last_success": "2026-11-29T10:54:59.006048+00:00"
+      "checked_at": "2026-11-29T11:52:11.969113+00:00",
+      "last_success": "2026-11-29T11:52:11.969113+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 65036,
       "gap_detected": false,
-      "checked_at": "2026-11-29T10:54:59.006048+00:00",
-      "last_success": "2026-11-29T10:54:59.006048+00:00"
+      "checked_at": "2026-11-29T11:52:11.969113+00:00",
+      "last_success": "2026-11-29T11:52:11.969113+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 13723,
       "gap_detected": false,
-      "checked_at": "2026-11-29T10:54:59.006048+00:00",
-      "last_success": "2026-11-29T10:54:59.006048+00:00"
+      "checked_at": "2026-11-29T11:52:11.969113+00:00",
+      "last_success": "2026-11-29T11:52:11.969113+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9759,7 +9759,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-11-29T10:54:59.006048+00:00",
+      "checked_at": "2026-11-29T11:52:11.969113+00:00",
       "last_success": null
     }
   },
@@ -9775,6 +9775,39 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 137571,
+      "posted_at": "2026-11-29T11:03:52+00:00",
+      "excerpt": "🚀 THE WEALTH ON AUTOPILOT 2.0 – EXCLUSIVE WORKSHOP 💸 A Special Pre-Launch Event for StockPro Members & Their Families! 📅 Tuesday, 1st December 2026 ⏰ 7:00 PM – 8:30 PM 🎟 Only 500 Seats Available 💰 Entry Fee: Just ₹49! Discover an algorithm-based approach…",
+      "has_media": false,
+      "version": "eeff62c77785cf1a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T11:52:11.969113+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137570,
+      "posted_at": "2026-11-29T10:54:50+00:00",
+      "excerpt": "🚀 THE WEALTH ON AUTOPILOT 2.0 – EXCLUSIVE WORKSHOP 💸 A Special Pre-Launch Event for StockPro Members & Their Families! 📅 Tuesday, 1st December 2026 ⏰ 7:00 PM – 8:30 PM 🎟 Only 500 Seats Available 💰 Entry Fee: Just ₹49! Discover an algorithm-based approach to systematic trading, understand how automation works, and explore a new way of analysing market opportunities. The Algo follows a low-frequency approach, placing approximately 4 trades per month, helping keep brokerage costs relatively low; past performance claims of 12–14% over last four weeks should be independently verified and appropriately disclosed. 📈 .You can still seek entry to the TUESDAY 'S session. 🔥 Don't miss this exclusive se",
+      "has_media": false,
+      "version": "75c6b61f2a0bec3c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T11:52:11.969113+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137569,
+      "posted_at": "2026-11-29T10:54:49+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-11-29T11:52:11.969113+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 137568,
@@ -33453,39 +33486,6 @@
       "excerpt": "Enjoy your weekend ☺️",
       "has_media": false,
       "version": "42f86f7d71344c99",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112878,
-      "posted_at": "2026-11-13T23:26:34+00:00",
-      "excerpt": "Suprabhat 🌅 investors 🙏 💐",
-      "has_media": false,
-      "version": "246f7ef470dda864",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112877,
-      "posted_at": "2026-11-13T15:38:02+00:00",
-      "excerpt": "Some Heavy selling coming at the moment in Gold Silver",
-      "has_media": false,
-      "version": "de6d729fff64bd88",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112876,
-      "posted_at": "2026-11-13T14:24:16+00:00",
-      "excerpt": "BREAKING: October PPI Inflation rises to 6.5%, its highest level since November 2022. Core PPI Inflation was 5.0%, in-line with expectations of 5.0%. CPI, PPI, and PCE inflation continue to push higher in the US. All signs point toward a December rate hike.",
-      "has_media": false,
-      "version": "8bff6205fcfee36b",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-16T15:10:26.779472+00:00"
