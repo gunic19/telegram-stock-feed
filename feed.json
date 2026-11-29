@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T05:43:01.329303+00:00",
+  "updated_at": "2026-11-29T06:41:48.634196+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-28T22:21:32.962352+00:00",
@@ -9694,10 +9694,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137560,
+      "newest_id": 137561,
       "gap_detected": false,
-      "checked_at": "2026-11-29T05:43:01.329303+00:00",
-      "last_success": "2026-11-29T05:43:01.329303+00:00"
+      "checked_at": "2026-11-29T06:41:48.634196+00:00",
+      "last_success": "2026-11-29T06:41:48.634196+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9705,17 +9705,17 @@
       "pages": 1,
       "newest_id": 18570,
       "gap_detected": false,
-      "checked_at": "2026-11-29T05:43:01.329303+00:00",
-      "last_success": "2026-11-29T05:43:01.329303+00:00"
+      "checked_at": "2026-11-29T06:41:48.634196+00:00",
+      "last_success": "2026-11-29T06:41:48.634196+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44621,
+      "newest_id": 44622,
       "gap_detected": false,
-      "checked_at": "2026-11-29T05:43:01.329303+00:00",
-      "last_success": "2026-11-29T05:43:01.329303+00:00"
+      "checked_at": "2026-11-29T06:41:48.634196+00:00",
+      "last_success": "2026-11-29T06:41:48.634196+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9723,8 +9723,8 @@
       "pages": 1,
       "newest_id": 113291,
       "gap_detected": false,
-      "checked_at": "2026-11-29T05:43:01.329303+00:00",
-      "last_success": "2026-11-29T05:43:01.329303+00:00"
+      "checked_at": "2026-11-29T06:41:48.634196+00:00",
+      "last_success": "2026-11-29T06:41:48.634196+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9732,17 +9732,17 @@
       "pages": 1,
       "newest_id": 155456,
       "gap_detected": false,
-      "checked_at": "2026-11-29T05:43:01.329303+00:00",
-      "last_success": "2026-11-29T05:43:01.329303+00:00"
+      "checked_at": "2026-11-29T06:41:48.634196+00:00",
+      "last_success": "2026-11-29T06:41:48.634196+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65034,
+      "newest_id": 65036,
       "gap_detected": false,
-      "checked_at": "2026-11-29T05:43:01.329303+00:00",
-      "last_success": "2026-11-29T05:43:01.329303+00:00"
+      "checked_at": "2026-11-29T06:41:48.634196+00:00",
+      "last_success": "2026-11-29T06:41:48.634196+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 13723,
       "gap_detected": false,
-      "checked_at": "2026-11-29T05:43:01.329303+00:00",
-      "last_success": "2026-11-29T05:43:01.329303+00:00"
+      "checked_at": "2026-11-29T06:41:48.634196+00:00",
+      "last_success": "2026-11-29T06:41:48.634196+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9759,7 +9759,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-11-29T05:43:01.329303+00:00",
+      "checked_at": "2026-11-29T06:41:48.634196+00:00",
       "last_success": null
     }
   },
@@ -9775,6 +9775,39 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65036,
+      "posted_at": "2026-11-29T06:30:33+00:00",
+      "excerpt": "Do you want watchlist stocks for next week ?",
+      "has_media": false,
+      "version": "aac2021c2a1bfcd4",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T06:41:48.634196+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137561,
+      "posted_at": "2026-11-29T06:25:30+00:00",
+      "excerpt": "❇️ Register for Today's Grand Learning Session with StockPro Mentors Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) [link] 🔍 𝐓𝐨𝐩𝐢𝐜𝐬 ✅ How to Use AI to Analyse F&O Data and Identify Trading Opportunities ✅ Live QnA Session: Get your questions answered about the Master Trader Course Timings: 1:00 PM -2:00 PM (Today) 📲 Register now to avoid missing out— Today’s class has limited seats [link]",
+      "has_media": true,
+      "version": "b013629754912da6",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T06:41:48.634196+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44622,
+      "posted_at": "2026-11-29T05:50:06+00:00",
+      "excerpt": "किसी भी Company का Cash Flow Statement कैसे पढ़ें? | Fundamental Analysis for Beginners in Hindi [link]",
+      "has_media": false,
+      "version": "f573523f10e578eb",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T06:41:48.634196+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 137560,
@@ -33467,55 +33500,6 @@
       "category": "review",
       "reason": "Media or no readable text; open the original post.",
       "observed_at": "2026-11-16T13:13:24.473123+00:00"
-    },
-    {
-      "channel": "motilaloswalofficial",
-      "message_id": 18524,
-      "posted_at": "2026-11-13T11:27:24+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112869,
-      "posted_at": "2026-11-13T10:26:21+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00"
-    },
-    {
-      "channel": "motilaloswalofficial",
-      "message_id": 18523,
-      "posted_at": "2026-11-13T08:30:15+00:00",
-      "excerpt": "MOSt Overnight BUY MOLBIO CMP 1529.90 SL 1488 TGT 1610.4 - Stock is up 8% amid 12 lakh shares traded on NSE. The stock is set to be included in the MSCI India Small Cap Index, with the inclusion becoming effective from November 30, 2026",
-      "has_media": false,
-      "version": "7c47bd6941bd6f16",
-      "category": "call",
-      "side": "BUY",
-      "symbol_candidate": "MOLBIO",
-      "reason": "Automatically detected, not verified. Confirm symbol, entry and context.",
-      "entry_as_posted": 1529.9,
-      "first_target": 1610.4,
-      "stop_loss": 1488.0,
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "call",
-        "side": "BUY",
-        "stock_text": "MOLBIO",
-        "entry_as_posted": 1529.9,
-        "first_target": 1610.4,
-        "stop_loss": 1488.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-17T00:19:27.584773+00:00"
-      }
     }
   ]
 }
