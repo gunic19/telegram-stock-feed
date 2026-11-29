@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T16:50:58.141721+00:00",
+  "updated_at": "2026-11-29T17:32:29.633554+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-28T22:21:32.962352+00:00",
@@ -9696,8 +9696,8 @@
       "pages": 1,
       "newest_id": 137577,
       "gap_detected": false,
-      "checked_at": "2026-11-29T16:50:58.141721+00:00",
-      "last_success": "2026-11-29T16:50:58.141721+00:00"
+      "checked_at": "2026-11-29T17:32:29.633554+00:00",
+      "last_success": "2026-11-29T17:32:29.633554+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9705,8 +9705,8 @@
       "pages": 1,
       "newest_id": 18570,
       "gap_detected": false,
-      "checked_at": "2026-11-29T16:50:58.141721+00:00",
-      "last_success": "2026-11-29T16:50:58.141721+00:00"
+      "checked_at": "2026-11-29T17:32:29.633554+00:00",
+      "last_success": "2026-11-29T17:32:29.633554+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9714,17 +9714,17 @@
       "pages": 1,
       "newest_id": 44622,
       "gap_detected": false,
-      "checked_at": "2026-11-29T16:50:58.141721+00:00",
-      "last_success": "2026-11-29T16:50:58.141721+00:00"
+      "checked_at": "2026-11-29T17:32:29.633554+00:00",
+      "last_success": "2026-11-29T17:32:29.633554+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113295,
+      "newest_id": 113302,
       "gap_detected": false,
-      "checked_at": "2026-11-29T16:50:58.141721+00:00",
-      "last_success": "2026-11-29T16:50:58.141721+00:00"
+      "checked_at": "2026-11-29T17:32:29.633554+00:00",
+      "last_success": "2026-11-29T17:32:29.633554+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9732,17 +9732,17 @@
       "pages": 1,
       "newest_id": 155456,
       "gap_detected": false,
-      "checked_at": "2026-11-29T16:50:58.141721+00:00",
-      "last_success": "2026-11-29T16:50:58.141721+00:00"
+      "checked_at": "2026-11-29T17:32:29.633554+00:00",
+      "last_success": "2026-11-29T17:32:29.633554+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65053,
+      "newest_id": 65054,
       "gap_detected": false,
-      "checked_at": "2026-11-29T16:50:58.141721+00:00",
-      "last_success": "2026-11-29T16:50:58.141721+00:00"
+      "checked_at": "2026-11-29T17:32:29.633554+00:00",
+      "last_success": "2026-11-29T17:32:29.633554+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 13723,
       "gap_detected": false,
-      "checked_at": "2026-11-29T16:50:58.141721+00:00",
-      "last_success": "2026-11-29T16:50:58.141721+00:00"
+      "checked_at": "2026-11-29T17:32:29.633554+00:00",
+      "last_success": "2026-11-29T17:32:29.633554+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9759,7 +9759,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-11-29T16:50:58.141721+00:00",
+      "checked_at": "2026-11-29T17:32:29.633554+00:00",
       "last_success": null
     }
   },
@@ -9775,6 +9775,94 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65054,
+      "posted_at": "2026-11-29T17:09:13+00:00",
+      "excerpt": "Welspun living chart is looking good 👀",
+      "has_media": true,
+      "version": "4500335f8b530fc7",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T17:32:29.633554+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113302,
+      "posted_at": "2026-11-29T17:02:12+00:00",
+      "excerpt": "Cotton is another crop which is showing solid Demand ... prices is already hitting peak levels , supplies is affected due El Nino this will push cotton prices higher... So its time to focus on Spinning Stocks Nahar Spinning Ambika Cotton Nitin Spinners…",
+      "has_media": false,
+      "version": "f1bd55778115aeb6",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T17:32:29.633554+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113301,
+      "posted_at": "2026-11-29T17:00:29+00:00",
+      "excerpt": "wont be surprised to see some textile stocks doubling from here post EU / brazil / CANADA = FTA AGREEMENT COMES IN PLAY",
+      "has_media": false,
+      "version": "4275bc75ebb804d3",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T17:32:29.633554+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113300,
+      "posted_at": "2026-11-29T16:59:56+00:00",
+      "excerpt": "Just sharing few tweets 🤠",
+      "has_media": false,
+      "version": "ffe53bfcac2e06d1",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T17:32:29.633554+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113299,
+      "posted_at": "2026-11-29T16:59:33+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-11-29T17:32:29.633554+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113298,
+      "posted_at": "2026-11-29T16:58:56+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-11-29T17:32:29.633554+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113297,
+      "posted_at": "2026-11-29T16:58:47+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-11-29T17:32:29.633554+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113296,
+      "posted_at": "2026-11-29T16:58:15+00:00",
+      "excerpt": "Sab Textile Stocks ke piche 😅 😅 😉",
+      "has_media": false,
+      "version": "ac484ed0f2e4cf0e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T17:32:29.633554+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65053,
@@ -33251,145 +33339,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-16T22:36:54.757191+00:00"
       }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137036,
-      "posted_at": "2026-11-16T04:07:28+00:00",
-      "excerpt": "POSITIONAL TRADE SBIN Looks Good ABOVE 998 SL 985 Targets  5-10-15-20-25+30 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers…",
-      "has_media": true,
-      "version": "4d76ea9f564d93ad",
-      "category": "watch",
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "SBIN",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 985.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T22:36:54.757191+00:00"
-      },
-      "symbol_candidate": "SBIN",
-      "stop_loss": 985.0
-    },
-    {
-      "channel": "motilaloswalofficial",
-      "message_id": 18526,
-      "posted_at": "2026-11-16T03:59:57+00:00",
-      "excerpt": "Conviction Delivery Idea BUY APLAPOLLO CMP 2284.80 SL 2200 TGT 2461 -Range breakout on daily chart. Disclaimer- [link]",
-      "has_media": false,
-      "version": "552c4b73a4b550f3",
-      "category": "call",
-      "side": "BUY",
-      "symbol_candidate": "APLAPOLLO",
-      "reason": "Automatically detected, not verified. Confirm symbol, entry and context.",
-      "entry_as_posted": 2284.8,
-      "first_target": 2461.0,
-      "stop_loss": 2200.0,
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "call",
-        "side": "BUY",
-        "stock_text": "APLAPOLLO",
-        "entry_as_posted": 2284.8,
-        "first_target": 2461.0,
-        "stop_loss": 2200.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T22:36:54.757191+00:00"
-      }
-    },
-    {
-      "channel": "motilaloswalofficial",
-      "message_id": 18525,
-      "posted_at": "2026-11-16T03:59:24+00:00",
-      "excerpt": "📊 3 Things That Will Decide the Market Today 🔴 GIFT NIFTY (Gift City Cues) Gift Nifty is up 0.3%, indicating a positive opening. Strong FII buying of nearly ₹5,736 crore in the previous session has taken cumulative inflows to around ₹79,300 crore over nine sessions. Stable crude prices near $95/bbl and encouraging Q2 earnings across auto, PSU banking and engineering stocks support sentiment. 🌍 Macro / Global Cues US markets ended mixed, with the Nasdaq falling 1% amid semiconductor weakness, while the Dow gained 0.1%. Asian markets are trading lower, with Japan, South Korea and Taiwan declining up to 1.5% amid weak Japanese GDP data. Gold slipped below $4,000/oz, while Brent crude eased to a",
-      "has_media": false,
-      "version": "4c0b3a302470c80d",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T22:36:54.757191+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13600,
-      "posted_at": "2026-11-16T03:53:47+00:00",
-      "excerpt": "KAYNES 10% LC AFTER WEAK RESULTS",
-      "has_media": false,
-      "version": "6d8e6e777100cec5",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13599,
-      "posted_at": "2026-11-16T03:53:32+00:00",
-      "excerpt": "ADANI GROUP – JEFFERIES Buy on all six covered companies: Adani Enterprises: TP ₹3,830 Adani Ports: TP ₹2,180 Adani Power: TP ₹240 Adani Green Energy: TP ₹1,695 Adani Energy Solutions: TP ₹1,980 Ambuja Cements: TP ₹475 Expects 23% EBITDA and EPS CAGR over FY26–29. Plans approximately US$51 billion capex over FY27–29. Nearly 60% of planned capex directed towards power utilities. Key risks: High leverage, execution-intensive capex and interconnected group exposures.",
-      "has_media": false,
-      "version": "a55b3c3ef387dfa6",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "ADANI GROUP",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T23:25:19.872264+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64763,
-      "posted_at": "2026-11-16T03:50:08+00:00",
-      "excerpt": "Pricol accident of Day 17% down 👇",
-      "has_media": false,
-      "version": "f23d0d1589fb382a",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64762,
-      "posted_at": "2026-11-16T03:46:19+00:00",
-      "excerpt": "Accident of Day Famous kanyes Tech",
-      "has_media": false,
-      "version": "74d0da8bb578a193",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64761,
-      "posted_at": "2026-11-16T03:46:05+00:00",
-      "excerpt": "Accident of Day Pricol",
-      "has_media": false,
-      "version": "a2760bf53c1859ea",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
     }
   ]
 }
