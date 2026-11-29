@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T13:00:05.867384+00:00",
+  "updated_at": "2026-11-29T14:08:10.063745+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-28T22:21:32.962352+00:00",
@@ -9694,10 +9694,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137571,
+      "newest_id": 137573,
       "gap_detected": false,
-      "checked_at": "2026-11-29T13:00:05.867384+00:00",
-      "last_success": "2026-11-29T13:00:05.867384+00:00"
+      "checked_at": "2026-11-29T14:08:10.063745+00:00",
+      "last_success": "2026-11-29T14:08:10.063745+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9705,8 +9705,8 @@
       "pages": 1,
       "newest_id": 18570,
       "gap_detected": false,
-      "checked_at": "2026-11-29T13:00:05.867384+00:00",
-      "last_success": "2026-11-29T13:00:05.867384+00:00"
+      "checked_at": "2026-11-29T14:08:10.063745+00:00",
+      "last_success": "2026-11-29T14:08:10.063745+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9714,8 +9714,8 @@
       "pages": 1,
       "newest_id": 44622,
       "gap_detected": false,
-      "checked_at": "2026-11-29T13:00:05.867384+00:00",
-      "last_success": "2026-11-29T13:00:05.867384+00:00"
+      "checked_at": "2026-11-29T14:08:10.063745+00:00",
+      "last_success": "2026-11-29T14:08:10.063745+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9723,8 +9723,8 @@
       "pages": 1,
       "newest_id": 113291,
       "gap_detected": false,
-      "checked_at": "2026-11-29T13:00:05.867384+00:00",
-      "last_success": "2026-11-29T13:00:05.867384+00:00"
+      "checked_at": "2026-11-29T14:08:10.063745+00:00",
+      "last_success": "2026-11-29T14:08:10.063745+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9732,17 +9732,17 @@
       "pages": 1,
       "newest_id": 155456,
       "gap_detected": false,
-      "checked_at": "2026-11-29T13:00:05.867384+00:00",
-      "last_success": "2026-11-29T13:00:05.867384+00:00"
+      "checked_at": "2026-11-29T14:08:10.063745+00:00",
+      "last_success": "2026-11-29T14:08:10.063745+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65045,
+      "newest_id": 65046,
       "gap_detected": false,
-      "checked_at": "2026-11-29T13:00:05.867384+00:00",
-      "last_success": "2026-11-29T13:00:05.867384+00:00"
+      "checked_at": "2026-11-29T14:08:10.063745+00:00",
+      "last_success": "2026-11-29T14:08:10.063745+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 13723,
       "gap_detected": false,
-      "checked_at": "2026-11-29T13:00:05.867384+00:00",
-      "last_success": "2026-11-29T13:00:05.867384+00:00"
+      "checked_at": "2026-11-29T14:08:10.063745+00:00",
+      "last_success": "2026-11-29T14:08:10.063745+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9759,7 +9759,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-11-29T13:00:05.867384+00:00",
+      "checked_at": "2026-11-29T14:08:10.063745+00:00",
       "last_success": null
     }
   },
@@ -9775,6 +9775,39 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65046,
+      "posted_at": "2026-11-29T13:53:57+00:00",
+      "excerpt": "Do you want one stock analysis which has the potential to give a good move in the long term ? Stock under 150 rupees 👀",
+      "has_media": false,
+      "version": "354f06252e8f6cf0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T14:08:10.063745+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137573,
+      "posted_at": "2026-11-29T13:31:19+00:00",
+      "excerpt": "🚨 FINAL CALL – ADMISSIONS CLOSING TODAY! 🎓 MASTER TRADER COURSE | NOVEMBER 2026 BATCH 🔥 Only 3 Seats Remaining! This is your last opportunity to enroll for the November batch WITH DISCOUNTED FEE. 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "1ca50f1c6dfa3e54",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-29T14:08:10.063745+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137572,
+      "posted_at": "2026-11-29T13:30:59+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-11-29T14:08:10.063745+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65045,
@@ -33456,39 +33489,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-17T00:19:27.584773+00:00"
       }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112885,
-      "posted_at": "2026-11-16T01:48:05+00:00",
-      "excerpt": "Will not be covering markets today as travelling",
-      "has_media": false,
-      "version": "8c7675267a3836d6",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112884,
-      "posted_at": "2026-11-16T01:47:40+00:00",
-      "excerpt": "Suprabhat 🌅 investors 🙏 💐",
-      "has_media": false,
-      "version": "246f7ef470dda864",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112883,
-      "posted_at": "2026-11-15T02:39:24+00:00",
-      "excerpt": "Enjoy your Sunday 😊",
-      "has_media": false,
-      "version": "d3f60ea6e871fdfa",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
     }
   ]
 }
