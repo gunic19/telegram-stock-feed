@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T00:24:29.510493+00:00",
+  "updated_at": "2026-11-30T01:59:51.534983+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-29T22:25:22.588449+00:00",
@@ -9740,8 +9740,8 @@
       "pages": 1,
       "newest_id": 137577,
       "gap_detected": false,
-      "checked_at": "2026-11-30T00:24:29.510493+00:00",
-      "last_success": "2026-11-30T00:24:29.510493+00:00"
+      "checked_at": "2026-11-30T01:59:51.534983+00:00",
+      "last_success": "2026-11-30T01:59:51.534983+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9749,8 +9749,8 @@
       "pages": 1,
       "newest_id": 18570,
       "gap_detected": false,
-      "checked_at": "2026-11-30T00:24:29.510493+00:00",
-      "last_success": "2026-11-30T00:24:29.510493+00:00"
+      "checked_at": "2026-11-30T01:59:51.534983+00:00",
+      "last_success": "2026-11-30T01:59:51.534983+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9758,26 +9758,26 @@
       "pages": 1,
       "newest_id": 44622,
       "gap_detected": false,
-      "checked_at": "2026-11-30T00:24:29.510493+00:00",
-      "last_success": "2026-11-30T00:24:29.510493+00:00"
+      "checked_at": "2026-11-30T01:59:51.534983+00:00",
+      "last_success": "2026-11-30T01:59:51.534983+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113302,
+      "newest_id": 113304,
       "gap_detected": false,
-      "checked_at": "2026-11-30T00:24:29.510493+00:00",
-      "last_success": "2026-11-30T00:24:29.510493+00:00"
+      "checked_at": "2026-11-30T01:59:51.534983+00:00",
+      "last_success": "2026-11-30T01:59:51.534983+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155456,
+      "newest_id": 155457,
       "gap_detected": false,
-      "checked_at": "2026-11-30T00:24:29.510493+00:00",
-      "last_success": "2026-11-30T00:24:29.510493+00:00"
+      "checked_at": "2026-11-30T01:59:51.534983+00:00",
+      "last_success": "2026-11-30T01:59:51.534983+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9785,8 +9785,8 @@
       "pages": 1,
       "newest_id": 65054,
       "gap_detected": false,
-      "checked_at": "2026-11-30T00:24:29.510493+00:00",
-      "last_success": "2026-11-30T00:24:29.510493+00:00"
+      "checked_at": "2026-11-30T01:59:51.534983+00:00",
+      "last_success": "2026-11-30T01:59:51.534983+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9794,8 +9794,8 @@
       "pages": 1,
       "newest_id": 13723,
       "gap_detected": false,
-      "checked_at": "2026-11-30T00:24:29.510493+00:00",
-      "last_success": "2026-11-30T00:24:29.510493+00:00"
+      "checked_at": "2026-11-30T01:59:51.534983+00:00",
+      "last_success": "2026-11-30T01:59:51.534983+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9803,7 +9803,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-11-30T00:24:29.510493+00:00",
+      "checked_at": "2026-11-30T01:59:51.534983+00:00",
       "last_success": null
     }
   },
@@ -9819,6 +9819,39 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 113304,
+      "posted_at": "2026-11-30T01:55:58+00:00",
+      "excerpt": "🌅 Morning Commentary 30.11.2026 🌅 ✅ Gift Nifty Showing Gap up opening 25871.00 (+171.70) as expected ... The moves should come / supported by front line Stocks ✅ Stocks / Sector to Focus today ... 🤜 Reliance Trading now in Tight range need to break out to see moves .. Future closed at 1386.60 december series ... 1382/78 support zone if broken can see 1374/66/62/56 and below 1352 can see levels of 1344/36 upside 1388/94 crossed can see 1404/1408 and above 1414/16 can see moves towards 1422/28/34+ 🤜 IT stocks = Tech Mahindra will go Ex Bonus today .. so the Lot size in Future will double from 600 to 1200 and price will get adjusted accordingly. Infosys / Persistent / TCS / Tech Mahindra will b",
+      "has_media": false,
+      "version": "2b1b9d1459a2185f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T01:59:51.534983+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155457,
+      "posted_at": "2026-11-30T01:53:39+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-11-30T01:59:51.534983+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113303,
+      "posted_at": "2026-11-30T00:33:15+00:00",
+      "excerpt": "Suprabhat 🌅 investors 🙏 💐",
+      "has_media": false,
+      "version": "246f7ef470dda864",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T01:59:51.534983+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65054,
@@ -33323,63 +33356,6 @@
         "entry_as_posted": null,
         "first_target": null,
         "stop_loss": 488.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T22:36:54.757191+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137037,
-      "posted_at": "2026-11-16T04:09:49+00:00",
-      "excerpt": "POSITIONAL TRADE HD FIRE PRODUCTS (HDFIRE) Looks Good ABOVE 305 SL 280 Targets 310-315-320-325-330-335 Hold few weeks Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past…",
-      "has_media": false,
-      "version": "87a96e1deaf8b36a",
-      "category": "watch",
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "HD FIRE PRODUCTS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 280.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T22:36:54.757191+00:00"
-      },
-      "symbol_candidate": "HDFIRE",
-      "stop_loss": 280.0
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64765,
-      "posted_at": "2026-11-16T04:09:30+00:00",
-      "excerpt": "panic Retailers sold ₹22,000 Cr worth of equities in November highest selling in 2.5 yrs.. 😳 Reason why Index up stocks down.. FII bought 79000 cr in 8 session 🥸",
-      "has_media": false,
-      "version": "a58119c168209657",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44491,
-      "posted_at": "2026-11-16T04:07:39+00:00",
-      "excerpt": "🔴 TATA MOTORS PV FALLS 9% 📅 16 NOV 2026 📉 Shares tumble nearly 9% to ₹262.40 after weak Q2 FY27 results. 📊 Q2 FY27 PERFORMANCE 🔻 Net Loss: ₹5,531 Cr 🟢 Revenue: ₹96,920 Cr 📈 Revenue Growth: 34% YoY ⚠️ KEY CONCERNS 🔹 One-time charge of ₹6,738 Cr impacted results. 🔹 JLR business continues to face margin pressure. 🔹 JLR revises FY27 margin and cash flow outlook. 📌 Strong revenue growth के बावजूद heavy losses और JLR की कमजोरी से stock पर दबाव. Source: Economic Times | 16 Nov 2026",
-      "has_media": false,
-      "version": "6a46316dd2fce455",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "TATA MOTORS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-16T22:36:54.757191+00:00"
       }
