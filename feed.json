@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T01:59:51.534983+00:00",
+  "updated_at": "2026-11-30T03:03:49.446793+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-29T22:25:22.588449+00:00",
@@ -9740,8 +9740,8 @@
       "pages": 1,
       "newest_id": 137577,
       "gap_detected": false,
-      "checked_at": "2026-11-30T01:59:51.534983+00:00",
-      "last_success": "2026-11-30T01:59:51.534983+00:00"
+      "checked_at": "2026-11-30T03:03:49.446793+00:00",
+      "last_success": "2026-11-30T03:03:49.446793+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9749,17 +9749,17 @@
       "pages": 1,
       "newest_id": 18570,
       "gap_detected": false,
-      "checked_at": "2026-11-30T01:59:51.534983+00:00",
-      "last_success": "2026-11-30T01:59:51.534983+00:00"
+      "checked_at": "2026-11-30T03:03:49.446793+00:00",
+      "last_success": "2026-11-30T03:03:49.446793+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44622,
+      "newest_id": 44625,
       "gap_detected": false,
-      "checked_at": "2026-11-30T01:59:51.534983+00:00",
-      "last_success": "2026-11-30T01:59:51.534983+00:00"
+      "checked_at": "2026-11-30T03:03:49.446793+00:00",
+      "last_success": "2026-11-30T03:03:49.446793+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9767,26 +9767,26 @@
       "pages": 1,
       "newest_id": 113304,
       "gap_detected": false,
-      "checked_at": "2026-11-30T01:59:51.534983+00:00",
-      "last_success": "2026-11-30T01:59:51.534983+00:00"
+      "checked_at": "2026-11-30T03:03:49.446793+00:00",
+      "last_success": "2026-11-30T03:03:49.446793+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155457,
+      "newest_id": 155458,
       "gap_detected": false,
-      "checked_at": "2026-11-30T01:59:51.534983+00:00",
-      "last_success": "2026-11-30T01:59:51.534983+00:00"
+      "checked_at": "2026-11-30T03:03:49.446793+00:00",
+      "last_success": "2026-11-30T03:03:49.446793+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65054,
+      "newest_id": 65058,
       "gap_detected": false,
-      "checked_at": "2026-11-30T01:59:51.534983+00:00",
-      "last_success": "2026-11-30T01:59:51.534983+00:00"
+      "checked_at": "2026-11-30T03:03:49.446793+00:00",
+      "last_success": "2026-11-30T03:03:49.446793+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9794,8 +9794,8 @@
       "pages": 1,
       "newest_id": 13723,
       "gap_detected": false,
-      "checked_at": "2026-11-30T01:59:51.534983+00:00",
-      "last_success": "2026-11-30T01:59:51.534983+00:00"
+      "checked_at": "2026-11-30T03:03:49.446793+00:00",
+      "last_success": "2026-11-30T03:03:49.446793+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9803,22 +9803,143 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-11-30T01:59:51.534983+00:00",
+      "checked_at": "2026-11-30T03:03:49.446793+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-11-30",
-    "requests_today": 0,
+    "requests_today": 1,
     "cooldown_until": null,
-    "last_success": "2026-11-28T15:24:10.248867+00:00",
-    "last_attempt": "2026-11-28T15:24:10.248867+00:00",
+    "last_success": "2026-11-30T03:03:49.446793+00:00",
+    "last_attempt": "2026-11-30T03:03:49.446793+00:00",
     "last_error": null,
     "pending": 0,
-    "status": "idle",
-    "message": "No text shortlisted for AI."
+    "status": "ok",
+    "message": "AI processed 3/3 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44625,
+      "posted_at": "2026-11-30T02:59:10+00:00",
+      "excerpt": "📊 STOCKS TO FOCUS TODAY 📅 30 NOVEMBER 2026 🔹 ITC HOTELS British American Tobacco (BAT) अपनी 6.28% stake बेचकर कंपनी से exit करने की तैयारी में है. प्रस्तावित Block Deal की value करीब $247 million है और floor price ₹175 प्रति share रखा गया है. 🔹 RAILTEL Northern Railway से ₹145.7 Cr का Letter of Acceptance मिला. Project में IP-MPLS Network और VoIP-based Communication System शामिल है. 🔹 KEC INTERNATIONAL Transmission & Distribution Transportation और Cables business में कुल ₹1,407 Cr के नए orders मिले. 🔹 QUALITY POWER QIBs को 39.07 lakh equity shares allot करके ₹570 Cr जुटाए. Issue price ₹1,458.76 प्रति share रहा. 🔹 LUPIN US FDA approval के बाद अमेरिका में Sitagliptin tablets की 25 mg 50 mg और ",
+      "has_media": false,
+      "version": "fe267a38c80f42f5",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-11-30T03:03:49.446793+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T03:03:49.446793+00:00"
+      }
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44624,
+      "posted_at": "2026-11-30T02:45:20+00:00",
+      "excerpt": "🌍 MARKET MORNING UPDATE 📅 30 NOVEMBER 2026 🇺🇸 GLOBAL MARKET CUES 🟢 DOW JONES - 50,774.94 | +1.18% 🟢 S&P 500 - 7,297.49 | +1.60% 🟢 NASDAQ - 24,129.50 | +2.31% US markets ended higher on Friday. AI-linked stocks में strong recovery देखने को मिली. 🌏 ASIAN MARKETS 🟢 Japan Nikkei - +1.6% 🟢 South Korea Kospi - +2.7% 🟢 Taiwan Weighted - +2.8% Asian markets में सोमवार को broad-based recovery देखने को मिली. 🇮🇳 INDIAN MARKET UPDATE 🔴 NIFTY 50 - 25,607.20 | -1.07% 🔴 SENSEX - 83,339.26 | -1.17% Friday को Sensex 989 points गिरा. दोनों benchmark indices ने लगातार चार सप्ताह की तेजी के बाद weekly loss दर्ज किया. 📈 GIFT NIFTY 🟢 GIFT Nifty - 25,860.50 🟢 Gain - 190.5 points | +0.74% Global cues के बीच domesti",
+      "has_media": false,
+      "version": "debc33c813be7a9e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T03:03:49.446793+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44623,
+      "posted_at": "2026-11-30T02:41:15+00:00",
+      "excerpt": "📊 FII DII CASH ACTIVITY 📅 27 NOVEMBER 2026 🔵 FII CASH MARKET 🟢 Buy: ₹14,259 Cr 🔴 Sell: ₹12,625 Cr ✅ Net: +₹1,634 Cr 🟠 DII CASH MARKET 🟢 Buy: ₹17,264 Cr 🔴 Sell: ₹17,820 Cr ❌ Net: -₹556 Cr 📌 MARKET FLOW FII ने Cash Market में ₹1,634 Cr की Net Buying की. DII ने ₹556 Cr की Net Selling दर्ज की.",
+      "has_media": false,
+      "version": "c30cd0cce400229a",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-11-30T03:03:49.446793+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T03:03:49.446793+00:00"
+      }
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155458,
+      "posted_at": "2026-11-30T02:39:47+00:00",
+      "excerpt": "🙏 GOOD MORNING ALL 🌻 🌺 Have A Profitable Day today 🌹 NOTE: POSTS HERE ARE BASED ON MY RESEARCH AND ARE FOR EDUCATIONAL PURPOSES ONLY. We are not liable for any Profit or Loss. PLEASE CONSULT YOUR FINANCIAL ADVISOR BEFORE BUYING OR SELLING. THANKS! ✨ Few useful Abbreviations for new traders: SL: Stop Loss TGT: Target CMP: Current Market PRICE BTST: Buy Today Sell Tomorrow STBT: Sell Today Buy Tomorrow The profit/loss figures mentioned are indicative and based on assumptions. Futures: Single Lot OPTIONS: Single lot Index: 4-5lots",
+      "has_media": false,
+      "version": "c4f956dc1071b58d",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-11-30T03:03:49.446793+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T03:03:49.446793+00:00"
+      }
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65058,
+      "posted_at": "2026-11-30T02:27:29+00:00",
+      "excerpt": "“I’m a big Modi fan,” says Donald Trump, praising Prime Minister Narendra Modi’s leadership and India's economy ahead of the Indian leader's likely visit to the US for the G20 Summit. Trump sudhar gaya hai 😁 😁",
+      "has_media": false,
+      "version": "9510f733dd5e8cd9",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T03:03:49.446793+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65057,
+      "posted_at": "2026-11-30T02:24:23+00:00",
+      "excerpt": "Nov month Auto numbers will come tomorrow. Strong sales growth possible because of festival & wedding season demand 👀 Keep eyes on AUTO & Auto Ancillary.",
+      "has_media": false,
+      "version": "a58336518628402d",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T03:03:49.446793+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65056,
+      "posted_at": "2026-11-30T02:19:37+00:00",
+      "excerpt": "Nifty small cap is ready to fire 🔥 🔥 Houthis attacked Saudi if Crude didn't go up then good move possible tomorrow 👀",
+      "has_media": true,
+      "version": "9e12bbc1dc9c592b",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T03:03:49.446793+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65055,
+      "posted_at": "2026-11-30T02:00:40+00:00",
+      "excerpt": "RBI MPC meeting on 4th Dec. RBI may hike repo rate by 50 bps to 6% in December, pause rate changes through FY28: SBI Research RBI may hike only 25bps it's my view 🙏",
+      "has_media": true,
+      "version": "31b3f4ed0b85c7cc",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T03:03:49.446793+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113304,
@@ -33215,149 +33336,6 @@
         "stop_loss": null,
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-16T19:58:17.573558+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44493,
-      "posted_at": "2026-11-16T04:46:34+00:00",
-      "excerpt": "🔴 RAJESH EXPORTS Q2 RESULTS 📅 16 NOV 2026 📉 SHARP DECLINE IN EARNINGS 🔻 Net Profit falls 44% YoY to ₹10.1 Cr 🔻 Revenue from Operations plunges over 98% to ₹48.5 Cr 📊 H1 FY27 PERFORMANCE 🔻 Net Profit declines 37% to ₹22.5 Cr 🔻 Revenue falls 71% to ₹1,366 Cr ⚠️ REGULATORY UPDATE SEBI ने financial misrepresentation और suspected fund misuse से जुड़े मामले में Rajesh Exports और Chairman Rajesh Mehta के खिलाफ interim directions confirm किए. 📉 STOCK UPDATE Shares declined 2% to ₹49.95. 📌 Massive revenue decline और SEBI action के चलते stock पर दबाव. Source: Moneycontrol | 16 Nov 2026",
-      "has_media": false,
-      "version": "0eb4e37f111fcd12",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "RAJESH EXPORTS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T19:58:17.573558+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137041,
-      "posted_at": "2026-11-16T04:32:39+00:00",
-      "excerpt": "We have just started today's session- Please register and join fast [link]",
-      "has_media": false,
-      "version": "6a489384e551f596",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64767,
-      "posted_at": "2026-11-16T04:28:30+00:00",
-      "excerpt": "Bank Nifty near ATH 👀",
-      "has_media": false,
-      "version": "de7b5f0d7f6ea306",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64766,
-      "posted_at": "2026-11-16T04:28:04+00:00",
-      "excerpt": "3 stocks for long term study Texrail 111 , E2E 544 , Sasken tech 1733",
-      "has_media": false,
-      "version": "8d6ebb4e60c569d6",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-16T15:10:26.779472+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137040,
-      "posted_at": "2026-11-16T04:24:23+00:00",
-      "excerpt": "PIRAMAL PHARMA fresh breakout above 224",
-      "has_media": true,
-      "version": "cb0b529b87de75ad",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "PIRAMAL PHARMA",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T19:58:17.573558+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137039,
-      "posted_at": "2026-11-16T04:22:25+00:00",
-      "excerpt": "POSITIONAL TRADE KOTAK Bank Looks Good ABOVE 495 SL 488 Targets  3-5-7-10 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers…",
-      "has_media": false,
-      "version": "80bb997fce08498b",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "KOTAK Bank",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 488.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T22:36:54.757191+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44492,
-      "posted_at": "2026-11-16T04:10:44+00:00",
-      "excerpt": "🟢 EICHER MOTORS Q2 PERFORMANCE 📅 16 NOV 2026 📊 Q2 FY27 RESULTS ✅ Net Profit: ₹1,573 Cr 📈 Profit Growth: 15% YoY 🚀 Revenue: ₹7,422 Cr 📈 Revenue Growth: 20% YoY 🔹 EBITDA rises 16% to ₹1,760 Cr. 🔹 EBITDA Margin at 23.71% vs 24.45%. 🔹 Royal Enfield quarterly sales hit record 3.77 lakh units. 🏍 BUSINESS HIGHLIGHT Royal Enfield sales grow 15% YoY with record quarterly volumes. 📌 Record revenue और Royal Enfield की strong sales के बावजूद rising input costs के चलते margins पर pressure रहा. Source: Economic Times | 16 Nov 2026",
-      "has_media": false,
-      "version": "e20acaaa86f174bb",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "EICHER MOTORS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T22:36:54.757191+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137038,
-      "posted_at": "2026-11-16T04:10:38+00:00",
-      "excerpt": "POSITIONAL TRADE KOTAK Bank Looks Good ABOVE 495 SL 488 Targets  3-5-7-10 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers with good volumes.",
-      "has_media": false,
-      "version": "3104a39ea536e8a7",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-16T13:13:24.473123+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "KOTAK Bank",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 488.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-16T22:36:54.757191+00:00"
       }
     }
   ]
