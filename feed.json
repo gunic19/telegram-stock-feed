@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T17:36:14.839147+00:00",
+  "updated_at": "2026-11-30T18:37:36.044638+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-29T22:25:22.588449+00:00",
@@ -9740,8 +9740,8 @@
       "pages": 1,
       "newest_id": 137612,
       "gap_detected": false,
-      "checked_at": "2026-11-30T17:36:14.839147+00:00",
-      "last_success": "2026-11-30T17:36:14.839147+00:00"
+      "checked_at": "2026-11-30T18:37:36.044638+00:00",
+      "last_success": "2026-11-30T18:37:36.044638+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9749,8 +9749,8 @@
       "pages": 1,
       "newest_id": 18576,
       "gap_detected": false,
-      "checked_at": "2026-11-30T17:36:14.839147+00:00",
-      "last_success": "2026-11-30T17:36:14.839147+00:00"
+      "checked_at": "2026-11-30T18:37:36.044638+00:00",
+      "last_success": "2026-11-30T18:37:36.044638+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9758,8 +9758,8 @@
       "pages": 1,
       "newest_id": 44641,
       "gap_detected": false,
-      "checked_at": "2026-11-30T17:36:14.839147+00:00",
-      "last_success": "2026-11-30T17:36:14.839147+00:00"
+      "checked_at": "2026-11-30T18:37:36.044638+00:00",
+      "last_success": "2026-11-30T18:37:36.044638+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9767,8 +9767,8 @@
       "pages": 1,
       "newest_id": 113338,
       "gap_detected": false,
-      "checked_at": "2026-11-30T17:36:14.839147+00:00",
-      "last_success": "2026-11-30T17:36:14.839147+00:00"
+      "checked_at": "2026-11-30T18:37:36.044638+00:00",
+      "last_success": "2026-11-30T18:37:36.044638+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9776,17 +9776,17 @@
       "pages": 1,
       "newest_id": 155500,
       "gap_detected": false,
-      "checked_at": "2026-11-30T17:36:14.839147+00:00",
-      "last_success": "2026-11-30T17:36:14.839147+00:00"
+      "checked_at": "2026-11-30T18:37:36.044638+00:00",
+      "last_success": "2026-11-30T18:37:36.044638+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65121,
+      "newest_id": 65122,
       "gap_detected": false,
-      "checked_at": "2026-11-30T17:36:14.839147+00:00",
-      "last_success": "2026-11-30T17:36:14.839147+00:00"
+      "checked_at": "2026-11-30T18:37:36.044638+00:00",
+      "last_success": "2026-11-30T18:37:36.044638+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9794,8 +9794,8 @@
       "pages": 1,
       "newest_id": 13749,
       "gap_detected": false,
-      "checked_at": "2026-11-30T17:36:14.839147+00:00",
-      "last_success": "2026-11-30T17:36:14.839147+00:00"
+      "checked_at": "2026-11-30T18:37:36.044638+00:00",
+      "last_success": "2026-11-30T18:37:36.044638+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9803,7 +9803,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-11-30T17:36:14.839147+00:00",
+      "checked_at": "2026-11-30T18:37:36.044638+00:00",
       "last_success": null
     }
   },
@@ -9819,6 +9819,17 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65122,
+      "posted_at": "2026-11-30T17:36:25+00:00",
+      "excerpt": "Do you want the conclusion of this comparison 👀",
+      "has_media": false,
+      "version": "2d9de620936e9d13",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T18:37:36.044638+00:00"
+    },
     {
       "channel": "STOCKGAINERSS",
       "message_id": 155500,
@@ -32996,17 +33007,6 @@
       "excerpt": "Aether Industries Ltd – FACILITY DEVELOPMENT AND SUPPLY AGREEMENT FOR DRAG REDUCING AGENTS Aether Industries has entered into a long-term Facility Development and Supply Agreement with Baker Petrolite LLC, a Baker Hughes company, to establish India’s first dedicated manufacturing facility for Drag Reducing Agents (DRAs): - Aether will set up and operate a dedicated manufacturing plant at its Site Magnum (Site 5) in Panoli, Gujarat. - Under the agreement, Aether will serve as the exclusive manufacturing supplier for Baker Petrolite’s DRA program. - The partnership aims to strengthen domestic manufacturing capabilities for high-value specialty chemicals used in crude oil and refined product pi",
       "has_media": false,
       "version": "999a9a94e435d4ed",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T08:08:15.331114+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13618,
-      "posted_at": "2026-11-17T07:56:15+00:00",
-      "excerpt": "Reuters Story Summary on SEBI new rules exp India's markets regulator is considering curbs on leveraged stock purchases as margin-funded bets swell to record ​levels, raising concerns that a market downturn could hurt retail investors, two people with direct knowledge of the matter ‌said. Margin-funded stock buys concentrated in small-, mid-cap stocks Leveraged bets can amplify market selling, lead to instability Limits and thresholds are still being finalised, sources say",
-      "has_media": false,
-      "version": "fd7e6f0506402822",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-17T08:08:15.331114+00:00"
