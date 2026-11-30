@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T11:16:25.712705+00:00",
+  "updated_at": "2026-11-30T12:28:40.024741+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-29T22:25:22.588449+00:00",
@@ -9738,10 +9738,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137604,
+      "newest_id": 137605,
       "gap_detected": false,
-      "checked_at": "2026-11-30T11:16:25.712705+00:00",
-      "last_success": "2026-11-30T11:16:25.712705+00:00"
+      "checked_at": "2026-11-30T12:28:40.024741+00:00",
+      "last_success": "2026-11-30T12:28:40.024741+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9749,8 +9749,8 @@
       "pages": 1,
       "newest_id": 18576,
       "gap_detected": false,
-      "checked_at": "2026-11-30T11:16:25.712705+00:00",
-      "last_success": "2026-11-30T11:16:25.712705+00:00"
+      "checked_at": "2026-11-30T12:28:40.024741+00:00",
+      "last_success": "2026-11-30T12:28:40.024741+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9758,8 +9758,8 @@
       "pages": 1,
       "newest_id": 44641,
       "gap_detected": false,
-      "checked_at": "2026-11-30T11:16:25.712705+00:00",
-      "last_success": "2026-11-30T11:16:25.712705+00:00"
+      "checked_at": "2026-11-30T12:28:40.024741+00:00",
+      "last_success": "2026-11-30T12:28:40.024741+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9767,8 +9767,8 @@
       "pages": 1,
       "newest_id": 113331,
       "gap_detected": false,
-      "checked_at": "2026-11-30T11:16:25.712705+00:00",
-      "last_success": "2026-11-30T11:16:25.712705+00:00"
+      "checked_at": "2026-11-30T12:28:40.024741+00:00",
+      "last_success": "2026-11-30T12:28:40.024741+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9776,8 +9776,8 @@
       "pages": 1,
       "newest_id": 155497,
       "gap_detected": false,
-      "checked_at": "2026-11-30T11:16:25.712705+00:00",
-      "last_success": "2026-11-30T11:16:25.712705+00:00"
+      "checked_at": "2026-11-30T12:28:40.024741+00:00",
+      "last_success": "2026-11-30T12:28:40.024741+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9785,8 +9785,8 @@
       "pages": 1,
       "newest_id": 65111,
       "gap_detected": false,
-      "checked_at": "2026-11-30T11:16:25.712705+00:00",
-      "last_success": "2026-11-30T11:16:25.712705+00:00"
+      "checked_at": "2026-11-30T12:28:40.024741+00:00",
+      "last_success": "2026-11-30T12:28:40.024741+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9794,8 +9794,8 @@
       "pages": 1,
       "newest_id": 13740,
       "gap_detected": false,
-      "checked_at": "2026-11-30T11:16:25.712705+00:00",
-      "last_success": "2026-11-30T11:16:25.712705+00:00"
+      "checked_at": "2026-11-30T12:28:40.024741+00:00",
+      "last_success": "2026-11-30T12:28:40.024741+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9803,22 +9803,44 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-11-30T11:16:25.712705+00:00",
+      "checked_at": "2026-11-30T12:28:40.024741+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-11-30",
-    "requests_today": 7,
+    "requests_today": 8,
     "cooldown_until": null,
-    "last_success": "2026-11-30T11:16:25.712705+00:00",
-    "last_attempt": "2026-11-30T11:16:25.712705+00:00",
+    "last_success": "2026-11-30T12:28:40.024741+00:00",
+    "last_attempt": "2026-11-30T12:28:40.024741+00:00",
     "last_error": null,
-    "pending": 3,
+    "pending": 0,
     "status": "ok",
-    "message": "AI processed 8/8 shortlisted posts; outputs unverified."
+    "message": "AI processed 4/4 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 137605,
+      "posted_at": "2026-11-30T11:53:57+00:00",
+      "excerpt": "India Inc just added ₹1.09 lakh crore in extra quarterly profit—the best headline growth in years. Yet core EBITDA margins quietly slipped to a 4-year low of 19.3%. If you only look at the headline, Q2 FY27 looks like a broad-based boom. Look underneath, and it’s a very different story: → Commodity winners vs. brand owners: Metals and oil & gas surged, while FMCG, white goods, and cement took a hit on input costs. → Heavy concentration: Just 5 companies drove nearly half of the Nifty 50’s profit increase. → The IT sub-plot: Without AI revenue (now 10%+ at TCS and Infosys), overall IT growth would barely be moving. The real test now isn’t earnings—it’s whether companies turn these profits int",
+      "has_media": false,
+      "version": "dd985502d223e45d",
+      "category": "news",
+      "reason": "Possible company news; AI/name and original require verification.",
+      "observed_at": "2026-11-30T12:28:40.024741+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T12:28:40.024741+00:00"
+      }
+    },
     {
       "channel": "motilaloswalofficial",
       "message_id": 18576,
@@ -10290,7 +10312,18 @@
       "version": "b6e564322039cd72",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-30T10:03:40.810654+00:00"
+      "observed_at": "2026-11-30T10:03:40.810654+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "LUPIN",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T12:28:40.024741+00:00"
+      }
     },
     {
       "channel": "motilaloswalofficial",
@@ -10306,7 +10339,18 @@
       "entry_as_posted": 10558.0,
       "first_target": 11194.0,
       "stop_loss": 10240.0,
-      "observed_at": "2026-11-30T10:03:40.810654+00:00"
+      "observed_at": "2026-11-30T10:03:40.810654+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "call",
+        "side": "BUY",
+        "stock_text": "NAVINFLUOR",
+        "entry_as_posted": 10558.0,
+        "first_target": 11194.0,
+        "stop_loss": 10240.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T12:28:40.024741+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -10317,7 +10361,18 @@
       "version": "dab0bbc5d486be39",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-30T10:03:40.810654+00:00"
+      "observed_at": "2026-11-30T10:03:40.810654+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "TexmacoRail",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T12:28:40.024741+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -33048,28 +33103,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-17T06:50:20.767990+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155201,
-      "posted_at": "2026-11-17T05:50:18+00:00",
-      "excerpt": "NIFTY 25400CE CMP 85-88 Watch this",
-      "has_media": false,
-      "version": "69bfaa28b5c8dc88",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "NIFTY",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-17T09:24:33.144606+00:00"
-      }
     }
   ]
 }
