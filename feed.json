@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T13:57:20.250616+00:00",
+  "updated_at": "2026-11-30T15:10:01.764816+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-29T22:25:22.588449+00:00",
@@ -9738,10 +9738,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137608,
+      "newest_id": 137611,
       "gap_detected": false,
-      "checked_at": "2026-11-30T13:57:20.250616+00:00",
-      "last_success": "2026-11-30T13:57:20.250616+00:00"
+      "checked_at": "2026-11-30T15:10:01.764816+00:00",
+      "last_success": "2026-11-30T15:10:01.764816+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9749,8 +9749,8 @@
       "pages": 1,
       "newest_id": 18576,
       "gap_detected": false,
-      "checked_at": "2026-11-30T13:57:20.250616+00:00",
-      "last_success": "2026-11-30T13:57:20.250616+00:00"
+      "checked_at": "2026-11-30T15:10:01.764816+00:00",
+      "last_success": "2026-11-30T15:10:01.764816+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9758,17 +9758,17 @@
       "pages": 1,
       "newest_id": 44641,
       "gap_detected": false,
-      "checked_at": "2026-11-30T13:57:20.250616+00:00",
-      "last_success": "2026-11-30T13:57:20.250616+00:00"
+      "checked_at": "2026-11-30T15:10:01.764816+00:00",
+      "last_success": "2026-11-30T15:10:01.764816+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113334,
+      "newest_id": 113337,
       "gap_detected": false,
-      "checked_at": "2026-11-30T13:57:20.250616+00:00",
-      "last_success": "2026-11-30T13:57:20.250616+00:00"
+      "checked_at": "2026-11-30T15:10:01.764816+00:00",
+      "last_success": "2026-11-30T15:10:01.764816+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9776,26 +9776,26 @@
       "pages": 1,
       "newest_id": 155497,
       "gap_detected": false,
-      "checked_at": "2026-11-30T13:57:20.250616+00:00",
-      "last_success": "2026-11-30T13:57:20.250616+00:00"
+      "checked_at": "2026-11-30T15:10:01.764816+00:00",
+      "last_success": "2026-11-30T15:10:01.764816+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65112,
+      "newest_id": 65113,
       "gap_detected": false,
-      "checked_at": "2026-11-30T13:57:20.250616+00:00",
-      "last_success": "2026-11-30T13:57:20.250616+00:00"
+      "checked_at": "2026-11-30T15:10:01.764816+00:00",
+      "last_success": "2026-11-30T15:10:01.764816+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13744,
+      "newest_id": 13749,
       "gap_detected": false,
-      "checked_at": "2026-11-30T13:57:20.250616+00:00",
-      "last_success": "2026-11-30T13:57:20.250616+00:00"
+      "checked_at": "2026-11-30T15:10:01.764816+00:00",
+      "last_success": "2026-11-30T15:10:01.764816+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9803,22 +9803,154 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-11-30T13:57:20.250616+00:00",
+      "checked_at": "2026-11-30T15:10:01.764816+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-11-30",
-    "requests_today": 9,
+    "requests_today": 10,
     "cooldown_until": null,
-    "last_success": "2026-11-30T13:57:20.250616+00:00",
-    "last_attempt": "2026-11-30T13:57:20.250616+00:00",
+    "last_success": "2026-11-30T15:10:01.764816+00:00",
+    "last_attempt": "2026-11-30T15:10:01.764816+00:00",
     "last_error": null,
     "pending": 0,
     "status": "ok",
     "message": "AI processed 1/1 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 137611,
+      "posted_at": "2026-11-30T15:03:37+00:00",
+      "excerpt": "🚀 THE WEALTH ON AUTOPILOT 2.0 – WORKSHOP (For the 1st time it's open for all earlier this was accessible for StockPro's Course Members only) 💸 A Special Pre-Launch Event for StockPro Members & Their Families! (Everyone should attend this workshop) 📅 Tuesday…",
+      "has_media": false,
+      "version": "8ee9486a632683d5",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T15:10:01.764816+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113337,
+      "posted_at": "2026-11-30T15:03:29+00:00",
+      "excerpt": "massive selling from US happening in Gold",
+      "has_media": false,
+      "version": "6cd9dc1d2a40e74e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T15:10:01.764816+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113336,
+      "posted_at": "2026-11-30T15:03:18+00:00",
+      "excerpt": "Gold ETFs saw $1.024 billion in net outflows last week as US, Chinese and French investors led redemptions",
+      "has_media": false,
+      "version": "ee3973431333d2b1",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T15:10:01.764816+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137610,
+      "posted_at": "2026-11-30T15:02:13+00:00",
+      "excerpt": "🚀 THE WEALTH ON AUTOPILOT 2.0 – WORKSHOP (For the 1st time it's open for all earlier this was accessible for StockPro's Course Members only) 💸 A Special Pre-Launch Event for StockPro Members & Their Families! (Everyone should attend this workshop) 📅 Tuesday, 1st December 2026 ⏰ 7:00 PM – 8:30 PM 🎟 Only 500 Seats Available 💰 Entry Fee: Just ₹49! Discover an algorithm-based approach to systematic trading, understand how automation works, and explore a new way of analysing market opportunities. The Algo follows a low-frequency approach, placing approximately 4 trades per month, helping keep brokerage costs relatively low; past performance claims of 12–14% over last four weeks should be independ",
+      "has_media": false,
+      "version": "3a85aa0ffd807901",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T15:10:01.764816+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137609,
+      "posted_at": "2026-11-30T15:02:12+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-11-30T15:10:01.764816+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113335,
+      "posted_at": "2026-11-30T15:01:13+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-11-30T15:10:01.764816+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65113,
+      "posted_at": "2026-11-30T14:55:44+00:00",
+      "excerpt": "Nonstop FIIs Buying ₹6,305.37 Cr While DIIs Net Sell ₹2,305.55 Cr",
+      "has_media": true,
+      "version": "e8b324f753da20c7",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-11-30T15:10:01.764816+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T15:10:01.764816+00:00"
+      }
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13748,
+      "posted_at": "2026-11-30T14:52:12+00:00",
+      "excerpt": "Q2FY27 GDP DATA Agriculture Sector Growth At 2.1% Vs 3.6% QoQ Mining Sector Growth At -5.2% Vs -2.4% QoQ Manufacturing Sector Growth At 9.3 % Vs 9.2% QoQ Construction Sector Growth At 9.8% Vs 7.7% QOQ Private Consumption Growth At 7.1% QoQ Gross Fixed Capital Formation Growth At 10.4% Vs 11.9% QoQ",
+      "has_media": false,
+      "version": "5bc50dc0c06f37ef",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T15:10:01.764816+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13749,
+      "posted_at": "2026-11-30T14:52:12+00:00",
+      "excerpt": "Q2FY27 GDP DATA Govt Consumption Expenditure Growth At -0.9% Vs 4.3% QoQ Services Sector Growth At 8.8% Vs 10% QoQ Tertiary Sector Has Registered 8.8% Growth At Constant Prices Primary Sector Secured Growth Rate Of 11.4% Growth At Current Prices Secondary Sector Has Recorded Growth Of 14.7% Growth At Current Prices PFCE Registered A Growth Of 7.1% At Constant Prices",
+      "has_media": false,
+      "version": "b1713b13e28e5a4c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T15:10:01.764816+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13747,
+      "posted_at": "2026-11-30T14:13:44+00:00",
+      "excerpt": "#PROMOTION BEST OPTION TRADING CHANNEL HERO & ZERO JOIN FAST ⏩ Today Sensex , Nifty Super Zero To Hero Trade Analysis 👉 [link] [link] NIFTY,BANKNIFTY ,FINNIFTY,SENSEX & Stock Option Analysis Daily: 4–5  Trade Ideas Join Super Zero To Hero Call For Message ⬇️ [link] [link]",
+      "has_media": false,
+      "version": "31a4c6d7be9c50bc",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T15:10:01.764816+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13746,
+      "posted_at": "2026-11-30T14:13:30+00:00",
+      "excerpt": "SPOT GOLD FALLS 1% TO $3,616.78/OZ",
+      "has_media": false,
+      "version": "10611ad3c9dc820b",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T15:10:01.764816+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 137608,
@@ -9983,6 +10115,17 @@
       "category": "review",
       "reason": "Media or no readable text; open the original post.",
       "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137604,
+      "posted_at": "2026-11-30T10:52:28+00:00",
+      "excerpt": "👉 Register Now (via this link and join the community): [link]",
+      "has_media": false,
+      "version": "56dcda29ee574a7f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T15:10:01.764816+00:00"
     },
     {
       "channel": "stockpro_online",
@@ -32889,171 +33032,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-17T10:35:52.679095+00:00"
       }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13612,
-      "posted_at": "2026-11-17T06:51:36+00:00",
-      "excerpt": "#AD 🎊 DIWALI OFFER Prime WhatsApp Community ⬇️ 🟩 Daily insider stocks 🟩 Intraday & Swing Setups 🟩 Live market support 🟩 Pre Market News TODAY’S OFFER : FREE FREE [link]",
-      "has_media": false,
-      "version": "48ea10f4ef595ba8",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T08:08:15.331114+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155208,
-      "posted_at": "2026-11-17T06:49:41+00:00",
-      "excerpt": "PRIME TRADE 🔥 🔥 🔥 🔥 FOR YOU 💪 [link]",
-      "has_media": false,
-      "version": "3792bba87d38d3f8",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155207,
-      "posted_at": "2026-11-17T06:49:11+00:00",
-      "excerpt": "ANOTHER REMARKABLE DAY BACK TO BACK PRIME HITS 🔥 ✔️ SET YOUR DAILY GOAL ✔️ REAL EXPECTATIONS ✔️ ACCEPT THE RISK AND ✔️ PRIME TECHNICALS",
-      "has_media": false,
-      "version": "bf960faf15df2ecd",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T08:08:15.331114+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155207,
-      "posted_at": "2026-11-17T06:49:11+00:00",
-      "excerpt": "ANOTHER REMARKABLE DAY BACK TO BACK PRIME HITS 🔥 ✔️ SET YOUR DAILY GOAL REAL EXPECTATIONS ACCEPT THE RISK AND PRIME TECHNICALS",
-      "has_media": false,
-      "version": "3f51be77ff865bcd",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44517,
-      "posted_at": "2026-11-17T06:45:55+00:00",
-      "excerpt": "🏥 MAX HEALTHCARE | 5-DAY RALLY CONTINUES 📅 17 NOVEMBER 2026 🚀 STOCK IN ACTION 🔹 Shares rise 3% to ₹1,039 for the 5th consecutive session. 🔹 Stock gains nearly 12% in the last 5 trading sessions. 🔹 Q2 FY27 Network Revenue jumps 20% to ₹3,219 Cr. 🔹 Network PAT rises 10.34% to ₹448 Cr. 📈 WHY THE RALLY? Healthcare stocks see sustained buying amid expectations that hospitals may increase prices of other services to offset the impact of oncology drug price caps. ⚡️ EBITDA impact from price caps could reduce from an estimated 7% to around 2%. 📌 MARKET INSIGHT Strong Q2 earnings and expectations of limited margin impact are keeping Max Healthcare in focus. Source: Moneycontrol Date: 17 November 2026",
-      "has_media": false,
-      "version": "cd635b5eab5cd739",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "MAX HEALTHCARE",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-17T08:08:15.331114+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155206,
-      "posted_at": "2026-11-17T06:42:18+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155205,
-      "posted_at": "2026-11-17T06:30:48+00:00",
-      "excerpt": "Sensex Sensex 82700 ce 540-560 support 300 view 700 .Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "04efe89c3489dbdd",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "Sensex",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-17T08:08:15.331114+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155204,
-      "posted_at": "2026-11-17T06:29:16+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155203,
-      "posted_at": "2026-11-17T06:28:25+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137113,
-      "posted_at": "2026-11-17T06:19:10+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155202,
-      "posted_at": "2026-11-17T06:19:10+00:00",
-      "excerpt": "Indhotel Indhotel .indhotel cash above 910 support 890 view 935 .Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "176d59c4cb1d6225",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "Indhotel",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-17T08:08:15.331114+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64803,
-      "posted_at": "2026-11-17T06:16:29+00:00",
-      "excerpt": "panic Retailers sold ₹22,000 Cr worth of equities in November highest selling in 2.5 yrs.. 😳 Reason why Index up stocks down.. FII bought 79000 cr in 8 session 🥸",
-      "has_media": false,
-      "version": "a58119c168209657",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00"
     }
   ]
 }
