@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T10:03:40.810654+00:00",
+  "updated_at": "2026-11-30T11:16:25.712705+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-29T22:25:22.588449+00:00",
@@ -9738,37 +9738,37 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137601,
+      "newest_id": 137604,
       "gap_detected": false,
-      "checked_at": "2026-11-30T10:03:40.810654+00:00",
-      "last_success": "2026-11-30T10:03:40.810654+00:00"
+      "checked_at": "2026-11-30T11:16:25.712705+00:00",
+      "last_success": "2026-11-30T11:16:25.712705+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 18575,
+      "newest_id": 18576,
       "gap_detected": false,
-      "checked_at": "2026-11-30T10:03:40.810654+00:00",
-      "last_success": "2026-11-30T10:03:40.810654+00:00"
+      "checked_at": "2026-11-30T11:16:25.712705+00:00",
+      "last_success": "2026-11-30T11:16:25.712705+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44639,
+      "newest_id": 44641,
       "gap_detected": false,
-      "checked_at": "2026-11-30T10:03:40.810654+00:00",
-      "last_success": "2026-11-30T10:03:40.810654+00:00"
+      "checked_at": "2026-11-30T11:16:25.712705+00:00",
+      "last_success": "2026-11-30T11:16:25.712705+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113329,
+      "newest_id": 113331,
       "gap_detected": false,
-      "checked_at": "2026-11-30T10:03:40.810654+00:00",
-      "last_success": "2026-11-30T10:03:40.810654+00:00"
+      "checked_at": "2026-11-30T11:16:25.712705+00:00",
+      "last_success": "2026-11-30T11:16:25.712705+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9776,26 +9776,26 @@
       "pages": 1,
       "newest_id": 155497,
       "gap_detected": false,
-      "checked_at": "2026-11-30T10:03:40.810654+00:00",
-      "last_success": "2026-11-30T10:03:40.810654+00:00"
+      "checked_at": "2026-11-30T11:16:25.712705+00:00",
+      "last_success": "2026-11-30T11:16:25.712705+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65108,
+      "newest_id": 65111,
       "gap_detected": false,
-      "checked_at": "2026-11-30T10:03:40.810654+00:00",
-      "last_success": "2026-11-30T10:03:40.810654+00:00"
+      "checked_at": "2026-11-30T11:16:25.712705+00:00",
+      "last_success": "2026-11-30T11:16:25.712705+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13736,
+      "newest_id": 13740,
       "gap_detected": false,
-      "checked_at": "2026-11-30T10:03:40.810654+00:00",
-      "last_success": "2026-11-30T10:03:40.810654+00:00"
+      "checked_at": "2026-11-30T11:16:25.712705+00:00",
+      "last_success": "2026-11-30T11:16:25.712705+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9803,22 +9803,176 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-11-30T10:03:40.810654+00:00",
+      "checked_at": "2026-11-30T11:16:25.712705+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-11-30",
-    "requests_today": 6,
+    "requests_today": 7,
     "cooldown_until": null,
-    "last_success": "2026-11-30T10:03:40.810654+00:00",
-    "last_attempt": "2026-11-30T10:03:40.810654+00:00",
+    "last_success": "2026-11-30T11:16:25.712705+00:00",
+    "last_attempt": "2026-11-30T11:16:25.712705+00:00",
     "last_error": null,
-    "pending": 11,
+    "pending": 3,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "motilaloswalofficial",
+      "message_id": 18576,
+      "posted_at": "2026-11-30T11:14:13+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137604,
+      "posted_at": "2026-11-30T10:52:28+00:00",
+      "excerpt": "🚀 THE WEALTH ON AUTOPILOT 2.0 – WORKSHOP (For the 1st time it's open for all earlier this was accessible for StockPro's Course Members only) 💸 A Special Pre-Launch Event for StockPro Members & Their Families! (Everyone should attend this workshop) 📅 Tuesday…",
+      "has_media": false,
+      "version": "8ee9486a632683d5",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137603,
+      "posted_at": "2026-11-30T10:47:24+00:00",
+      "excerpt": "🚀 THE WEALTH ON AUTOPILOT 2.0 – WORKSHOP (For the 1st time it's open for all earlier this was accessible for StockPro's Course Members only) 💸 A Special Pre-Launch Event for StockPro Members & Their Families! (Everyone should attend this workshop) 📅 Tuesday, 1st December 2026 ⏰ 7:00 PM – 8:30 PM 🎟 Only 500 Seats Available 💰 Entry Fee: Just ₹49! Discover an algorithm-based approach to systematic trading, understand how automation works, and explore a new way of analysing market opportunities. The Algo follows a low-frequency approach, placing approximately 4 trades per month, helping keep brokerage costs relatively low; past performance claims of 12–14% over last four weeks should be independ",
+      "has_media": false,
+      "version": "3a85aa0ffd807901",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137602,
+      "posted_at": "2026-11-30T10:47:22+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13740,
+      "posted_at": "2026-11-30T10:46:24+00:00",
+      "excerpt": "Q2FY27 GDP DATA Q2 Real GDP Growth At 7.9% Vs CNBC-TV18 Poll Of 7.8% Q2 Real GDP Growth At 7.9% Vs 8.3% (YoY) & Vs 7.8% (QoQ) Q2 Real GVA Growth At 7.8% Vs CNBC-TV18 Poll Of 8% Q2 GVA At 7.8% Vs 8.6% (YoY) & Vs 8.2% (QoQ)",
+      "has_media": false,
+      "version": "10e8eeb1684f6012",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13739,
+      "posted_at": "2026-11-30T10:42:14+00:00",
+      "excerpt": "Q2FY27 GDP DATA Q2 Real GDP Growth At 7.9% Vs CNBC-TV18 Poll Of 7.8% Q2 Real GDP Growth At 7.9% Vs 8.3% (YoY) & Vs 7.8% (QoQ) Q2 Real GVA Growth At 7.8% Vs CNBC-TV18 Poll Of 8% Q2 GVA At 7.8% Vs 8.6% (YoY) & Vs 8.2% (QoQ)",
+      "has_media": false,
+      "version": "10e8eeb1684f6012",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44641,
+      "posted_at": "2026-11-30T10:38:45+00:00",
+      "excerpt": "Nifty ने बनाया मेरा Favourite Expiry Setup | Nifty Life High पर, गलती मत करना! 😱 कल क्या करें? [link]",
+      "has_media": false,
+      "version": "80842cb653913c9e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65111,
+      "posted_at": "2026-11-30T10:37:11+00:00",
+      "excerpt": "🚨 India will release GDP data for Q2 FY27 (July–Sep) tomorrow. Economists expect real GDP growth of around 7.5-7.7% for Q2 FY27 (July-Sep), slightly below Q1's 7.8%.",
+      "has_media": false,
+      "version": "5dfee62107c5be90",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65110,
+      "posted_at": "2026-11-30T10:32:38+00:00",
+      "excerpt": "CANTABIL Retail If cross 255 it will pick momentum All textile stocks are bulls",
+      "has_media": true,
+      "version": "ac8941b5684734df",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13738,
+      "posted_at": "2026-11-30T10:22:44+00:00",
+      "excerpt": "🚀 🚀",
+      "has_media": true,
+      "version": "984146584e7aace8",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13737,
+      "posted_at": "2026-11-30T10:21:09+00:00",
+      "excerpt": "Bahut se stock me aaj closing ke time achanak jump ya giravat dekhne ko mili hai Kyuki aaj msci rebalancing hui hai is vajah se aakhri time par volitility jayada dekhne ko mili",
+      "has_media": false,
+      "version": "010187f5ce363d0f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44640,
+      "posted_at": "2026-11-30T10:11:01+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113331,
+      "posted_at": "2026-11-30T10:04:52+00:00",
+      "excerpt": "GOVT PSU UNITS BLAST",
+      "has_media": false,
+      "version": "740adbeb4a5a6adf",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113330,
+      "posted_at": "2026-11-30T10:03:59+00:00",
+      "excerpt": "SRF REC ROCKET 🚀 MOVES",
+      "has_media": false,
+      "version": "4eea46b3f4bd8319",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-11-30T11:16:25.712705+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65108,
@@ -9850,7 +10004,18 @@
       "version": "dab0bbc5d486be39",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-30T10:03:40.810654+00:00"
+      "observed_at": "2026-11-30T10:03:40.810654+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "TexmacoRail",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T11:16:25.712705+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -9938,7 +10103,18 @@
       "version": "22c787386399ea8b",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-30T10:03:40.810654+00:00"
+      "observed_at": "2026-11-30T10:03:40.810654+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T11:16:25.712705+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -9949,7 +10125,18 @@
       "version": "d3667277e1dd0bfa",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-30T10:03:40.810654+00:00"
+      "observed_at": "2026-11-30T10:03:40.810654+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "HAL",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T11:16:25.712705+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -9982,7 +10169,18 @@
       "version": "0d3efe8e4e8160cf",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-30T10:03:40.810654+00:00"
+      "observed_at": "2026-11-30T10:03:40.810654+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "SHUKRA Medtech",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 88.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T11:16:25.712705+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -10037,7 +10235,18 @@
       "version": "141d6e9a063d4b02",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-30T10:03:40.810654+00:00"
+      "observed_at": "2026-11-30T10:03:40.810654+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "Oil",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T11:16:25.712705+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -10306,7 +10515,18 @@
       "version": "eda995043d1c2b23",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00"
+      "observed_at": "2026-11-30T08:49:39.220844+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "URBAN COMPANY",
+        "entry_as_posted": null,
+        "first_target": 185.0,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T11:16:25.712705+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -10317,7 +10537,18 @@
       "version": "dec036a85ed1e286",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00"
+      "observed_at": "2026-11-30T08:49:39.220844+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "Banknifty",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T11:16:25.712705+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -10339,7 +10570,18 @@
       "version": "fef4ac9c0ec09504",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00"
+      "observed_at": "2026-11-30T08:49:39.220844+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Sobha",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-11-30T11:16:25.712705+00:00"
+      }
     },
     {
       "channel": "motilaloswalofficial",
@@ -32828,206 +33070,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-17T09:24:33.144606+00:00"
       }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112907,
-      "posted_at": "2026-11-17T05:49:20+00:00",
-      "excerpt": "now heavy weights joins the rally",
-      "has_media": false,
-      "version": "ad18ae8110a0a37a",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112906,
-      "posted_at": "2026-11-17T05:48:50+00:00",
-      "excerpt": "800 points on sensex ?",
-      "has_media": false,
-      "version": "fd7d3db604f645b7",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137108,
-      "posted_at": "2026-11-17T05:48:03+00:00",
-      "excerpt": "POSITIONAL TRADE PACE DIGITECH (PACEDIGITK) Looks Good ABOVE 178.5 SL 160 Targets  185-190-195-200-210 Hold few weeks Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past…",
-      "has_media": false,
-      "version": "e9e6fc0f88fc5b97",
-      "category": "watch",
-      "symbol_candidate": "PACEDIGITK",
-      "stop_loss": 160.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "PACE DIGITECH",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 160.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-17T08:08:15.331114+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13610,
-      "posted_at": "2026-11-17T05:44:59+00:00",
-      "excerpt": "⚡ KPI GREEN ENERGY – Q2 Business Update and future growth forecasts Share India Securities has maintained its BUY recommendation on KPI Green Energy. 📍 CMP: ₹315 | Resistance : ₹480–₹500 | 📊 Q2 FY27 Highlights: - Revenue grew 15% YoY to ₹727 Cr. - EBITDA surged 22% YoY to ₹283 Cr. - EBITDA margin improved to 38.2%. - PAT stood at ₹92 Cr. 🌿 What’s Driving the Growth Story? - 508 MW Gujarat wind asset acquisition worth ₹2,410 Cr. - Renewable portfolio scaled up to 8.33 GW. - H1 IPP generation surpassed FY26 full-year generation by 31%. - BESS portfolio reached 565 MW / 1,130 MWh. - ₹2,646 Cr worth of new solar EPC orders secured. 📈 Projected Growth (FY26–FY28E): Revenue CAGR: ~40% PAT CAGR: ~3",
-      "has_media": true,
-      "version": "ed3693fb16ffffac",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "KPI GREEN ENERGY",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-17T09:24:33.144606+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13609,
-      "posted_at": "2026-11-17T05:44:47+00:00",
-      "excerpt": "NUPUR RECYCLERS – REVENUE & LFP RECYCLING EXPANSION FY27 revenue target: ₹400+ Cr. FY28 revenue target: ₹700–800 Cr. FY29 revenue target: ₹1,000 Cr. Targets 7–8% PAT margin. 6,000 MTPA LFP recycling plant expected to commence operations in Q4 FY27.",
-      "has_media": false,
-      "version": "55098806c5827b26",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-17T06:50:20.767990+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "NUPUR RECYCLERS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-17T09:24:33.144606+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13608,
-      "posted_at": "2026-11-17T05:44:23+00:00",
-      "excerpt": "ADANI POWER: CO AIMS BASE LOAD POWER CAPACITY TO 45 GW BY FY32",
-      "has_media": false,
-      "version": "bd463ee322bfec7e",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T05:44:44.170400+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64801,
-      "posted_at": "2026-11-17T05:44:04+00:00",
-      "excerpt": "Selan Exploration Technology Ltd is in the business of oil & gas exploration and production 👍",
-      "has_media": true,
-      "version": "c1299ad554557a5f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T05:44:44.170400+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112905,
-      "posted_at": "2026-11-17T05:41:16+00:00",
-      "excerpt": "adani port 1924/26 crossed can see 1934/38/42 and above 1948 can see moves towards 1962/66/74+ = future levels -= no fresh buying advised",
-      "has_media": false,
-      "version": "ab65c45a7d190a7c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T05:44:44.170400+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64800,
-      "posted_at": "2026-11-17T05:36:33+00:00",
-      "excerpt": "Antelopus selan energy CMP 893 It is ready for reversal ✅",
-      "has_media": true,
-      "version": "cd63ff9c84ba6583",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T05:44:44.170400+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137107,
-      "posted_at": "2026-11-17T05:34:37+00:00",
-      "excerpt": "Fresh breakout in ASIAN PAINTs 2642",
-      "has_media": false,
-      "version": "2d8ed0a0382510d7",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-17T05:44:44.170400+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "ASIAN PAINTs",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-17T06:50:20.767990+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64799,
-      "posted_at": "2026-11-17T05:34:14+00:00",
-      "excerpt": "Do you want one blasting technical setup stock ? 😁",
-      "has_media": true,
-      "version": "28bfe82d4bcd4be8",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T05:44:44.170400+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64797,
-      "posted_at": "2026-11-17T05:30:58+00:00",
-      "excerpt": "Do you want one blasting technical setup stock ? 😁",
-      "has_media": false,
-      "version": "6c95627250ede3d1",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T05:44:44.170400+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155200,
-      "posted_at": "2026-11-17T05:26:37+00:00",
-      "excerpt": "Option BUYING ANGEL ONE 350CE CMP 9.8 Support 3 points For 12-15++ Expected 370-400",
-      "has_media": false,
-      "version": "5be0633a3065d594",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T05:44:44.170400+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137105,
-      "posted_at": "2026-11-17T05:25:05+00:00",
-      "excerpt": "NIFTY 25200 - Longs - 4.15L (Intraday - 2.46L) Shorts - 65603 (Intraday - minus 24636) 25250 - Longs - 3.10L (Intraday - 2.38L) Shorts - 57805 (Intraday - minus 22902) 25300 - Longs - 6.53L (Intraday - 5.73L) Shorts - 1.72L (Intraday - 10594) 25350 - Longs - 4.53L (Intraday - 4.27L) Shorts - 2.24L (Intraday - 1.17L) 25400 - Longs - 3.76L (Intraday - 3.53L) Shorts - 4.37L (Intraday - 2.90L) 25450 - Longs - 96363 (Intraday - 93022) Shorts - 2.77L (Intraday - 1.94L) 25500 - Longs - 88532 (Intraday - 75544) Shorts - 4.04L (Intraday - 2.07L) BANKNIFTY 61000 - Longs - 34592 (Intraday - 5563) Shorts - 20435 (Intraday - minus 2056) 61500 - Longs - 18882 (Intraday - 8367) Shorts - 12038 (Intraday - m",
-      "has_media": false,
-      "version": "9e7e4534b931e165",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T05:44:44.170400+00:00"
     }
   ]
 }
