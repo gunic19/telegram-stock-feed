@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T14:08:03.689250+00:00",
+  "updated_at": "2026-12-01T16:24:56.208923+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-30T23:14:58.365092+00:00",
@@ -9738,10 +9738,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137652,
+      "newest_id": 137655,
       "gap_detected": false,
-      "checked_at": "2026-12-01T14:08:03.689250+00:00",
-      "last_success": "2026-12-01T14:08:03.689250+00:00"
+      "checked_at": "2026-12-01T16:24:56.208923+00:00",
+      "last_success": "2026-12-01T16:24:56.208923+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9749,8 +9749,8 @@
       "pages": 1,
       "newest_id": 18578,
       "gap_detected": false,
-      "checked_at": "2026-12-01T14:08:03.689250+00:00",
-      "last_success": "2026-12-01T14:08:03.689250+00:00"
+      "checked_at": "2026-12-01T16:24:56.208923+00:00",
+      "last_success": "2026-12-01T16:24:56.208923+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9758,8 +9758,8 @@
       "pages": 1,
       "newest_id": 44660,
       "gap_detected": false,
-      "checked_at": "2026-12-01T14:08:03.689250+00:00",
-      "last_success": "2026-12-01T14:08:03.689250+00:00"
+      "checked_at": "2026-12-01T16:24:56.208923+00:00",
+      "last_success": "2026-12-01T16:24:56.208923+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9767,35 +9767,35 @@
       "pages": 1,
       "newest_id": 113409,
       "gap_detected": false,
-      "checked_at": "2026-12-01T14:08:03.689250+00:00",
-      "last_success": "2026-12-01T14:08:03.689250+00:00"
+      "checked_at": "2026-12-01T16:24:56.208923+00:00",
+      "last_success": "2026-12-01T16:24:56.208923+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155536,
+      "newest_id": 155538,
       "gap_detected": false,
-      "checked_at": "2026-12-01T14:08:03.689250+00:00",
-      "last_success": "2026-12-01T14:08:03.689250+00:00"
+      "checked_at": "2026-12-01T16:24:56.208923+00:00",
+      "last_success": "2026-12-01T16:24:56.208923+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65164,
+      "newest_id": 65168,
       "gap_detected": false,
-      "checked_at": "2026-12-01T14:08:03.689250+00:00",
-      "last_success": "2026-12-01T14:08:03.689250+00:00"
+      "checked_at": "2026-12-01T16:24:56.208923+00:00",
+      "last_success": "2026-12-01T16:24:56.208923+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13774,
+      "newest_id": 13775,
       "gap_detected": false,
-      "checked_at": "2026-12-01T14:08:03.689250+00:00",
-      "last_success": "2026-12-01T14:08:03.689250+00:00"
+      "checked_at": "2026-12-01T16:24:56.208923+00:00",
+      "last_success": "2026-12-01T16:24:56.208923+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9803,22 +9803,132 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-01T14:08:03.689250+00:00",
+      "checked_at": "2026-12-01T16:24:56.208923+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-01",
-    "requests_today": 6,
+    "requests_today": 7,
     "cooldown_until": null,
-    "last_success": "2026-12-01T14:08:03.689250+00:00",
-    "last_attempt": "2026-12-01T14:08:03.689250+00:00",
+    "last_success": "2026-12-01T16:24:56.208923+00:00",
+    "last_attempt": "2026-12-01T16:24:56.208923+00:00",
     "last_error": null,
-    "pending": 9,
+    "pending": 1,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65168,
+      "posted_at": "2026-12-01T15:51:07+00:00",
+      "excerpt": "Paracable technical setup is also good 😊 Add in just watchlist ✅",
+      "has_media": true,
+      "version": "8b67e519ae7c6778",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T16:24:56.208923+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65167,
+      "posted_at": "2026-12-01T15:39:25+00:00",
+      "excerpt": "TARIL Technical setup is positive 👀 Add in watchlist ✅",
+      "has_media": true,
+      "version": "d2bc1809ff2e7167",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T16:24:56.208923+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137655,
+      "posted_at": "2026-12-01T15:22:37+00:00",
+      "excerpt": "🔥 Today's Informative Youtube Video Out ✅ StockPro | 10-MIN STOCK STUDY [link]",
+      "has_media": false,
+      "version": "ba841535cd372177",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T16:24:56.208923+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65166,
+      "posted_at": "2026-12-01T15:19:12+00:00",
+      "excerpt": "Netanyahu is almost lost JUST IN: Trump says he had a \"very good conversation\" with Israel’s Eizenkot 90% he becomes Israel's next Prime Minister",
+      "has_media": false,
+      "version": "97e5182de10cfaec",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T16:24:56.208923+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137654,
+      "posted_at": "2026-12-01T15:11:00+00:00",
+      "excerpt": "📡 THANK YOU FOR YOUR OVERWHELMING RESPONSES- ADMISSIONS ARE CLOSED FOR NOVEMBER 2026 BATCH OF MASTER TRADER COURSE ⏳ FOR ANY QUERY 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "e678e3bb9723a5da",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T16:24:56.208923+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137653,
+      "posted_at": "2026-12-01T15:10:40+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-01T16:24:56.208923+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13775,
+      "posted_at": "2026-12-01T15:04:53+00:00",
+      "excerpt": "Fiis & Diis buying is very small today 👀",
+      "has_media": true,
+      "version": "0a1d5ce6cbb310a2",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T16:24:56.208923+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65165,
+      "posted_at": "2026-12-01T14:32:56+00:00",
+      "excerpt": "Fiis & Diis buying is very small today 👀",
+      "has_media": true,
+      "version": "0a1d5ce6cbb310a2",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T16:24:56.208923+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155538,
+      "posted_at": "2026-12-01T14:09:42+00:00",
+      "excerpt": "Again Excellent Day for Option Buyers",
+      "has_media": false,
+      "version": "c9393ab2fc389ef9",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T16:24:56.208923+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155537,
+      "posted_at": "2026-12-01T14:09:30+00:00",
+      "excerpt": "OPTION BUYING GROUP BTST HAL 5200CE 223 to 290 🔥 🔥 🔥 Shriram Fin 900PE 20 to 27 🔥 🔥 INTRADAY Data Pattern 4400CE 280 to 310 🔥 🔥 BHEL 440CE 20.5 to 23 🔥 🔥 Power INDIA 35000CE 760 to 810 🔥 🔥 Marico 940CE 23.5 to 20 ❌ SX 84200CE 720 to 780 🔥 🔥 Nifty 25800CE 188 to 240 🔥 🔥 🔥 25900CE 65 to 40 ❌",
+      "has_media": false,
+      "version": "ab7aa3fbd16ee79c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T16:24:56.208923+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 137652,
@@ -9938,7 +10048,18 @@
       "version": "5022d2b2152873fe",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-01T11:57:07.090763+00:00"
+      "observed_at": "2026-12-01T11:57:07.090763+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "DREDGING CORP",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-01T16:24:56.208923+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -9949,7 +10070,18 @@
       "version": "cf11d75dc4d0416c",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-01T11:57:07.090763+00:00"
+      "observed_at": "2026-12-01T11:57:07.090763+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-01T16:24:56.208923+00:00"
+      }
     },
     {
       "channel": "motilaloswalofficial",
@@ -9993,7 +10125,18 @@
       "version": "b0cf0cddf53de96a",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-01T11:57:07.090763+00:00"
+      "observed_at": "2026-12-01T11:57:07.090763+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "NIFTY",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-01T16:24:56.208923+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -10558,7 +10701,18 @@
       "version": "a49e79ccf57fed6a",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
+      "observed_at": "2026-12-01T09:43:21.559323+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-01T16:24:56.208923+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -10569,7 +10723,18 @@
       "version": "a49e79ccf57fed6a",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
+      "observed_at": "2026-12-01T09:43:21.559323+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-01T16:24:56.208923+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -10736,7 +10901,18 @@
       "version": "c6b4f8350fe145a3",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
+      "observed_at": "2026-12-01T09:43:21.559323+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "ZEN TECHNOLOGY LIMITED",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-01T16:24:56.208923+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10874,7 +11050,18 @@
       "version": "7a8f2664865f6bfe",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
+      "observed_at": "2026-12-01T09:43:21.559323+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "Swiggy",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-01T16:24:56.208923+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -10885,7 +11072,18 @@
       "version": "f304d13d505e9500",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
+      "observed_at": "2026-12-01T09:43:21.559323+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "INDIGO PAINTS",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-01T16:24:56.208923+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -32351,162 +32549,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-19T06:21:47.403513+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112978,
-      "posted_at": "2026-11-19T05:14:41+00:00",
-      "excerpt": "HEADING 300+",
-      "has_media": true,
-      "version": "9795c3ceb2774c06",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13639,
-      "posted_at": "2026-11-19T05:14:11+00:00",
-      "excerpt": "Metals will be under pressure Massive sell off in copper, aluminium",
-      "has_media": true,
-      "version": "7bfb4a28d2523ae3",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-19T10:44:34.119138+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13638,
-      "posted_at": "2026-11-19T05:13:16+00:00",
-      "excerpt": "Orient Green Power Company Ltd – APTEL ORDER IN FAVOUR OF MATERIAL SUBSIDIARY APTEL rules in favour of Beta Wind Farm Private Limited regarding withheld wind-power payments: - Total estimated receivable: INR 12.98 Cr (including principal and interest) - Withheld principal amount: INR 5.93 Cr - Interest claimed up to March 2022: INR 3.09 Cr - Interest from April 2022 to October 2026: INR 3.96 Cr - Dispute involves 50.4 MW wind project in Andhra Pradesh - Order directs APSPDCL to release payments at applicable PPA tariff",
-      "has_media": false,
-      "version": "4f99a4cc87674d0b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64844,
-      "posted_at": "2026-11-19T05:13:02+00:00",
-      "excerpt": "SEBI chief: Working on strengthening corporate governance Good regulations should not impose unnecessary costs Regulatory reforms alone cannot address emerging challenges",
-      "has_media": false,
-      "version": "97b82fdac6365472",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137208,
-      "posted_at": "2026-11-19T05:12:12+00:00",
-      "excerpt": "POSITIONAL TRADE HAVELLS Looks Good ABOVE 1170 SL 1160 Targets  5-10-15-20 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers…",
-      "has_media": false,
-      "version": "9a58b576de9825ec",
-      "category": "watch",
-      "symbol_candidate": "HAVELLS",
-      "stop_loss": 1160.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "HAVELLS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 1160.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-19T08:48:04.289026+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64843,
-      "posted_at": "2026-11-19T05:11:22+00:00",
-      "excerpt": "AUTO stocks continuously 🔥 🔥",
-      "has_media": false,
-      "version": "eecb04f25c2f03f9",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64842,
-      "posted_at": "2026-11-19T05:09:15+00:00",
-      "excerpt": "Today is a sensex weekly expiry so we may see volatility in the main indices. Nifty strong support near 25000. It can travel in the range. Dollar index near 104 negative for commodities. Small & midcap stocks may show weakness only selected stocks can…",
-      "has_media": true,
-      "version": "b2f6c81f44cec783",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137207,
-      "posted_at": "2026-11-19T05:09:03+00:00",
-      "excerpt": "POSITIONAL TRADE EICHER Motors Looks Good ABOVE 7780 SL 7600 Targets  100-200-300-400-500 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross…",
-      "has_media": false,
-      "version": "840a12b23098d6d8",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "EICHER Motors",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 7600.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-19T10:44:34.119138+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64841,
-      "posted_at": "2026-11-19T05:02:38+00:00",
-      "excerpt": "Iranian cyberattacker using Undersea Internet cable to sabotage by using traffic rerouting , Injecting bugs , copying transmitted Signal... 10-20 global cyber attackers groups from different countries are hacking USA & Israeli Defence, Financial, Broadcasting…",
-      "has_media": false,
-      "version": "19de1a9c97b42c55",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-19T05:07:37.142799+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137206,
-      "posted_at": "2026-11-19T05:02:23+00:00",
-      "excerpt": "POSITIONAL TRADE SUN TV Looks Good ABOVE 705 SL 650 Targets  730-750-775-800 Hold few weeks Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers with good volumes.",
-      "has_media": false,
-      "version": "c7b3100d33ad6789",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-19T05:07:37.142799+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "SUN TV",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 650.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-19T05:07:37.142799+00:00"
-      }
     }
   ]
 }
