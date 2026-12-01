@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T00:10:57.869542+00:00",
+  "updated_at": "2026-12-01T02:24:40.515543+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-30T23:14:58.365092+00:00",
@@ -9738,10 +9738,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137612,
+      "newest_id": 137613,
       "gap_detected": false,
-      "checked_at": "2026-12-01T00:10:57.869542+00:00",
-      "last_success": "2026-12-01T00:10:57.869542+00:00"
+      "checked_at": "2026-12-01T02:24:40.515543+00:00",
+      "last_success": "2026-12-01T02:24:40.515543+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9749,8 +9749,8 @@
       "pages": 1,
       "newest_id": 18576,
       "gap_detected": false,
-      "checked_at": "2026-12-01T00:10:57.869542+00:00",
-      "last_success": "2026-12-01T00:10:57.869542+00:00"
+      "checked_at": "2026-12-01T02:24:40.515543+00:00",
+      "last_success": "2026-12-01T02:24:40.515543+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9758,17 +9758,17 @@
       "pages": 1,
       "newest_id": 44641,
       "gap_detected": false,
-      "checked_at": "2026-12-01T00:10:57.869542+00:00",
-      "last_success": "2026-12-01T00:10:57.869542+00:00"
+      "checked_at": "2026-12-01T02:24:40.515543+00:00",
+      "last_success": "2026-12-01T02:24:40.515543+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113338,
+      "newest_id": 113341,
       "gap_detected": false,
-      "checked_at": "2026-12-01T00:10:57.869542+00:00",
-      "last_success": "2026-12-01T00:10:57.869542+00:00"
+      "checked_at": "2026-12-01T02:24:40.515543+00:00",
+      "last_success": "2026-12-01T02:24:40.515543+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9776,17 +9776,17 @@
       "pages": 1,
       "newest_id": 155500,
       "gap_detected": false,
-      "checked_at": "2026-12-01T00:10:57.869542+00:00",
-      "last_success": "2026-12-01T00:10:57.869542+00:00"
+      "checked_at": "2026-12-01T02:24:40.515543+00:00",
+      "last_success": "2026-12-01T02:24:40.515543+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65122,
+      "newest_id": 65124,
       "gap_detected": false,
-      "checked_at": "2026-12-01T00:10:57.869542+00:00",
-      "last_success": "2026-12-01T00:10:57.869542+00:00"
+      "checked_at": "2026-12-01T02:24:40.515543+00:00",
+      "last_success": "2026-12-01T02:24:40.515543+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9794,8 +9794,8 @@
       "pages": 1,
       "newest_id": 13749,
       "gap_detected": false,
-      "checked_at": "2026-12-01T00:10:57.869542+00:00",
-      "last_success": "2026-12-01T00:10:57.869542+00:00"
+      "checked_at": "2026-12-01T02:24:40.515543+00:00",
+      "last_success": "2026-12-01T02:24:40.515543+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9803,22 +9803,99 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-01T00:10:57.869542+00:00",
+      "checked_at": "2026-12-01T02:24:40.515543+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-01",
-    "requests_today": 0,
+    "requests_today": 1,
     "cooldown_until": null,
-    "last_success": "2026-11-30T15:10:01.764816+00:00",
-    "last_attempt": "2026-11-30T15:10:01.764816+00:00",
+    "last_success": "2026-12-01T02:24:40.515543+00:00",
+    "last_attempt": "2026-12-01T02:24:40.515543+00:00",
     "last_error": null,
     "pending": 0,
-    "status": "idle",
-    "message": "No text shortlisted for AI."
+    "status": "ok",
+    "message": "AI processed 1/1 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65124,
+      "posted_at": "2026-12-01T02:15:42+00:00",
+      "excerpt": "Nifty capital market index has given more than 24% highest return since the Nifty reverse from 22200. Insider has LTCG & STT cut information incoming budget 👀 Capital market index ~ India long term growth story 😍",
+      "has_media": false,
+      "version": "9828de69bebf5d9c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T02:24:40.515543+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65123,
+      "posted_at": "2026-12-01T02:12:46+00:00",
+      "excerpt": "NOMURA ON INDIA GDP ; RAISES FY27 GROWTH FORECAST TO 7.5% FROM 7% • FY27 GDP GROWTH: Nomura raises India's GDP growth forecast to 7.5% from 7%. • FY28 OUTLOOK: Expects GDP growth to moderate to 6.7%, reflecting emerging economic headwinds. • GROWTH RISKS: Weak monsoons, rising food inflation, fiscal consolidation and monetary tightening expected to weigh on consumption and economic growth. • INFLATION OUTLOOK: Expects headline inflation to remain above 6% for at least two quarters. • AGRICULTURE: Rabi sowing is tracking 9% below last year's level, raising concerns over agricultural output and food prices. • CONSUMPTION: Persistent inflation and tighter monetary conditions could pressure hous",
+      "has_media": false,
+      "version": "773554c363db0778",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T02:24:40.515543+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137613,
+      "posted_at": "2026-12-01T02:03:01+00:00",
+      "excerpt": "❇️ Register for Today's LIVE Market Session with StockPro Chief Mentor Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) [link] ❇️ 𝗗𝗜𝗦𝗖𝗨𝗦𝗦𝗜𝗢𝗡 𝗧𝗢𝗣𝗜𝗖𝗦- ⚜️ Early Morning Stock Market Discussions ⚜️ Early Morning Stock Selection Session ⚜️ LIVE QnA Regarding upcoming Master Trader Course? Timings: 10:00 AM -11:00 AM (Today) 📲 Register Now Via This Link [link]",
+      "has_media": true,
+      "version": "a2e04f2a38c1e509",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T02:24:40.515543+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113341,
+      "posted_at": "2026-12-01T01:53:09+00:00",
+      "excerpt": "🌅 Morning Commentary 01.12.2026 🌅 💐 Welcome to the Last Month of 2026 = beginning of December 💐 ✅ Gift Nifty showing Flat to negative Opening = Actual opening may be different.... ✅ We may see nifty now inching towards ATH and surpassing it ... Heavy weight stocks hold the key = Reliance / Infosys / Bank Nifty / FMCG Stocks ✅ December is the month of Celebrations and Parties = Stocks to be in Focus Liquor / Pizza / Food Delivery / Aviation / Hotels etc Liquor = Radico Khaitan / United Spirits / Allied Blenders Pizza = Jubilant Food Food Delivery = Swiggy / Eternal Aviation = Indigo (but remember hang over of Adani hitting airline business is there ) Hotels = Indian Hotels / Taj GVK / Juniper",
+      "has_media": false,
+      "version": "f10cca91f0b9f1f1",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-01T02:24:40.515543+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-01T02:24:40.515543+00:00"
+      }
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113340,
+      "posted_at": "2026-12-01T01:42:04+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-01T02:24:40.515543+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113339,
+      "posted_at": "2026-12-01T00:41:54+00:00",
+      "excerpt": "Suprabhat 🌅 investors 🙏 💐",
+      "has_media": false,
+      "version": "246f7ef470dda864",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T02:24:40.515543+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65122,
@@ -32922,94 +32999,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-17T09:24:33.144606+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112917,
-      "posted_at": "2026-11-17T08:15:09+00:00",
-      "excerpt": "Analyst are now predicting Gold below 100k Silver below 150k",
-      "has_media": false,
-      "version": "6f69ef78fa6e91d6",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T09:24:33.144606+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137116,
-      "posted_at": "2026-11-17T08:11:48+00:00",
-      "excerpt": "POSITIONAL TRADE EICHER Motors Looks Good ABOVE 7780 SL 7600 Targets  100-200-300-400-500 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers with good volumes.",
-      "has_media": false,
-      "version": "6970fa468e1f44a8",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-17T09:24:33.144606+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "EICHER Motors",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 7600.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-17T11:27:50.234702+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112916,
-      "posted_at": "2026-11-17T08:10:37+00:00",
-      "excerpt": "Source Mr Summit mehrotra ex cnbc awaz",
-      "has_media": false,
-      "version": "f692ab654d19e2c3",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T09:24:33.144606+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112915,
-      "posted_at": "2026-11-17T08:10:17+00:00",
-      "excerpt": "Strong Guidance, But Share Down 50% Oswal Pump: -66% Oriana Power: -62% Jeena Seekho: -61% Inox Wind: -61% Latent View: -60% KEC International: -60% KPIT Tech: -58% HG Infra: -56% Newgen Soft: -55% Vikram Solar: -55% Swiggy: -55% Inox Green: -55% Intellect Design: -54% Shakti Pump: -53% PI Ind: -53% Brainbees: -52% Keynes Tech: -53% CE Info: -50% RVNL: -50%",
-      "has_media": false,
-      "version": "3be395f4a3386e01",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T09:24:33.144606+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155211,
-      "posted_at": "2026-11-17T08:09:40+00:00",
-      "excerpt": "🚨 SEBI MAY TIGHTEN RULES ON MARGIN TRADING (MTF) 👉 SEBI is considering stricter rules for buying stocks using borrowed money (MTF). Possible Impact: SEBI may link MTF limits to a stock's free-float market value. Retail investors may get lower leverage, meaning they will have to invest more money from their own pocket. Stocks with high MTF exposure may face selling pressure. Small and mid-cap stocks could be more affected. Brokers earning a major portion of their revenue from MTF may see an impact.",
-      "has_media": false,
-      "version": "e93a317f1f79c8fc",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-17T09:24:33.144606+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-17T11:27:50.234702+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13619,
-      "posted_at": "2026-11-17T07:57:09+00:00",
-      "excerpt": "Aether Industries Ltd – FACILITY DEVELOPMENT AND SUPPLY AGREEMENT FOR DRAG REDUCING AGENTS Aether Industries has entered into a long-term Facility Development and Supply Agreement with Baker Petrolite LLC, a Baker Hughes company, to establish India’s first dedicated manufacturing facility for Drag Reducing Agents (DRAs): - Aether will set up and operate a dedicated manufacturing plant at its Site Magnum (Site 5) in Panoli, Gujarat. - Under the agreement, Aether will serve as the exclusive manufacturing supplier for Baker Petrolite’s DRA program. - The partnership aims to strengthen domestic manufacturing capabilities for high-value specialty chemicals used in crude oil and refined product pi",
-      "has_media": false,
-      "version": "999a9a94e435d4ed",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-17T08:08:15.331114+00:00"
     }
   ]
 }
