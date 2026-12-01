@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T16:24:56.208923+00:00",
+  "updated_at": "2026-12-01T18:30:34.861958+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-11-30T23:14:58.365092+00:00",
@@ -9738,10 +9738,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137655,
+      "newest_id": 137657,
       "gap_detected": false,
-      "checked_at": "2026-12-01T16:24:56.208923+00:00",
-      "last_success": "2026-12-01T16:24:56.208923+00:00"
+      "checked_at": "2026-12-01T18:30:34.861958+00:00",
+      "last_success": "2026-12-01T18:30:34.861958+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9749,8 +9749,8 @@
       "pages": 1,
       "newest_id": 18578,
       "gap_detected": false,
-      "checked_at": "2026-12-01T16:24:56.208923+00:00",
-      "last_success": "2026-12-01T16:24:56.208923+00:00"
+      "checked_at": "2026-12-01T18:30:34.861958+00:00",
+      "last_success": "2026-12-01T18:30:34.861958+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9758,8 +9758,8 @@
       "pages": 1,
       "newest_id": 44660,
       "gap_detected": false,
-      "checked_at": "2026-12-01T16:24:56.208923+00:00",
-      "last_success": "2026-12-01T16:24:56.208923+00:00"
+      "checked_at": "2026-12-01T18:30:34.861958+00:00",
+      "last_success": "2026-12-01T18:30:34.861958+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9767,26 +9767,26 @@
       "pages": 1,
       "newest_id": 113409,
       "gap_detected": false,
-      "checked_at": "2026-12-01T16:24:56.208923+00:00",
-      "last_success": "2026-12-01T16:24:56.208923+00:00"
+      "checked_at": "2026-12-01T18:30:34.861958+00:00",
+      "last_success": "2026-12-01T18:30:34.861958+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155538,
+      "newest_id": 155539,
       "gap_detected": false,
-      "checked_at": "2026-12-01T16:24:56.208923+00:00",
-      "last_success": "2026-12-01T16:24:56.208923+00:00"
+      "checked_at": "2026-12-01T18:30:34.861958+00:00",
+      "last_success": "2026-12-01T18:30:34.861958+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65168,
+      "newest_id": 65174,
       "gap_detected": false,
-      "checked_at": "2026-12-01T16:24:56.208923+00:00",
-      "last_success": "2026-12-01T16:24:56.208923+00:00"
+      "checked_at": "2026-12-01T18:30:34.861958+00:00",
+      "last_success": "2026-12-01T18:30:34.861958+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9794,8 +9794,8 @@
       "pages": 1,
       "newest_id": 13775,
       "gap_detected": false,
-      "checked_at": "2026-12-01T16:24:56.208923+00:00",
-      "last_success": "2026-12-01T16:24:56.208923+00:00"
+      "checked_at": "2026-12-01T18:30:34.861958+00:00",
+      "last_success": "2026-12-01T18:30:34.861958+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9803,22 +9803,110 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-01T16:24:56.208923+00:00",
+      "checked_at": "2026-12-01T18:30:34.861958+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-01",
-    "requests_today": 7,
+    "requests_today": 8,
     "cooldown_until": null,
-    "last_success": "2026-12-01T16:24:56.208923+00:00",
-    "last_attempt": "2026-12-01T16:24:56.208923+00:00",
+    "last_success": "2026-12-01T18:30:34.861958+00:00",
+    "last_attempt": "2026-12-01T18:30:34.861958+00:00",
     "last_error": null,
-    "pending": 1,
+    "pending": 0,
     "status": "ok",
-    "message": "AI processed 8/8 shortlisted posts; outputs unverified."
+    "message": "AI processed 1/1 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65174,
+      "posted_at": "2026-12-01T18:13:32+00:00",
+      "excerpt": "Major central banks fear cyberattacks will shut down the world's payment systems",
+      "has_media": true,
+      "version": "98e8d6213a4e2503",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T18:30:34.861958+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65173,
+      "posted_at": "2026-12-01T17:40:09+00:00",
+      "excerpt": "DOLLAR index is super bullish 😒",
+      "has_media": false,
+      "version": "c1b701f0c64174d9",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T18:30:34.861958+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137657,
+      "posted_at": "2026-12-01T17:03:04+00:00",
+      "excerpt": "📡 THANK YOU FOR YOUR OVERWHELMING RESPONSES- ADMISSIONS ARE CLOSED FOR NOVEMBER 2026 BATCH OF MASTER TRADER COURSE ⏳ FOR ANY QUERY 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "e678e3bb9723a5da",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T18:30:34.861958+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137656,
+      "posted_at": "2026-12-01T17:02:44+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-01T18:30:34.861958+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65171,
+      "posted_at": "2026-12-01T16:57:43+00:00",
+      "excerpt": "Netanyahu is almost lost JUST IN: Trump says he had a \"very good conversation\" with Israel’s Eizenkot 90% he becomes Israel's next Prime Minister",
+      "has_media": false,
+      "version": "97e5182de10cfaec",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T18:30:34.861958+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155539,
+      "posted_at": "2026-12-01T16:48:41+00:00",
+      "excerpt": "Stock Gainers (SEBI REGISTERED) ⭐️ Live Analysis of 1st DEC 1. OPTION ANALYSIS MIDCP 14700CE 308 TO 260 ➖ SYRMA TECH 1560CE 90 TO 105 🔥 KOTAK 500CE 28.5 TO 25.60 NIFTY 25800CE 107 TO 180 🔥 POWER INDIA 34000CE 1150 TO made high 1205 🔥 2.STOCK FUTURE & EQUITY CASH ANALYSIS INDO-MIN 1400 TO made high 1455 🔥 RATNAVEER ENGINEERING 391 TO 450 🔥 BBOX 929 TO made high 948 🔥 Note: Those who are tracking our Live Analysis please read our disclaimer Focus On the Right Analysis FOR PRIME  MEMBERSHIP PING @SG005 ✔️",
+      "has_media": false,
+      "version": "7d34221c4719966e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T18:30:34.861958+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65170,
+      "posted_at": "2026-12-01T16:39:33+00:00",
+      "excerpt": "Netanyahu is almost lost JUST IN: Trump says he had a \"very good conversation\" with Israel’s Eizenkot 90% he becomes Israel's next Prime Minister",
+      "has_media": false,
+      "version": "97e5182de10cfaec",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T18:30:34.861958+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65169,
+      "posted_at": "2026-12-01T16:30:35+00:00",
+      "excerpt": "Syncom formulation india ltd technical setup 🙏",
+      "has_media": true,
+      "version": "a699b90b465fa975",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-01T18:30:34.861958+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65168,
@@ -10169,7 +10257,18 @@
       "version": "e2e58a020fd86240",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-01T11:57:07.090763+00:00"
+      "observed_at": "2026-12-01T11:57:07.090763+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "Jsw energy",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-01T18:30:34.861958+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -32413,142 +32512,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-19T07:46:34.858173+00:00"
       }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112980,
-      "posted_at": "2026-11-19T05:29:44+00:00",
-      "excerpt": "paytm = lower circuit",
-      "has_media": false,
-      "version": "57e05c45a40d6b8a",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137214,
-      "posted_at": "2026-11-19T05:29:12+00:00",
-      "excerpt": "NIFTY 25200 - Longs - 2.00L (Intraday - 1.04L) Shorts - 1.07L (Intraday - 19218) 25250 - Longs - 90023 (Intraday - 51715) Shorts - 71485 (Intraday - 15928) 25300 - Longs - 1.35L (Intraday - 70086) Shorts - 1.49L (Intraday - 41211) 25350 - Longs - 27245 (Intraday - 10028) Shorts - 63607 (Intraday - 11376) 25400 - Longs - 48547 (Intraday - 2091) Shorts - 1.32L (Intraday - 11294) 25450 - Longs - 18644 (Intraday - minus 3457) Shorts - 49837 (Intraday - 1306) 25500 - Longs - 65204 (Intraday - 2659) Shorts - 1.87L (Intraday - minus 10378) BANKNIFTY 61000 - Longs - 38855 (Intraday - 5099) Shorts - 17186 (Intraday - 102) 61500 - Longs - 21527 (Intraday - 5308) Shorts - 8581 (Intraday - 20) 62000 - L",
-      "has_media": false,
-      "version": "9cba8600a7450e8e",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137213,
-      "posted_at": "2026-11-19T05:26:59+00:00",
-      "excerpt": "POSITIONAL TRADE SURMA SGS Looks Good ABOVE 1502 SL 1490 Targets  5-10-15-20-25-30 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers…",
-      "has_media": false,
-      "version": "19ae870da31f1194",
-      "category": "watch",
-      "symbol_candidate": "SGS",
-      "stop_loss": 1490.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "SURMA SGS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 1490.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-19T07:46:34.858173+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137212,
-      "posted_at": "2026-11-19T05:26:27+00:00",
-      "excerpt": "POSITIONAL TRADE HAVELLS Looks Good ABOVE 1170 SL 1160 Targets  5-10-15-20 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers…",
-      "has_media": false,
-      "version": "9a58b576de9825ec",
-      "category": "watch",
-      "symbol_candidate": "HAVELLS",
-      "stop_loss": 1160.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "HAVELLS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 1160.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-19T07:46:34.858173+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 112979,
-      "posted_at": "2026-11-19T05:22:24+00:00",
-      "excerpt": "BUYING ACROSS POWER SECTOR = PFC / REC / POWER GRID / ADANI POWER / TATA POWER / NTPC / COAL INDIA",
-      "has_media": false,
-      "version": "0db2b4f7b12ada9d",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155250,
-      "posted_at": "2026-11-19T05:17:03+00:00",
-      "excerpt": "Midcp midcp 14100 ce above 125-130 support 90 view 160 .Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "797eeffcb2a6c22d",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "Midcp",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-19T09:47:17.959522+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155249,
-      "posted_at": "2026-11-19T05:16:36+00:00",
-      "excerpt": "Midcp midcp 14100 ce above 125-130 support 90 view 160 .Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "797eeffcb2a6c22d",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "Midcp",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-19T10:44:34.119138+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64845,
-      "posted_at": "2026-11-19T05:15:15+00:00",
-      "excerpt": "Nifty Auto & Defense is showing strength 👀",
-      "has_media": false,
-      "version": "7f84667ee52b618c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-19T06:21:47.403513+00:00"
     }
   ]
 }
