@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T14:11:13.595561+00:00",
+  "updated_at": "2026-12-02T16:35:20.393706+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-02T00:12:50.269832+00:00",
@@ -9730,10 +9730,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137693,
+      "newest_id": 137698,
       "gap_detected": false,
-      "checked_at": "2026-12-02T14:11:13.595561+00:00",
-      "last_success": "2026-12-02T14:11:13.595561+00:00"
+      "checked_at": "2026-12-02T16:35:20.393706+00:00",
+      "last_success": "2026-12-02T16:35:20.393706+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18580,
       "gap_detected": false,
-      "checked_at": "2026-12-02T14:11:13.595561+00:00",
-      "last_success": "2026-12-02T14:11:13.595561+00:00"
+      "checked_at": "2026-12-02T16:35:20.393706+00:00",
+      "last_success": "2026-12-02T16:35:20.393706+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44683,
       "gap_detected": false,
-      "checked_at": "2026-12-02T14:11:13.595561+00:00",
-      "last_success": "2026-12-02T14:11:13.595561+00:00"
+      "checked_at": "2026-12-02T16:35:20.393706+00:00",
+      "last_success": "2026-12-02T16:35:20.393706+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,26 +9759,26 @@
       "pages": 1,
       "newest_id": 113434,
       "gap_detected": false,
-      "checked_at": "2026-12-02T14:11:13.595561+00:00",
-      "last_success": "2026-12-02T14:11:13.595561+00:00"
+      "checked_at": "2026-12-02T16:35:20.393706+00:00",
+      "last_success": "2026-12-02T16:35:20.393706+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155569,
+      "newest_id": 155570,
       "gap_detected": false,
-      "checked_at": "2026-12-02T14:11:13.595561+00:00",
-      "last_success": "2026-12-02T14:11:13.595561+00:00"
+      "checked_at": "2026-12-02T16:35:20.393706+00:00",
+      "last_success": "2026-12-02T16:35:20.393706+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65211,
+      "newest_id": 65213,
       "gap_detected": false,
-      "checked_at": "2026-12-02T14:11:13.595561+00:00",
-      "last_success": "2026-12-02T14:11:13.595561+00:00"
+      "checked_at": "2026-12-02T16:35:20.393706+00:00",
+      "last_success": "2026-12-02T16:35:20.393706+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13786,
       "gap_detected": false,
-      "checked_at": "2026-12-02T14:11:13.595561+00:00",
-      "last_success": "2026-12-02T14:11:13.595561+00:00"
+      "checked_at": "2026-12-02T16:35:20.393706+00:00",
+      "last_success": "2026-12-02T16:35:20.393706+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9795,77 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-02T14:11:13.595561+00:00",
+      "checked_at": "2026-12-02T16:35:20.393706+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-02",
-    "requests_today": 6,
-    "cooldown_until": null,
+    "requests_today": 7,
+    "cooldown_until": "2026-12-02T17:35:20.393706+00:00",
     "last_success": "2026-12-02T14:11:13.595561+00:00",
-    "last_attempt": "2026-12-02T14:11:13.595561+00:00",
-    "last_error": null,
+    "last_attempt": "2026-12-02T16:35:20.393706+00:00",
+    "last_error": "HTTP 503",
     "pending": 5,
-    "status": "ok",
-    "message": "AI processed 8/8 shortlisted posts; outputs unverified."
+    "status": "error",
+    "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155570,
+      "posted_at": "2026-12-02T16:27:22+00:00",
+      "excerpt": "OPTION BUYING GROUP BTST Nil INTRADAY KALYAN 700CE 34.5 to 40 🔥 🔥 🔥 Kalyan 740CE 20 to 24 🔥 🔥 BHEL 440CE 21.8 to 19.8 ❌ ATHER 2000CE Nil BN 63200CE 970 to 1040 🔥 🔥 Nifty 25500CE 280 to 320 🔥 🔥 SX 83900PE 620 to 660 🔥 🔥 Decent Day for Option Buyers",
+      "has_media": false,
+      "version": "007fa0dbc1a9d8cd",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-02T16:35:20.393706+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65213,
+      "posted_at": "2026-12-02T15:25:55+00:00",
+      "excerpt": "Fed infused $99 billion in banks ahead of fed meet next week 👀 Traders are expecting a 25bps rate hike in the Dec meet.",
+      "has_media": true,
+      "version": "bd3369bf4149bfba",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-02T16:35:20.393706+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65212,
+      "posted_at": "2026-12-02T15:03:33+00:00",
+      "excerpt": "Anyone can guess the stock name 👀 [link]",
+      "has_media": false,
+      "version": "97adeb9c348e1e6e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-02T16:35:20.393706+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137695,
+      "posted_at": "2026-12-02T14:54:35+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-02T16:35:20.393706+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137694,
+      "posted_at": "2026-12-02T14:26:14+00:00",
+      "excerpt": "🔥 Today's Informative Youtube Video Out ✅ StockPro | 10-MIN WATCHLIST [link]",
+      "has_media": false,
+      "version": "3e8823d17cfff811",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-02T16:35:20.393706+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 137692,
@@ -32317,107 +32372,6 @@
         "stop_loss": 1160.0,
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-20T05:48:00.370354+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64865,
-      "posted_at": "2026-11-20T04:13:31+00:00",
-      "excerpt": "Main indices may recover after gap down opening. Small & midcap can still take time to join the index rally 👍",
-      "has_media": false,
-      "version": "78890192a30894c5",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-20T04:44:48.066327+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137257,
-      "posted_at": "2026-11-20T04:12:46+00:00",
-      "excerpt": "POSITIONAL TRADE PAYTM Looks Good ABOVE 1765 SL 1645 Targets  5-10-15-20-25-30-35 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers with good volumes.",
-      "has_media": false,
-      "version": "047a32e737ccefa7",
-      "category": "watch",
-      "symbol_candidate": "PAYTM",
-      "stop_loss": 1645.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-20T04:44:48.066327+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "PAYTM",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 1645.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-20T05:48:00.370354+00:00"
-      }
-    },
-    {
-      "channel": "motilaloswalofficial",
-      "message_id": 18547,
-      "posted_at": "2026-11-20T04:10:45+00:00",
-      "excerpt": "📊 3 Things That Will Decide the Market Today 🔴 GIFT NIFTY (Gift City Cues) Gift Nifty is down 0.7%, indicating a weak opening amid sharp global market declines. Strong FII buying of over ₹1 lakh crore in 14 sessions, stable Brent crude near $92/bbl and encouraging earnings may provide support. PSU banks, cable and wire, and IT stocks remain in focus, while metal stocks may stay volatile. 🌍 Macro / Global Cues US markets fell sharply, with the Nasdaq down 2.5% and Dow declining over 1,000 points to a six-month low. Asian markets are down up to 4%, led by weakness in technology stocks and rising Japanese inflation. The dollar index has crossed 104, while gold remains near a 14-month low. Brent",
-      "has_media": false,
-      "version": "45fa56c60f6cbeca",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-20T04:44:48.066327+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-20T09:06:38.693893+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13654,
-      "posted_at": "2026-11-20T04:08:06+00:00",
-      "excerpt": "#PROMOTION 🔥 Next 10X Multibagger If you were to deploy ₹1 Crore in just ONE high-growth Small Cap stock, 🚀 Spot the next multibagger “Every 10x story begins with one unnoticed breakout.” Price below ₹100 Can join our free group for name ~ Join now 👇 Adding new members now. [link]",
-      "has_media": true,
-      "version": "a84fcb69a0af5dd5",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-20T04:44:48.066327+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-20T09:06:38.693893+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13653,
-      "posted_at": "2026-11-20T04:07:39+00:00",
-      "excerpt": "Jupiter Wagons Ltd – INR 128.61 CR REPEAT ORDER WIN Jupiter Wagons Limited has secured a repeat order worth INR 128.61 Cr from JSW (South) Rail Logistics Private Limited for the supply of railway wagons: - The order, received via a Letter of Intent, involves the manufacture and supply of 5 BFNSM1 rakes comprising 302 BFNSM1 wagons. - This is the second BFNSM1 order from the same customer, following a previous order worth INR 122.88 Cr placed in June 2026. - With this latest win, the company's cumulative order intake from the JSW Group in 2026 has reached approximately INR 399 Cr. - The company maintains a diversified order book, supported by both private sector demand and a recent INR 1,140 ",
-      "has_media": false,
-      "version": "27d414a19e9c8ae1",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-20T04:44:48.066327+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "Jupiter Wagons Ltd",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-20T09:06:38.693893+00:00"
       }
     }
   ]
