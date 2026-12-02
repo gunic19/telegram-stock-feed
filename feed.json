@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T16:35:20.393706+00:00",
+  "updated_at": "2026-12-02T18:32:35.283657+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-02T00:12:50.269832+00:00",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 137698,
       "gap_detected": false,
-      "checked_at": "2026-12-02T16:35:20.393706+00:00",
-      "last_success": "2026-12-02T16:35:20.393706+00:00"
+      "checked_at": "2026-12-02T18:32:35.283657+00:00",
+      "last_success": "2026-12-02T18:32:35.283657+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18580,
       "gap_detected": false,
-      "checked_at": "2026-12-02T16:35:20.393706+00:00",
-      "last_success": "2026-12-02T16:35:20.393706+00:00"
+      "checked_at": "2026-12-02T18:32:35.283657+00:00",
+      "last_success": "2026-12-02T18:32:35.283657+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,26 +9750,26 @@
       "pages": 1,
       "newest_id": 44683,
       "gap_detected": false,
-      "checked_at": "2026-12-02T16:35:20.393706+00:00",
-      "last_success": "2026-12-02T16:35:20.393706+00:00"
+      "checked_at": "2026-12-02T18:32:35.283657+00:00",
+      "last_success": "2026-12-02T18:32:35.283657+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113434,
+      "newest_id": 113435,
       "gap_detected": false,
-      "checked_at": "2026-12-02T16:35:20.393706+00:00",
-      "last_success": "2026-12-02T16:35:20.393706+00:00"
+      "checked_at": "2026-12-02T18:32:35.283657+00:00",
+      "last_success": "2026-12-02T18:32:35.283657+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155570,
+      "newest_id": 155571,
       "gap_detected": false,
-      "checked_at": "2026-12-02T16:35:20.393706+00:00",
-      "last_success": "2026-12-02T16:35:20.393706+00:00"
+      "checked_at": "2026-12-02T18:32:35.283657+00:00",
+      "last_success": "2026-12-02T18:32:35.283657+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9777,8 +9777,8 @@
       "pages": 1,
       "newest_id": 65213,
       "gap_detected": false,
-      "checked_at": "2026-12-02T16:35:20.393706+00:00",
-      "last_success": "2026-12-02T16:35:20.393706+00:00"
+      "checked_at": "2026-12-02T18:32:35.283657+00:00",
+      "last_success": "2026-12-02T18:32:35.283657+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13786,
       "gap_detected": false,
-      "checked_at": "2026-12-02T16:35:20.393706+00:00",
-      "last_success": "2026-12-02T16:35:20.393706+00:00"
+      "checked_at": "2026-12-02T18:32:35.283657+00:00",
+      "last_success": "2026-12-02T18:32:35.283657+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9795,44 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-02T16:35:20.393706+00:00",
+      "checked_at": "2026-12-02T18:32:35.283657+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-02",
-    "requests_today": 7,
-    "cooldown_until": "2026-12-02T17:35:20.393706+00:00",
-    "last_success": "2026-12-02T14:11:13.595561+00:00",
-    "last_attempt": "2026-12-02T16:35:20.393706+00:00",
-    "last_error": "HTTP 503",
-    "pending": 5,
-    "status": "error",
-    "message": "Gemini HTTP 503; check API/model access. Rules remain available."
+    "requests_today": 8,
+    "cooldown_until": null,
+    "last_success": "2026-12-02T18:32:35.283657+00:00",
+    "last_attempt": "2026-12-02T18:32:35.283657+00:00",
+    "last_error": null,
+    "pending": 0,
+    "status": "ok",
+    "message": "AI processed 5/5 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 113435,
+      "posted_at": "2026-12-02T17:42:23+00:00",
+      "excerpt": "Punjab election Congress: 26-27 Aap : 38-39 BJP 28-30 Akali 8-10 Up Election Bhav BJP 260 -62 SP 100-102.",
+      "has_media": false,
+      "version": "c20b3ef863c76104",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-02T18:32:35.283657+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155571,
+      "posted_at": "2026-12-02T17:12:57+00:00",
+      "excerpt": "Stock Gainers (SEBI REGISTERED) ⭐️ Live Analysis of 2nd DEC 1. OPTION ANALYSIS ATHER ENERGY 1980CE 73 TO 60 ➖ NIFTY 25500PE 180 TO 150 ➖ KALYAN 700CE 35 TO 40+ 🔥 SWIGGY 190CE 11.7 TO made high 13.1 🔥 2.STOCK FUTURE & EQUITY CASH ANALYSIS HAL 5475 TO made high 5484 🔥 SUDEEP PHARMA 1348 TO made high 1368 🔥 KMEW 689 TO 735 🔥 ATHER IND 1920 TO 1917.60 Note: Those who are tracking our Live Analysis please read our disclaimer Focus On the Right Analysis FOR PRIME  MEMBERSHIP PING @SG005 ✔️",
+      "has_media": false,
+      "version": "60f8abcb398f398d",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-02T18:32:35.283657+00:00"
+    },
     {
       "channel": "STOCKGAINERSS",
       "message_id": 155570,
@@ -9886,7 +9908,18 @@
       "version": "ba6eb03c41f1f147",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-02T14:11:13.595561+00:00"
+      "observed_at": "2026-12-02T14:11:13.595561+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-02T18:32:35.283657+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -10339,7 +10372,18 @@
       "version": "3e2f3d34ae5ec671",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-02T09:37:02.426801+00:00"
+      "observed_at": "2026-12-02T09:37:02.426801+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "SWIGGY",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-02T18:32:35.283657+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -10449,7 +10493,18 @@
       "version": "8ecea60725d232da",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-02T09:37:02.426801+00:00"
+      "observed_at": "2026-12-02T09:37:02.426801+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "SWIGGY",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-02T18:32:35.283657+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -10493,7 +10548,18 @@
       "version": "e468520859110904",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-02T09:37:02.426801+00:00"
+      "observed_at": "2026-12-02T09:37:02.426801+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "Adaniport",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-02T18:32:35.283657+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -10537,7 +10603,18 @@
       "version": "f568079d36979065",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-02T09:37:02.426801+00:00"
+      "observed_at": "2026-12-02T09:37:02.426801+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "Hal",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-02T18:32:35.283657+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -32327,52 +32404,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-20T04:44:48.066327+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155290,
-      "posted_at": "2026-11-20T04:14:04+00:00",
-      "excerpt": "Holding EICHERMOTOR CASH ONLY ABOVE 8105 SUPPORT 8000 VIEW 8200 .Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "5a0d24210f6cc57a",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-20T04:44:48.066327+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "EICHERMOTOR",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-20T06:48:23.841795+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137258,
-      "posted_at": "2026-11-20T04:13:36+00:00",
-      "excerpt": "POSITIONAL TRADE HAVELLS Looks Good ABOVE 1170 SL 1160 Targets  5-10-15-20 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers…",
-      "has_media": true,
-      "version": "b79f5cd73b3debf1",
-      "category": "watch",
-      "symbol_candidate": "HAVELLS",
-      "stop_loss": 1160.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-20T04:44:48.066327+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "HAVELLS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 1160.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-20T05:48:00.370354+00:00"
-      }
     }
   ]
 }
