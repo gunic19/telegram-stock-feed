@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T09:37:02.426801+00:00",
+  "updated_at": "2026-12-02T11:55:56.673831+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-02T00:12:50.269832+00:00",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 137689,
       "gap_detected": false,
-      "checked_at": "2026-12-02T09:37:02.426801+00:00",
-      "last_success": "2026-12-02T09:37:02.426801+00:00"
+      "checked_at": "2026-12-02T11:55:56.673831+00:00",
+      "last_success": "2026-12-02T11:55:56.673831+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,17 +9741,17 @@
       "pages": 1,
       "newest_id": 18579,
       "gap_detected": false,
-      "checked_at": "2026-12-02T09:37:02.426801+00:00",
-      "last_success": "2026-12-02T09:37:02.426801+00:00"
+      "checked_at": "2026-12-02T11:55:56.673831+00:00",
+      "last_success": "2026-12-02T11:55:56.673831+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44680,
+      "newest_id": 44682,
       "gap_detected": false,
-      "checked_at": "2026-12-02T09:37:02.426801+00:00",
-      "last_success": "2026-12-02T09:37:02.426801+00:00"
+      "checked_at": "2026-12-02T11:55:56.673831+00:00",
+      "last_success": "2026-12-02T11:55:56.673831+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,26 +9759,26 @@
       "pages": 1,
       "newest_id": 113434,
       "gap_detected": false,
-      "checked_at": "2026-12-02T09:37:02.426801+00:00",
-      "last_success": "2026-12-02T09:37:02.426801+00:00"
+      "checked_at": "2026-12-02T11:55:56.673831+00:00",
+      "last_success": "2026-12-02T11:55:56.673831+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
-      "pages": 2,
+      "pages": 1,
       "newest_id": 155569,
       "gap_detected": false,
-      "checked_at": "2026-12-02T09:37:02.426801+00:00",
-      "last_success": "2026-12-02T09:37:02.426801+00:00"
+      "checked_at": "2026-12-02T11:55:56.673831+00:00",
+      "last_success": "2026-12-02T11:55:56.673831+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65207,
+      "newest_id": 65209,
       "gap_detected": false,
-      "checked_at": "2026-12-02T09:37:02.426801+00:00",
-      "last_success": "2026-12-02T09:37:02.426801+00:00"
+      "checked_at": "2026-12-02T11:55:56.673831+00:00",
+      "last_success": "2026-12-02T11:55:56.673831+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13785,
       "gap_detected": false,
-      "checked_at": "2026-12-02T09:37:02.426801+00:00",
-      "last_success": "2026-12-02T09:37:02.426801+00:00"
+      "checked_at": "2026-12-02T11:55:56.673831+00:00",
+      "last_success": "2026-12-02T11:55:56.673831+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9795,55 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-02T09:37:02.426801+00:00",
+      "checked_at": "2026-12-02T11:55:56.673831+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-02",
-    "requests_today": 4,
-    "cooldown_until": null,
+    "requests_today": 5,
+    "cooldown_until": "2026-12-02T12:55:56.673831+00:00",
     "last_success": "2026-12-02T09:37:02.426801+00:00",
-    "last_attempt": "2026-12-02T09:37:02.426801+00:00",
-    "last_error": null,
+    "last_attempt": "2026-12-02T11:55:56.673831+00:00",
+    "last_error": "HTTP 503",
     "pending": 12,
-    "status": "ok",
-    "message": "AI processed 8/8 shortlisted posts; outputs unverified."
+    "status": "error",
+    "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44682,
+      "posted_at": "2026-12-02T10:52:40+00:00",
+      "excerpt": "क्या NIFTY ने बना लिया अपना TOP? अब बड़ा REVERSAL या नया ALL TIME HIGH? [link]",
+      "has_media": false,
+      "version": "a89c65809fd2e891",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-02T11:55:56.673831+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44681,
+      "posted_at": "2026-12-02T10:10:33+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-02T11:55:56.673831+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65209,
+      "posted_at": "2026-12-02T09:59:26+00:00",
+      "excerpt": "Warren Buffett on India what he Told",
+      "has_media": true,
+      "version": "0a39c3eb618d5997",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-02T11:55:56.673831+00:00"
+    },
     {
       "channel": "GHANSHYAMTECH",
       "message_id": 44680,
@@ -32309,39 +32342,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-20T09:06:38.693893+00:00"
       }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113016,
-      "posted_at": "2026-11-20T04:04:32+00:00",
-      "excerpt": "SPORTKING ABOVE 230/34 WILL SEE ROCKET MOVES",
-      "has_media": false,
-      "version": "83beb842f12c0438",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-20T04:44:48.066327+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113015,
-      "posted_at": "2026-11-20T04:03:19+00:00",
-      "excerpt": "NYKAA BLASTED",
-      "has_media": false,
-      "version": "d77453de8f3d564f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-20T04:44:48.066327+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113014,
-      "posted_at": "2026-11-20T04:02:27+00:00",
-      "excerpt": "tech mahindra / infy = one way moves told in morning commentary",
-      "has_media": false,
-      "version": "b43882b67ff16c4f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-20T04:44:48.066327+00:00"
     }
   ]
 }
