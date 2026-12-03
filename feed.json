@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T15:36:49.510621+00:00",
+  "updated_at": "2026-12-03T17:41:43.301339+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-03T00:32:36.652757+00:00",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 137736,
       "gap_detected": false,
-      "checked_at": "2026-12-03T15:36:49.510621+00:00",
-      "last_success": "2026-12-03T15:36:49.510621+00:00"
+      "checked_at": "2026-12-03T17:41:43.301339+00:00",
+      "last_success": "2026-12-03T17:41:43.301339+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18581,
       "gap_detected": false,
-      "checked_at": "2026-12-03T15:36:49.510621+00:00",
-      "last_success": "2026-12-03T15:36:49.510621+00:00"
+      "checked_at": "2026-12-03T17:41:43.301339+00:00",
+      "last_success": "2026-12-03T17:41:43.301339+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,35 +9750,35 @@
       "pages": 1,
       "newest_id": 44705,
       "gap_detected": false,
-      "checked_at": "2026-12-03T15:36:49.510621+00:00",
-      "last_success": "2026-12-03T15:36:49.510621+00:00"
+      "checked_at": "2026-12-03T17:41:43.301339+00:00",
+      "last_success": "2026-12-03T17:41:43.301339+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113494,
+      "newest_id": 113495,
       "gap_detected": false,
-      "checked_at": "2026-12-03T15:36:49.510621+00:00",
-      "last_success": "2026-12-03T15:36:49.510621+00:00"
+      "checked_at": "2026-12-03T17:41:43.301339+00:00",
+      "last_success": "2026-12-03T17:41:43.301339+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155601,
+      "newest_id": 155602,
       "gap_detected": false,
-      "checked_at": "2026-12-03T15:36:49.510621+00:00",
-      "last_success": "2026-12-03T15:36:49.510621+00:00"
+      "checked_at": "2026-12-03T17:41:43.301339+00:00",
+      "last_success": "2026-12-03T17:41:43.301339+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65251,
+      "newest_id": 65252,
       "gap_detected": false,
-      "checked_at": "2026-12-03T15:36:49.510621+00:00",
-      "last_success": "2026-12-03T15:36:49.510621+00:00"
+      "checked_at": "2026-12-03T17:41:43.301339+00:00",
+      "last_success": "2026-12-03T17:41:43.301339+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13799,
       "gap_detected": false,
-      "checked_at": "2026-12-03T15:36:49.510621+00:00",
-      "last_success": "2026-12-03T15:36:49.510621+00:00"
+      "checked_at": "2026-12-03T17:41:43.301339+00:00",
+      "last_success": "2026-12-03T17:41:43.301339+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9795,33 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-03T15:36:49.510621+00:00",
+      "checked_at": "2026-12-03T17:41:43.301339+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-03",
-    "requests_today": 6,
-    "cooldown_until": "2026-12-03T16:36:49.510621+00:00",
+    "requests_today": 7,
+    "cooldown_until": "2026-12-03T18:41:43.301339+00:00",
     "last_success": "2026-12-03T13:06:01.323652+00:00",
-    "last_attempt": "2026-12-03T15:36:49.510621+00:00",
+    "last_attempt": "2026-12-03T17:41:43.301339+00:00",
     "last_error": "HTTP 503",
     "pending": 11,
     "status": "error",
     "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155602,
+      "posted_at": "2026-12-03T17:28:49+00:00",
+      "excerpt": "Stock Gainers (SEBI REGISTERED) ⭐️ Live Analysis of 3rd DEC 1. OPTION ANALYSIS MOTHERSON 170CE 76 TO 66 ➖ SENSEX 83000CE 415 TO 347 ➖ KAYNES 3000PE 190 TO made high 205 🔥 2.STOCK FUTURE & EQUITY CASH ANALYSIS BIOCON 378 TO made high 380 🔥 SUDEEP PHARMA 1348 TO 1450 🔥 FORTIS 855 TO made high 880 🔥 Note: Those who are tracking our Live Analysis please read our disclaimer Focus On the Right Analysis FOR PRIME  MEMBERSHIP PING @SG005 ✔️",
+      "has_media": false,
+      "version": "c9b4d0829f53664a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-03T17:41:43.301339+00:00"
+    },
     {
       "channel": "GHANSHYAMTECH",
       "message_id": 44705,
@@ -32110,28 +32121,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-23T02:28:21.947028+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113073,
-      "posted_at": "2026-11-23T01:56:59+00:00",
-      "excerpt": "🌅 Morning Commentary 23.11.2026 🌅 ✅ Gift Nifty showing 25901.50 (+126.20) which shows GAP up opening which may be lead by Front Line Stocks. ✅ Reliance / IT / Adani Group / Banks would be key stocks to watch out. ✅ Monthly Expiry Today hence trade carefully. ✅ Sector for December Series to Watch Out 🤜 Defense 🤜 Power / Power Ancillary / Transmission 🤜 FMCG 🤜 GAS ✅ In IT Stocks = Tech Mahindra / Infosys / TCS / OFSS / Persistent system / Coforge etc in Focus ✅ Nifty Spot Closed 25800 and all time high is 26373.20 which is about 573.20 points away ... it may happen beginning of December series we may hit all time highs ✅ SPOT NIFTY 25842/64 crossed next level is 25880 once this is cross 25908/",
-      "has_media": false,
-      "version": "62cb0fe57c441f14",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-11-23T02:28:21.947028+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-23T03:33:41.107716+00:00"
-      }
     }
   ]
 }
