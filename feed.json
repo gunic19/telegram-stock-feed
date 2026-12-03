@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T22:31:06.902233+00:00",
+  "updated_at": "2026-12-03T00:32:36.652757+00:00",
   "catalog": {
     "state": "ok",
-    "fetched_at": "2026-12-02T00:12:50.269832+00:00",
+    "fetched_at": "2026-12-03T00:32:36.652757+00:00",
     "source": "NSE EQUITY_L.csv EQ series",
     "stocks": [
       {
@@ -2819,6 +2819,10 @@
         "name": "Focus Lighting and Fixtures Limited"
       },
       {
+        "sym": "FOODLINK",
+        "name": "Foodlink F&B Holdings (India) Limited"
+      },
+      {
         "sym": "FOODSIN",
         "name": "Foods & Inns Limited"
       },
@@ -3389,10 +3393,6 @@
       {
         "sym": "HAPPYFORGE",
         "name": "Happy Forgings Limited"
-      },
-      {
-        "sym": "HARDWYN",
-        "name": "Hardwyn India Limited"
       },
       {
         "sym": "HARIOMPIPE",
@@ -4293,6 +4293,10 @@
       {
         "sym": "JKPAPER",
         "name": "JK Paper Limited"
+      },
+      {
+        "sym": "JKSHAH",
+        "name": "J.K.Shah Commerce Education Limited"
       },
       {
         "sym": "JKTYRE",
@@ -8659,10 +8663,6 @@
         "name": "Tenneco Clean Air India Limited"
       },
       {
-        "sym": "TERAI",
-        "name": "Terai Tea Company Limited"
-      },
-      {
         "sym": "TEXINFRA",
         "name": "Texmaco Infrastructure & Holdings Limited"
       },
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 137698,
       "gap_detected": false,
-      "checked_at": "2026-12-02T22:31:06.902233+00:00",
-      "last_success": "2026-12-02T22:31:06.902233+00:00"
+      "checked_at": "2026-12-03T00:32:36.652757+00:00",
+      "last_success": "2026-12-03T00:32:36.652757+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18580,
       "gap_detected": false,
-      "checked_at": "2026-12-02T22:31:06.902233+00:00",
-      "last_success": "2026-12-02T22:31:06.902233+00:00"
+      "checked_at": "2026-12-03T00:32:36.652757+00:00",
+      "last_success": "2026-12-03T00:32:36.652757+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44683,
       "gap_detected": false,
-      "checked_at": "2026-12-02T22:31:06.902233+00:00",
-      "last_success": "2026-12-02T22:31:06.902233+00:00"
+      "checked_at": "2026-12-03T00:32:36.652757+00:00",
+      "last_success": "2026-12-03T00:32:36.652757+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113435,
       "gap_detected": false,
-      "checked_at": "2026-12-02T22:31:06.902233+00:00",
-      "last_success": "2026-12-02T22:31:06.902233+00:00"
+      "checked_at": "2026-12-03T00:32:36.652757+00:00",
+      "last_success": "2026-12-03T00:32:36.652757+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,8 +9768,8 @@
       "pages": 1,
       "newest_id": 155571,
       "gap_detected": false,
-      "checked_at": "2026-12-02T22:31:06.902233+00:00",
-      "last_success": "2026-12-02T22:31:06.902233+00:00"
+      "checked_at": "2026-12-03T00:32:36.652757+00:00",
+      "last_success": "2026-12-03T00:32:36.652757+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9777,8 +9777,8 @@
       "pages": 1,
       "newest_id": 65214,
       "gap_detected": false,
-      "checked_at": "2026-12-02T22:31:06.902233+00:00",
-      "last_success": "2026-12-02T22:31:06.902233+00:00"
+      "checked_at": "2026-12-03T00:32:36.652757+00:00",
+      "last_success": "2026-12-03T00:32:36.652757+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13786,
       "gap_detected": false,
-      "checked_at": "2026-12-02T22:31:06.902233+00:00",
-      "last_success": "2026-12-02T22:31:06.902233+00:00"
+      "checked_at": "2026-12-03T00:32:36.652757+00:00",
+      "last_success": "2026-12-03T00:32:36.652757+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,13 +9795,13 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-02T22:31:06.902233+00:00",
+      "checked_at": "2026-12-03T00:32:36.652757+00:00",
       "last_success": null
     }
   },
   "ai_status": {
-    "day_utc": "2026-12-02",
-    "requests_today": 8,
+    "day_utc": "2026-12-03",
+    "requests_today": 0,
     "cooldown_until": null,
     "last_success": "2026-12-02T18:32:35.283657+00:00",
     "last_attempt": "2026-12-02T18:32:35.283657+00:00",
