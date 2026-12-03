@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T17:41:43.301339+00:00",
+  "updated_at": "2026-12-03T19:32:02.169075+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-03T00:32:36.652757+00:00",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 137736,
       "gap_detected": false,
-      "checked_at": "2026-12-03T17:41:43.301339+00:00",
-      "last_success": "2026-12-03T17:41:43.301339+00:00"
+      "checked_at": "2026-12-03T19:32:02.169075+00:00",
+      "last_success": "2026-12-03T19:32:02.169075+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18581,
       "gap_detected": false,
-      "checked_at": "2026-12-03T17:41:43.301339+00:00",
-      "last_success": "2026-12-03T17:41:43.301339+00:00"
+      "checked_at": "2026-12-03T19:32:02.169075+00:00",
+      "last_success": "2026-12-03T19:32:02.169075+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,17 +9750,17 @@
       "pages": 1,
       "newest_id": 44705,
       "gap_detected": false,
-      "checked_at": "2026-12-03T17:41:43.301339+00:00",
-      "last_success": "2026-12-03T17:41:43.301339+00:00"
+      "checked_at": "2026-12-03T19:32:02.169075+00:00",
+      "last_success": "2026-12-03T19:32:02.169075+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113495,
+      "newest_id": 113499,
       "gap_detected": false,
-      "checked_at": "2026-12-03T17:41:43.301339+00:00",
-      "last_success": "2026-12-03T17:41:43.301339+00:00"
+      "checked_at": "2026-12-03T19:32:02.169075+00:00",
+      "last_success": "2026-12-03T19:32:02.169075+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,8 +9768,8 @@
       "pages": 1,
       "newest_id": 155602,
       "gap_detected": false,
-      "checked_at": "2026-12-03T17:41:43.301339+00:00",
-      "last_success": "2026-12-03T17:41:43.301339+00:00"
+      "checked_at": "2026-12-03T19:32:02.169075+00:00",
+      "last_success": "2026-12-03T19:32:02.169075+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9777,8 +9777,8 @@
       "pages": 1,
       "newest_id": 65252,
       "gap_detected": false,
-      "checked_at": "2026-12-03T17:41:43.301339+00:00",
-      "last_success": "2026-12-03T17:41:43.301339+00:00"
+      "checked_at": "2026-12-03T19:32:02.169075+00:00",
+      "last_success": "2026-12-03T19:32:02.169075+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13799,
       "gap_detected": false,
-      "checked_at": "2026-12-03T17:41:43.301339+00:00",
-      "last_success": "2026-12-03T17:41:43.301339+00:00"
+      "checked_at": "2026-12-03T19:32:02.169075+00:00",
+      "last_success": "2026-12-03T19:32:02.169075+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9795,66 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-03T17:41:43.301339+00:00",
+      "checked_at": "2026-12-03T19:32:02.169075+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-03",
-    "requests_today": 7,
-    "cooldown_until": "2026-12-03T18:41:43.301339+00:00",
+    "requests_today": 8,
+    "cooldown_until": "2026-12-03T20:32:02.169075+00:00",
     "last_success": "2026-12-03T13:06:01.323652+00:00",
-    "last_attempt": "2026-12-03T17:41:43.301339+00:00",
+    "last_attempt": "2026-12-03T19:32:02.169075+00:00",
     "last_error": "HTTP 503",
     "pending": 11,
     "status": "error",
     "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 113499,
+      "posted_at": "2026-12-03T18:33:50+00:00",
+      "excerpt": "GOLD LOAN CRISIS IN INDIA! Gold loans surged 61% to ₹23.3 lakh crore in one year. Falling gold prices are triggering auction notices, putting family jewellery and savings at risk. ■RBI should encourage pre-auction settlements. ■ Lenders should offer affordable repayment options. ■ Banks must assess income, not just gold value.",
+      "has_media": false,
+      "version": "12bd5a8749eb1cde",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-03T19:32:02.169075+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113498,
+      "posted_at": "2026-12-03T17:53:50+00:00",
+      "excerpt": "Some corporate stocks ... which are always in controversy should be avoided how much tempting stock price would be !!!",
+      "has_media": false,
+      "version": "dac20cbfab740897",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-03T19:32:02.169075+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113497,
+      "posted_at": "2026-12-03T17:49:27+00:00",
+      "excerpt": "Spice Jet bankruptcy as expected 😉",
+      "has_media": false,
+      "version": "c62a66b88c59ec7e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-03T19:32:02.169075+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113496,
+      "posted_at": "2026-12-03T17:49:10+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-03T19:32:02.169075+00:00"
+    },
     {
       "channel": "STOCKGAINERSS",
       "message_id": 155602,
@@ -32055,72 +32099,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-23T03:33:41.107716+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64903,
-      "posted_at": "2026-11-23T02:30:08+00:00",
-      "excerpt": "Strong bounce back in Dow futures after brutal sell off now 750 points up 🔥 But Asian Market is still bleeding Kospi almost 5% Down. Japan market closed today Taiwan flat",
-      "has_media": false,
-      "version": "e3ad042d5168354e",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-23T03:33:41.107716+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-23T03:33:41.107716+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155319,
-      "posted_at": "2026-11-23T02:29:42+00:00",
-      "excerpt": "🙏 GOOD MORNING ALL 🌻 🌺 Have A Profitable Day today 🌹 NOTE: POSTS HERE ARE BASED ON MY RESEARCH AND ARE FOR EDUCATIONAL PURPOSES ONLY. We are not liable for any Profit or Loss. PLEASE CONSULT YOUR FINANCIAL ADVISOR BEFORE BUYING OR SELLING. THANKS! ✨ Few useful Abbreviations for new traders: SL: Stop Loss TGT: Target CMP: Current Market PRICE BTST: Buy Today Sell Tomorrow STBT: Sell Today Buy Tomorrow The profit/loss figures mentioned are indicative and based on assumptions. Futures: Single Lot OPTIONS: Single lot Index: 4-5lots",
-      "has_media": false,
-      "version": "c4f956dc1071b58d",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-23T03:33:41.107716+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-23T03:33:41.107716+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113075,
-      "posted_at": "2026-11-23T02:02:37+00:00",
-      "excerpt": "GIFT NIFTY NOW 25928.50 (+153.20) = DO NOT JUMP TO MAKE POSITION ON GAP UP",
-      "has_media": false,
-      "version": "1166b80be419f543",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-23T02:28:21.947028+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113074,
-      "posted_at": "2026-11-23T01:57:29+00:00",
-      "excerpt": "TODAY IS MONTHLY EXPIRY AS MARKETS ARE CLOED DUE TO GURU NANAK JAYANTI TOMORROW",
-      "has_media": false,
-      "version": "5973a5af2c8ccdf9",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-23T02:28:21.947028+00:00"
     }
   ]
 }
