@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T13:06:01.323652+00:00",
+  "updated_at": "2026-12-03T15:36:49.510621+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-03T00:32:36.652757+00:00",
@@ -9730,10 +9730,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137735,
+      "newest_id": 137736,
       "gap_detected": false,
-      "checked_at": "2026-12-03T13:06:01.323652+00:00",
-      "last_success": "2026-12-03T13:06:01.323652+00:00"
+      "checked_at": "2026-12-03T15:36:49.510621+00:00",
+      "last_success": "2026-12-03T15:36:49.510621+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,53 +9741,53 @@
       "pages": 1,
       "newest_id": 18581,
       "gap_detected": false,
-      "checked_at": "2026-12-03T13:06:01.323652+00:00",
-      "last_success": "2026-12-03T13:06:01.323652+00:00"
+      "checked_at": "2026-12-03T15:36:49.510621+00:00",
+      "last_success": "2026-12-03T15:36:49.510621+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44703,
+      "newest_id": 44705,
       "gap_detected": false,
-      "checked_at": "2026-12-03T13:06:01.323652+00:00",
-      "last_success": "2026-12-03T13:06:01.323652+00:00"
+      "checked_at": "2026-12-03T15:36:49.510621+00:00",
+      "last_success": "2026-12-03T15:36:49.510621+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113493,
+      "newest_id": 113494,
       "gap_detected": false,
-      "checked_at": "2026-12-03T13:06:01.323652+00:00",
-      "last_success": "2026-12-03T13:06:01.323652+00:00"
+      "checked_at": "2026-12-03T15:36:49.510621+00:00",
+      "last_success": "2026-12-03T15:36:49.510621+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155600,
+      "newest_id": 155601,
       "gap_detected": false,
-      "checked_at": "2026-12-03T13:06:01.323652+00:00",
-      "last_success": "2026-12-03T13:06:01.323652+00:00"
+      "checked_at": "2026-12-03T15:36:49.510621+00:00",
+      "last_success": "2026-12-03T15:36:49.510621+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65245,
+      "newest_id": 65251,
       "gap_detected": false,
-      "checked_at": "2026-12-03T13:06:01.323652+00:00",
-      "last_success": "2026-12-03T13:06:01.323652+00:00"
+      "checked_at": "2026-12-03T15:36:49.510621+00:00",
+      "last_success": "2026-12-03T15:36:49.510621+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13798,
+      "newest_id": 13799,
       "gap_detected": false,
-      "checked_at": "2026-12-03T13:06:01.323652+00:00",
-      "last_success": "2026-12-03T13:06:01.323652+00:00"
+      "checked_at": "2026-12-03T15:36:49.510621+00:00",
+      "last_success": "2026-12-03T15:36:49.510621+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9795,154 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-03T13:06:01.323652+00:00",
+      "checked_at": "2026-12-03T15:36:49.510621+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-03",
-    "requests_today": 5,
-    "cooldown_until": null,
+    "requests_today": 6,
+    "cooldown_until": "2026-12-03T16:36:49.510621+00:00",
     "last_success": "2026-12-03T13:06:01.323652+00:00",
-    "last_attempt": "2026-12-03T13:06:01.323652+00:00",
-    "last_error": null,
+    "last_attempt": "2026-12-03T15:36:49.510621+00:00",
+    "last_error": "HTTP 503",
     "pending": 11,
-    "status": "ok",
-    "message": "AI processed 8/8 shortlisted posts; outputs unverified."
+    "status": "error",
+    "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44705,
+      "posted_at": "2026-12-03T14:38:44+00:00",
+      "excerpt": "NIFTY ने बनाया DARVAS BOX Trading Pattern | NIFTY का जबरदस्त Setup! समझिए DARVAS BOX की ताकत [link]",
+      "has_media": false,
+      "version": "ec101cc7f4f6d2e6",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-03T15:36:49.510621+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65251,
+      "posted_at": "2026-12-03T14:32:41+00:00",
+      "excerpt": "US INITIAL JOBLESS CLAIMS FALL TO THE LOWEST SINCE 1969 Dollar index above 105 😳 It may put pressure on gold and silver if sustain above this level.",
+      "has_media": false,
+      "version": "24dd630dd737d9c0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-03T15:36:49.510621+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65250,
+      "posted_at": "2026-12-03T14:18:40+00:00",
+      "excerpt": "3 days back I told if get min 100 likes on this Instagram reel then I will share reason why gold and silver can make bottom here.. but didn't get.. No problem 😁 😁 Look today gold jump almost 4% from that day.",
+      "has_media": false,
+      "version": "59edf9a82cfa38d3",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-03T15:36:49.510621+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113494,
+      "posted_at": "2026-12-03T14:07:55+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-03T15:36:49.510621+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44704,
+      "posted_at": "2026-12-03T13:57:20+00:00",
+      "excerpt": "NSE, BSE और MCX | किसके पास है भविष्य की चाबी? | BOSS कौन? | #NSE #BSE #MCX #BossKaun [link]",
+      "has_media": false,
+      "version": "5bd01a090582137a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-03T15:36:49.510621+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155601,
+      "posted_at": "2026-12-03T13:50:03+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-03T15:36:49.510621+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65249,
+      "posted_at": "2026-12-03T13:36:19+00:00",
+      "excerpt": "SILVER 4% up 😍",
+      "has_media": true,
+      "version": "3ab55777f94bab95",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-03T15:36:49.510621+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65248,
+      "posted_at": "2026-12-03T13:35:46+00:00",
+      "excerpt": "GOLD AT day high 👀",
+      "has_media": true,
+      "version": "89dba17fcd5a9a3a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-03T15:36:49.510621+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137736,
+      "posted_at": "2026-12-03T13:28:00+00:00",
+      "excerpt": "🔥 Today's Informative Youtube Video Out ✅ StockPro | Nifty & Bank Nifty Option Chain Analysis + My Watchlist [link]",
+      "has_media": false,
+      "version": "ca1e80916c08199d",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-03T15:36:49.510621+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13799,
+      "posted_at": "2026-12-03T13:16:55+00:00",
+      "excerpt": "🩸 🩸",
+      "has_media": true,
+      "version": "8b0c041f8f9a7bd1",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-03T15:36:49.510621+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65247,
+      "posted_at": "2026-12-03T13:13:19+00:00",
+      "excerpt": "Crude jumped after Trump's statement about new Israeli PM Gadi , he told New PM is similar like Netanyahu & will act similarly, I m talking with him My view: New PM is against IRAN War , he cleared it is not an emergency to attack IRAN. Trump is bluffing…",
+      "has_media": false,
+      "version": "288ee135ae906adc",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-03T15:36:49.510621+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65246,
+      "posted_at": "2026-12-03T13:08:34+00:00",
+      "excerpt": "When can Gold & silver make bottom ? Do you want to know 👇 [link]",
+      "has_media": false,
+      "version": "71e05e1e5df742c0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-03T15:36:49.510621+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65245,
@@ -32000,138 +32132,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-23T03:33:41.107716+00:00"
       }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137339,
-      "posted_at": "2026-11-23T01:44:46+00:00",
-      "excerpt": "❇️ Register for Today's LIVE Market Session with StockPro Chief Mentor Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) [link] ❇️ 𝗗𝗜𝗦𝗖𝗨𝗦𝗦𝗜𝗢𝗡 𝗧𝗢𝗣𝗜𝗖𝗦- ⚜️ Early Morning Stock Market Discussions ⚜️ Early Morning Stock Selection Session ⚜️ LIVE QnA Regarding upcoming Master Trader Course? Timings: 10:00 AM -11:00 AM (Today) 📲 Register Now Via This Link [link]",
-      "has_media": true,
-      "version": "a2e04f2a38c1e509",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-23T02:28:21.947028+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113071,
-      "posted_at": "2026-11-23T00:36:30+00:00",
-      "excerpt": "Suprabhat 🌅 investors 🙏 💐",
-      "has_media": false,
-      "version": "246f7ef470dda864",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-23T01:17:54.555746+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137338,
-      "posted_at": "2026-11-22T15:37:47+00:00",
-      "excerpt": "🚨 Nothing is more Expensive Than a Missed Opportunity 🚨 ✅ GRAB THE OPPORTUNITY ✅ MASTER TRADER COURSE Fresh November 2026 Batch Starting from Tomorrow 📅 Admissions Are Still Open- LAST 6 SEATS LEFT 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "be31543c46d3ba16",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-22T16:23:41.973447+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64902,
-      "posted_at": "2026-11-22T14:56:07+00:00",
-      "excerpt": "Someone has made a fake Instagram ID using my name. If anyone receives a message from this ID with a group link or asks for a paid subscription, please report and block it immediately.",
-      "has_media": true,
-      "version": "98f1f0548b85199d",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-22T15:23:32.328240+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137336,
-      "posted_at": "2026-11-22T14:33:16+00:00",
-      "excerpt": "🚨 Nothing is more Expensive Than a Missed Opportunity 🚨 ✅ GRAB THE OPPORTUNITY ✅ MASTER TRADER COURSE Fresh November 2026 Batch Starting from Tomorrow 📅 Admissions Are Still Open- LAST 6 SEATS LEFT 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "be31543c46d3ba16",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-22T15:23:32.328240+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64901,
-      "posted_at": "2026-11-22T14:13:50+00:00",
-      "excerpt": "The US stock market has experienced a huge crash, losing almost $6 trillion in the past week. That's more than Germany's entire GDP, and Germany has the 3rd highest GDP in the world.",
-      "has_media": false,
-      "version": "41930a834685a1f8",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-22T14:26:40.590216+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113070,
-      "posted_at": "2026-11-22T13:16:06+00:00",
-      "excerpt": "The India–EU FTA is set to be signed on December 16 in Brussels. Described by European Commission President Ursula von der Leyen as the \"mother of all trade deals,\" the agreement comprehensively covers all 27 EU member states and will grant duty free access to 93% of Indian shipments. Once implemented in early 2027, this will be a massive boost for Indian exporters and a strategic step toward market diversification that will reduce India's reliance on the US.",
-      "has_media": false,
-      "version": "d81749e231b6bca2",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-22T13:25:49.086166+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113068,
-      "posted_at": "2026-11-22T13:03:49+00:00",
-      "excerpt": "india has 18% duty whereas bangladesh enjoys 0 duty",
-      "has_media": false,
-      "version": "53b20c20395efd7c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-22T13:25:49.086166+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113067,
-      "posted_at": "2026-11-22T13:03:26+00:00",
-      "excerpt": "This would be BIG IF FTA WITH CANADA HAPPENS",
-      "has_media": false,
-      "version": "2194296f8cf28ecd",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-22T13:25:49.086166+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64900,
-      "posted_at": "2026-11-22T12:47:31+00:00",
-      "excerpt": "The US stock market has experienced a huge crash, losing almost $6 trillion in the past week. That's more than Germany's entire GDP, and Germany has the 3rd highest GDP in the world.",
-      "has_media": false,
-      "version": "41930a834685a1f8",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-22T13:25:49.086166+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137334,
-      "posted_at": "2026-11-22T12:21:37+00:00",
-      "excerpt": "🚨 Nothing is more Expensive Than a Missed Opportunity 🚨 ✅ GRAB THE OPPORTUNITY ✅ MASTER TRADER COURSE Fresh November 2026 Batch Starting from Tomorrow 📅 Admissions Are Still Open- LAST 6 SEATS LEFT 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "be31543c46d3ba16",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-22T13:25:49.086166+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137333,
-      "posted_at": "2026-11-22T12:21:34+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-22T13:25:49.086166+00:00"
     }
   ]
 }
