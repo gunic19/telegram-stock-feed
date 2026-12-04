@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T09:39:24.310683+00:00",
+  "updated_at": "2026-12-04T10:44:07.365449+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-04T01:31:30.582750+00:00",
@@ -9730,10 +9730,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137762,
+      "newest_id": 137763,
       "gap_detected": false,
-      "checked_at": "2026-12-04T09:39:24.310683+00:00",
-      "last_success": "2026-12-04T09:39:24.310683+00:00"
+      "checked_at": "2026-12-04T10:44:07.365449+00:00",
+      "last_success": "2026-12-04T10:44:07.365449+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,53 +9741,53 @@
       "pages": 1,
       "newest_id": 18583,
       "gap_detected": false,
-      "checked_at": "2026-12-04T09:39:24.310683+00:00",
-      "last_success": "2026-12-04T09:39:24.310683+00:00"
+      "checked_at": "2026-12-04T10:44:07.365449+00:00",
+      "last_success": "2026-12-04T10:44:07.365449+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44726,
+      "newest_id": 44729,
       "gap_detected": false,
-      "checked_at": "2026-12-04T09:39:24.310683+00:00",
-      "last_success": "2026-12-04T09:39:24.310683+00:00"
+      "checked_at": "2026-12-04T10:44:07.365449+00:00",
+      "last_success": "2026-12-04T10:44:07.365449+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113574,
+      "newest_id": 113575,
       "gap_detected": false,
-      "checked_at": "2026-12-04T09:39:24.310683+00:00",
-      "last_success": "2026-12-04T09:39:24.310683+00:00"
+      "checked_at": "2026-12-04T10:44:07.365449+00:00",
+      "last_success": "2026-12-04T10:44:07.365449+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155642,
+      "newest_id": 155647,
       "gap_detected": false,
-      "checked_at": "2026-12-04T09:39:24.310683+00:00",
-      "last_success": "2026-12-04T09:39:24.310683+00:00"
+      "checked_at": "2026-12-04T10:44:07.365449+00:00",
+      "last_success": "2026-12-04T10:44:07.365449+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65310,
+      "newest_id": 65311,
       "gap_detected": false,
-      "checked_at": "2026-12-04T09:39:24.310683+00:00",
-      "last_success": "2026-12-04T09:39:24.310683+00:00"
+      "checked_at": "2026-12-04T10:44:07.365449+00:00",
+      "last_success": "2026-12-04T10:44:07.365449+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13808,
+      "newest_id": 13809,
       "gap_detected": false,
-      "checked_at": "2026-12-04T09:39:24.310683+00:00",
-      "last_success": "2026-12-04T09:39:24.310683+00:00"
+      "checked_at": "2026-12-04T10:44:07.365449+00:00",
+      "last_success": "2026-12-04T10:44:07.365449+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9795,165 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-04T09:39:24.310683+00:00",
+      "checked_at": "2026-12-04T10:44:07.365449+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-04",
-    "requests_today": 6,
+    "requests_today": 7,
     "cooldown_until": null,
-    "last_success": "2026-12-04T09:39:24.310683+00:00",
-    "last_attempt": "2026-12-04T09:39:24.310683+00:00",
+    "last_success": "2026-12-04T10:44:07.365449+00:00",
+    "last_attempt": "2026-12-04T10:44:07.365449+00:00",
     "last_error": null,
-    "pending": 1,
+    "pending": 0,
     "status": "ok",
-    "message": "AI processed 8/8 shortlisted posts; outputs unverified."
+    "message": "AI processed 2/2 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 137763,
+      "posted_at": "2026-12-04T10:40:21+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🔥 ADMISSIONS ARE NOW OPEN! 🚀 FIRST COME, FIRST SERVED– 🔥 REGISTER EARLY TO SECURE YOUR SEAT! Don't wait until the last moment! Early registrations get priority. 📚 COURSE HIGHLIGHTS ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 EARLY REGISTRATION = PRIORITY ENROLLMENT! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "348dc98cfee3f321",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T10:44:07.365449+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44729,
+      "posted_at": "2026-12-04T10:07:47+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-04T10:44:07.365449+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155647,
+      "posted_at": "2026-12-04T10:00:38+00:00",
+      "excerpt": "POSITIONAL VIEW SYRMA 1700CE CMP 30-31 Support 12 For 50+",
+      "has_media": false,
+      "version": "df6238dcb46ac4d6",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T10:44:07.365449+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44728,
+      "posted_at": "2026-12-04T09:59:19+00:00",
+      "excerpt": "🚀 STOCK UPDATE | TATA CHEMICALS 📅 04 DECEMBER 2026 🔔 SHARES JUMP 7.5% AS TATA SONS PREPARES IPO ROADMAP Tata Chemicals के shares में 7.5% तक की तेजी आई. Tata Sons द्वारा proposed public listing की तैयारी के लिए taskforce बनाने की खबर के बाद Tata Group stocks में buying देखने को मिली. 📊 STOCK PRICE ACTION 🟢 TATA CHEMICALS: +7.5% | ₹704.25 🟢 TATA INVESTMENT CORPORATION: +4.3% 🏛 TATA SONS IPO DEVELOPMENTS 🔹 Taskforce का गठन Group CFO Saurabh Agrawal और Chief Strategy Officer Ankur Verma के नेतृत्व में किया गया है. 🔹 Team internal documentation और IPO preparation पर काम करेगी. 🔹 RBI को 11 December तक listing implementation roadmap submit करना है. 🔹 Proposed Listing Timeline: June – August 2027. ",
+      "has_media": false,
+      "version": "72bf6b3fb1743458",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T10:44:07.365449+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65311,
+      "posted_at": "2026-12-04T09:56:37+00:00",
+      "excerpt": "Cantabil can watch above 252 for 265 & 270 Support 242 All textile stocks jumping",
+      "has_media": false,
+      "version": "20d51bc9c28b5d6e",
+      "category": "watch",
+      "reason": "Watch wording detected; confirm symbol and context.",
+      "observed_at": "2026-12-04T10:44:07.365449+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "Cantabil",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-04T10:44:07.365449+00:00"
+      }
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155646,
+      "posted_at": "2026-12-04T09:52:29+00:00",
+      "excerpt": "SBCL",
+      "has_media": true,
+      "version": "b2f08a41e6686da5",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T10:44:07.365449+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155645,
+      "posted_at": "2026-12-04T09:52:04+00:00",
+      "excerpt": "Beutiful Setup",
+      "has_media": false,
+      "version": "25f7089a66271a71",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T10:44:07.365449+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155644,
+      "posted_at": "2026-12-04T09:52:01+00:00",
+      "excerpt": "SWING TRADE SBCL CMP 1175 Support 977 For 1500++",
+      "has_media": false,
+      "version": "36e1bc3c0e8b6249",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T10:44:07.365449+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155643,
+      "posted_at": "2026-12-04T09:51:36+00:00",
+      "excerpt": "One Excellent Stock For Swing Trade",
+      "has_media": false,
+      "version": "befa0c850ce96c06",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T10:44:07.365449+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113575,
+      "posted_at": "2026-12-04T09:43:53+00:00",
+      "excerpt": "TATA chemicals 🤪 😎 Tata Investment",
+      "has_media": false,
+      "version": "01a7039594798de2",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T10:44:07.365449+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44727,
+      "posted_at": "2026-12-04T09:42:57+00:00",
+      "excerpt": "🚀 STOCK UPDATE | IREDA 📅 04 DECEMBER 2026 🔔 SHARES JUMP 5% AFTER ₹2,994 Cr QIP APPROVAL Indian Renewable Energy Development Agency (IREDA) के shares में 5.16% तक की तेजी आई और NSE पर stock ₹127.66 के intraday high पर पहुंचा. 📊 FUNDRAISING DETAILS 🔹 Fundraise Amount: Up to ₹2,994 Cr 🔹 Route: Qualified Institutions Placement (QIP) 🔹 Instrument: Equity Shares 🔹 Issue: One or more tranches 🔹 Issue Price: To be decided as per applicable regulations. 🏛 GOVERNMENT SHAREHOLDING 🔸 President of India की shareholding में post-issue dilution 3.76% से ज्यादा नहीं होगा. 🔸 Fundraising के लिए shareholder approval और regulatory approvals जरूरी होंगे. 🔸 Shareholder approval के लिए Postal Ballot प्रस्ताव भी मं",
+      "has_media": false,
+      "version": "dde22c64bdc2b61f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T10:44:07.365449+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13809,
+      "posted_at": "2026-12-04T09:41:51+00:00",
+      "excerpt": "HCLTECH Good setup Nazar rakhna ispe",
+      "has_media": true,
+      "version": "acf742b06af32380",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T10:44:07.365449+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113574,
@@ -10205,7 +10348,18 @@
       "version": "69161acab8f6e953",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-04T09:39:24.310683+00:00"
+      "observed_at": "2026-12-04T09:39:24.310683+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "Cybersecurity",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-04T10:44:07.365449+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -31753,230 +31907,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-25T04:36:12.884887+00:00"
       }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137409,
-      "posted_at": "2026-11-25T04:10:20+00:00",
-      "excerpt": "POSITIONAL TRADE BRIGADE ENT (BRIGADE) Looks Good ABOVE 621-623 SL 570 Targets  700-725-750-775 Hold few weeks Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers…",
-      "has_media": false,
-      "version": "e2854ea0927e8a72",
-      "category": "watch",
-      "symbol_candidate": "BRIGADE",
-      "stop_loss": 570.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "BRIGADE ENT",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 570.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T04:36:12.884887+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137408,
-      "posted_at": "2026-11-25T04:07:57+00:00",
-      "excerpt": "POSITIONAL TRADE BRIGADE ENT (BRIGADE) Looks Good ABOVE 621-623 SL 570 Targets  700-725-750-775 Hold few weeks Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers with good volumes.",
-      "has_media": false,
-      "version": "d724780dff0bf085",
-      "category": "watch",
-      "symbol_candidate": "BRIGADE",
-      "stop_loss": 570.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "BRIGADE",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 570.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T05:38:09.450167+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64946,
-      "posted_at": "2026-11-25T04:05:08+00:00",
-      "excerpt": "J K tyre 372 good for breakout due to falling crude Technical Setup excellent 👍",
-      "has_media": false,
-      "version": "87f3f4eac450849b",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "J K tyre",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T05:38:09.450167+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113132,
-      "posted_at": "2026-11-25T04:04:13+00:00",
-      "excerpt": "POWER STOCKS = MAAL LAAV = TATA POWER /REC / POWER GRID / PFC",
-      "has_media": false,
-      "version": "a8ea3dc2973a51fb",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64945,
-      "posted_at": "2026-11-25T04:04:06+00:00",
-      "excerpt": "Gift nifty is indicating a 270 points gap up opening.. AI stocks & commodities sell off continue after one day pullback in the global market. Fiis has increased index short position 80% from 66% on expiry day. Dollar index remains near 104 👀 Nifty strong…",
-      "has_media": false,
-      "version": "ffb822663b3125ac",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T05:38:09.450167+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64943,
-      "posted_at": "2026-11-25T04:03:13+00:00",
-      "excerpt": "J K tyre 372 good for breakout due to falling crude Technical Setup excellent 👍",
-      "has_media": false,
-      "version": "87f3f4eac450849b",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "J K tyre",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T05:38:09.450167+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44577,
-      "posted_at": "2026-11-25T04:02:50+00:00",
-      "excerpt": "📊 APL APOLLO TUBES 📅 25 NOVEMBER 2026 🏢 TATA STEEL DEAL - Tata Steel ने APL Apollo में 26.38% stake acquire करने के लिए करीब ₹15,510.6 Cr का agreement किया. 🔹 FIRST TRANCHE - 2.77 Cr shares यानी 9.91% stake का acquisition ₹5,825 Cr में पूरा. Deal price ₹2,100 per share. 🔹 PROMOTER DEAL - S Gupta Holding से बाकी 7.38 Cr shares ₹2,100 प्रति share पर acquire किए जाएंगे. 🔹 OPEN OFFER - Public shareholders से 26% अतिरिक्त stake खरीदने के लिए ₹2,301.40 प्रति share का open offer. Maximum outlay ₹16,755.66 Cr. 🏭 CAPACITY EXPANSION - Tata Steel से proposed asset acquisition के बाद capacity में 2.5 million tonnes का addition होगा. Total capacity 7.5 million tonnes तक पहुंचेगी. 📈 MANAGEMENT VIEW - Comb",
-      "has_media": false,
-      "version": "fe50c31b93163a31",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "APL APOLLO TUBES",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T05:38:09.450167+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155348,
-      "posted_at": "2026-11-25T04:01:12+00:00",
-      "excerpt": "STAY CAUTIOUS ONLY INDEX SHOWING STRENGTH",
-      "has_media": false,
-      "version": "46b545ebf4b8bc45",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113131,
-      "posted_at": "2026-11-25T03:59:30+00:00",
-      "excerpt": "pfc / rec / petronet another stocks to watch out for big blasting moves",
-      "has_media": false,
-      "version": "9f199e345a2a8b67",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "pfc / rec / petronet",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T06:49:07.492615+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64942,
-      "posted_at": "2026-11-25T03:59:24+00:00",
-      "excerpt": "Small Cap midcap still not getting money inflow either from FII or DII",
-      "has_media": false,
-      "version": "c6b375404e461867",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113130,
-      "posted_at": "2026-11-25T03:58:41+00:00",
-      "excerpt": "DABUR / RVNL / REC = KEY STOCKS TO WATCH DECEMBER",
-      "has_media": false,
-      "version": "f85e8cf00df61f3d",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "DABUR / RVNL / REC",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T06:49:07.492615+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113129,
-      "posted_at": "2026-11-25T03:58:32+00:00",
-      "excerpt": "DABUR HIGHER HIGHS ... 406/8 CROSSED IN FUTURE CAN SEE MOVES TOWARDS 411/14 AND THEN 418/24+",
-      "has_media": false,
-      "version": "bc0e0ed2f128d8a6",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00"
     }
   ]
 }
