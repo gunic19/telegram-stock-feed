@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T15:40:51.902728+00:00",
+  "updated_at": "2026-12-04T16:43:47.990894+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-04T01:31:30.582750+00:00",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 137772,
       "gap_detected": false,
-      "checked_at": "2026-12-04T15:40:51.902728+00:00",
-      "last_success": "2026-12-04T15:40:51.902728+00:00"
+      "checked_at": "2026-12-04T16:43:47.990894+00:00",
+      "last_success": "2026-12-04T16:43:47.990894+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18584,
       "gap_detected": false,
-      "checked_at": "2026-12-04T15:40:51.902728+00:00",
-      "last_success": "2026-12-04T15:40:51.902728+00:00"
+      "checked_at": "2026-12-04T16:43:47.990894+00:00",
+      "last_success": "2026-12-04T16:43:47.990894+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44729,
       "gap_detected": false,
-      "checked_at": "2026-12-04T15:40:51.902728+00:00",
-      "last_success": "2026-12-04T15:40:51.902728+00:00"
+      "checked_at": "2026-12-04T16:43:47.990894+00:00",
+      "last_success": "2026-12-04T16:43:47.990894+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,26 +9759,26 @@
       "pages": 1,
       "newest_id": 113575,
       "gap_detected": false,
-      "checked_at": "2026-12-04T15:40:51.902728+00:00",
-      "last_success": "2026-12-04T15:40:51.902728+00:00"
+      "checked_at": "2026-12-04T16:43:47.990894+00:00",
+      "last_success": "2026-12-04T16:43:47.990894+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155647,
+      "newest_id": 155648,
       "gap_detected": false,
-      "checked_at": "2026-12-04T15:40:51.902728+00:00",
-      "last_success": "2026-12-04T15:40:51.902728+00:00"
+      "checked_at": "2026-12-04T16:43:47.990894+00:00",
+      "last_success": "2026-12-04T16:43:47.990894+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65314,
+      "newest_id": 65315,
       "gap_detected": false,
-      "checked_at": "2026-12-04T15:40:51.902728+00:00",
-      "last_success": "2026-12-04T15:40:51.902728+00:00"
+      "checked_at": "2026-12-04T16:43:47.990894+00:00",
+      "last_success": "2026-12-04T16:43:47.990894+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13810,
       "gap_detected": false,
-      "checked_at": "2026-12-04T15:40:51.902728+00:00",
-      "last_success": "2026-12-04T15:40:51.902728+00:00"
+      "checked_at": "2026-12-04T16:43:47.990894+00:00",
+      "last_success": "2026-12-04T16:43:47.990894+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9795,55 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-04T15:40:51.902728+00:00",
+      "checked_at": "2026-12-04T16:43:47.990894+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-04",
-    "requests_today": 7,
+    "requests_today": 8,
     "cooldown_until": null,
-    "last_success": "2026-12-04T10:44:07.365449+00:00",
-    "last_attempt": "2026-12-04T10:44:07.365449+00:00",
+    "last_success": "2026-12-04T16:43:47.990894+00:00",
+    "last_attempt": "2026-12-04T16:43:47.990894+00:00",
     "last_error": null,
     "pending": 0,
-    "status": "idle",
-    "message": "No text shortlisted for AI."
+    "status": "ok",
+    "message": "AI processed 1/1 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65315,
+      "posted_at": "2026-12-04T16:35:44+00:00",
+      "excerpt": "Big update: Goldman Sachs expects Indian market to rally in 2027 driven by largely low relative low valuations and growing corporate earnings",
+      "has_media": true,
+      "version": "092d5f07a1036ad1",
+      "category": "news",
+      "reason": "Possible company news; AI/name and original require verification.",
+      "observed_at": "2026-12-04T16:43:47.990894+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Goldman Sachs",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-04T16:43:47.990894+00:00"
+      }
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155648,
+      "posted_at": "2026-12-04T16:29:06+00:00",
+      "excerpt": "Stock Gainers (SEBI REGISTERED) ⭐️ Live Analysis of 4th DEC 1. OPTION ANALYSIS BANKNIFTY 64000PE 915 TO 1030 🔥 SENSEX 84000CE 810 TO 859 🔥 KAYNES 3000PE 190 TO 360 🔥 KYNESH TECH 2800PE 200 TO made high 214 🔥 BNK BARODA 285CE 10.7 TO 11.35 SYRMA 1700CE 30 TO made high 36 🔥 2.STOCK FUTURE & EQUITY CASH ANALYSIS RBL 406 TO made high 410 🔥 63 MOONS 880 TO made high 895 🔥 SBCL 1175 TO made high 1190 🔥 Note: Those who are tracking our Live Analysis please read our disclaimer Focus On the Right Analysis FOR PRIME  MEMBERSHIP PING @SG005 ✔️",
+      "has_media": false,
+      "version": "37fbf95a1a84ca82",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T16:43:47.990894+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 137772,
@@ -31800,41 +31833,6 @@
       "category": "review",
       "reason": "Media or no readable text; open the original post.",
       "observed_at": "2026-11-25T04:36:12.884887+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113133,
-      "posted_at": "2026-11-25T04:33:02+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137414,
-      "posted_at": "2026-11-25T04:30:49+00:00",
-      "excerpt": "POSITIONAL TRADE THOMAS COOK Looks Good ABOVE 140 SL 120 Targets  150-160-170 Hold few weeks Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers with good volumes.",
-      "has_media": false,
-      "version": "5d60e536b26e2643",
-      "category": "watch",
-      "symbol_candidate": "COOK",
-      "stop_loss": 120.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "THOMAS COOK",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 120.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T04:36:12.884887+00:00"
-      }
     }
   ]
 }
