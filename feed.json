@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T12:55:21.961913+00:00",
+  "updated_at": "2026-12-04T14:23:34.597027+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-04T01:31:30.582750+00:00",
@@ -9730,10 +9730,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137765,
+      "newest_id": 137767,
       "gap_detected": false,
-      "checked_at": "2026-12-04T12:55:21.961913+00:00",
-      "last_success": "2026-12-04T12:55:21.961913+00:00"
+      "checked_at": "2026-12-04T14:23:34.597027+00:00",
+      "last_success": "2026-12-04T14:23:34.597027+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18584,
       "gap_detected": false,
-      "checked_at": "2026-12-04T12:55:21.961913+00:00",
-      "last_success": "2026-12-04T12:55:21.961913+00:00"
+      "checked_at": "2026-12-04T14:23:34.597027+00:00",
+      "last_success": "2026-12-04T14:23:34.597027+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44729,
       "gap_detected": false,
-      "checked_at": "2026-12-04T12:55:21.961913+00:00",
-      "last_success": "2026-12-04T12:55:21.961913+00:00"
+      "checked_at": "2026-12-04T14:23:34.597027+00:00",
+      "last_success": "2026-12-04T14:23:34.597027+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113575,
       "gap_detected": false,
-      "checked_at": "2026-12-04T12:55:21.961913+00:00",
-      "last_success": "2026-12-04T12:55:21.961913+00:00"
+      "checked_at": "2026-12-04T14:23:34.597027+00:00",
+      "last_success": "2026-12-04T14:23:34.597027+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,26 +9768,26 @@
       "pages": 1,
       "newest_id": 155647,
       "gap_detected": false,
-      "checked_at": "2026-12-04T12:55:21.961913+00:00",
-      "last_success": "2026-12-04T12:55:21.961913+00:00"
+      "checked_at": "2026-12-04T14:23:34.597027+00:00",
+      "last_success": "2026-12-04T14:23:34.597027+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65311,
+      "newest_id": 65314,
       "gap_detected": false,
-      "checked_at": "2026-12-04T12:55:21.961913+00:00",
-      "last_success": "2026-12-04T12:55:21.961913+00:00"
+      "checked_at": "2026-12-04T14:23:34.597027+00:00",
+      "last_success": "2026-12-04T14:23:34.597027+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13809,
+      "newest_id": 13810,
       "gap_detected": false,
-      "checked_at": "2026-12-04T12:55:21.961913+00:00",
-      "last_success": "2026-12-04T12:55:21.961913+00:00"
+      "checked_at": "2026-12-04T14:23:34.597027+00:00",
+      "last_success": "2026-12-04T14:23:34.597027+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,7 +9795,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-04T12:55:21.961913+00:00",
+      "checked_at": "2026-12-04T14:23:34.597027+00:00",
       "last_success": null
     }
   },
@@ -9811,6 +9811,61 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13810,
+      "posted_at": "2026-12-04T14:22:25+00:00",
+      "excerpt": "ACME Solar Holdings Ltd – BESS PROJECT COMMISSIONING UPDATE Update on commissioning of Battery Energy Storage System (BESS) project: - Commissioned additional BESS component of 17.22 MW / 68.88 MWh (Installed Capacity: 17.22 MW / 80.24 MWh) - Total project capacity under FDRE Project is 300 MW / 1200 MWh (Installed Capacity: 300 MW / 1581 MWh) - Cumulative commissioned BESS capacity reaches 282.12 MW / 1128.48 MWh (Installed Capacity: 282.12 MW / 1481.44 MWh) - Project located at Village Kelan, District Bikaner, Rajasthan - Commercial operation date (COD) scheduled for December 06, 2026 - Power Purchase Agreement (PPA) signed with SJVN Limited",
+      "has_media": false,
+      "version": "484ba01d688e8be2",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T14:23:34.597027+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65314,
+      "posted_at": "2026-12-04T13:29:20+00:00",
+      "excerpt": "Fiis is buying heavily today 👀",
+      "has_media": true,
+      "version": "b85fd886339246c9",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T14:23:34.597027+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65313,
+      "posted_at": "2026-12-04T13:19:10+00:00",
+      "excerpt": "🇺🇸 US BAAJA BILL: POSITIVE FOR POWER EQUIPMENT The US has passed the BAAJA Bill, aimed at speeding up approvals for power plants, transmission lines and grid projects. ⚡ Why it matters: • Faster US power & grid expansion • Stronger demand from AI/Data Centres • Higher need for transformers, cables & electrical equipment 🇮🇳 Positive for Indian transformer & power-equipment exporters with US exposure.",
+      "has_media": false,
+      "version": "b5468716d807bef5",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T14:23:34.597027+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137767,
+      "posted_at": "2026-12-04T13:15:02+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🔥 ADMISSIONS ARE NOW OPEN! 🚀 FIRST COME, FIRST SERVED– 🔥 REGISTER EARLY TO SECURE YOUR SEAT! Don't wait until the last moment! Early registrations get priority. 📚 COURSE HIGHLIGHTS ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 EARLY REGISTRATION = PRIORITY ENROLLMENT! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "348dc98cfee3f321",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T14:23:34.597027+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137766,
+      "posted_at": "2026-12-04T13:14:22+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-04T14:23:34.597027+00:00"
+    },
     {
       "channel": "motilaloswalofficial",
       "message_id": 18584,
@@ -31801,100 +31856,6 @@
       "version": "37b88f995348bd39",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137413,
-      "posted_at": "2026-11-25T04:20:25+00:00",
-      "excerpt": "POSITIONAL TRADE MPHASIS Looks Good ABOVE 2481 SL 2451 Targets  15-30-45-55 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers…",
-      "has_media": false,
-      "version": "2d7de1011a894ea3",
-      "category": "watch",
-      "symbol_candidate": "MPHASIS",
-      "stop_loss": 2451.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "MPHASIS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 2451.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T04:36:12.884887+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64947,
-      "posted_at": "2026-11-25T04:19:53+00:00",
-      "excerpt": "JUPITER wagon 8% up",
-      "has_media": false,
-      "version": "0194e021de1fa72a",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137412,
-      "posted_at": "2026-11-25T04:17:43+00:00",
-      "excerpt": "POSITIONAL TRADE TATA CONSUMER Looks Good ABOVE 1118 SL 1108 Targets  5-10-15-20 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers…",
-      "has_media": false,
-      "version": "eeb52aaf6db93346",
-      "category": "watch",
-      "symbol_candidate": "CONSUMER",
-      "stop_loss": 1108.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "TATA CONSUMER",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 1108.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T04:36:12.884887+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137411,
-      "posted_at": "2026-11-25T04:16:09+00:00",
-      "excerpt": "POSITIONAL TRADE GREAVES COTTON (GREAVESCOT) Looks Good ABOVE 206 SL 180 Targets  5-10-15-20-25 points from entry Hold few weeks Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to…",
-      "has_media": true,
-      "version": "965fc560da2dcd55",
-      "category": "watch",
-      "symbol_candidate": "GREAVESCOT",
-      "stop_loss": 180.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "GREAVES COTTON",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 180.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T04:36:12.884887+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44579,
-      "posted_at": "2026-11-25T04:15:10+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
       "observed_at": "2026-11-25T04:36:12.884887+00:00"
     }
   ]
