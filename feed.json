@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T11:47:32.447584+00:00",
+  "updated_at": "2026-12-04T12:55:21.961913+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-04T01:31:30.582750+00:00",
@@ -9730,19 +9730,19 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137763,
+      "newest_id": 137765,
       "gap_detected": false,
-      "checked_at": "2026-12-04T11:47:32.447584+00:00",
-      "last_success": "2026-12-04T11:47:32.447584+00:00"
+      "checked_at": "2026-12-04T12:55:21.961913+00:00",
+      "last_success": "2026-12-04T12:55:21.961913+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 18583,
+      "newest_id": 18584,
       "gap_detected": false,
-      "checked_at": "2026-12-04T11:47:32.447584+00:00",
-      "last_success": "2026-12-04T11:47:32.447584+00:00"
+      "checked_at": "2026-12-04T12:55:21.961913+00:00",
+      "last_success": "2026-12-04T12:55:21.961913+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44729,
       "gap_detected": false,
-      "checked_at": "2026-12-04T11:47:32.447584+00:00",
-      "last_success": "2026-12-04T11:47:32.447584+00:00"
+      "checked_at": "2026-12-04T12:55:21.961913+00:00",
+      "last_success": "2026-12-04T12:55:21.961913+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113575,
       "gap_detected": false,
-      "checked_at": "2026-12-04T11:47:32.447584+00:00",
-      "last_success": "2026-12-04T11:47:32.447584+00:00"
+      "checked_at": "2026-12-04T12:55:21.961913+00:00",
+      "last_success": "2026-12-04T12:55:21.961913+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,8 +9768,8 @@
       "pages": 1,
       "newest_id": 155647,
       "gap_detected": false,
-      "checked_at": "2026-12-04T11:47:32.447584+00:00",
-      "last_success": "2026-12-04T11:47:32.447584+00:00"
+      "checked_at": "2026-12-04T12:55:21.961913+00:00",
+      "last_success": "2026-12-04T12:55:21.961913+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9777,8 +9777,8 @@
       "pages": 1,
       "newest_id": 65311,
       "gap_detected": false,
-      "checked_at": "2026-12-04T11:47:32.447584+00:00",
-      "last_success": "2026-12-04T11:47:32.447584+00:00"
+      "checked_at": "2026-12-04T12:55:21.961913+00:00",
+      "last_success": "2026-12-04T12:55:21.961913+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13809,
       "gap_detected": false,
-      "checked_at": "2026-12-04T11:47:32.447584+00:00",
-      "last_success": "2026-12-04T11:47:32.447584+00:00"
+      "checked_at": "2026-12-04T12:55:21.961913+00:00",
+      "last_success": "2026-12-04T12:55:21.961913+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,7 +9795,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-04T11:47:32.447584+00:00",
+      "checked_at": "2026-12-04T12:55:21.961913+00:00",
       "last_success": null
     }
   },
@@ -9811,6 +9811,28 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "motilaloswalofficial",
+      "message_id": 18584,
+      "posted_at": "2026-12-04T12:04:56+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-04T12:55:21.961913+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137765,
+      "posted_at": "2026-12-04T12:01:19+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🔥 ADMISSIONS ARE NOW OPEN! 🚀 FIRST COME, FIRST SERVED– 🔥 REGISTER EARLY TO SECURE YOUR SEAT! Don't wait until the last moment! Early registrations get priority. 📚 COURSE HIGHLIGHTS ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 EARLY REGISTRATION = PRIORITY ENROLLMENT! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "348dc98cfee3f321",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-04T12:55:21.961913+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 137763,
@@ -31874,39 +31896,6 @@
       "category": "review",
       "reason": "Media or no readable text; open the original post.",
       "observed_at": "2026-11-25T04:36:12.884887+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44578,
-      "posted_at": "2026-11-25T04:13:18+00:00",
-      "excerpt": "🏦 BANKING SECTOR RALLY 📅 25 NOVEMBER 2026 🚀 BANK NIFTY - करीब 1,281 points की तेजी के साथ 63,865.9 पर पहुंचा. लगभग 2.1% की बढ़त. 🟢 PRIVATE BANKS - Nifty Private Bank Index में 2.6% की तेजी. वहीं PSU Bank Index 0.5% ऊपर. 🏆 TOP BANKING GAINERS 🔹 HDFC BANK - +3.5% 🔹 ICICI BANK - +3.2% 🔹 UNION BANK - +2.9% 🔹 AXIS BANK - +2.2% 🔹 IDFC FIRST BANK - +2.0% 🔹 KOTAK MAHINDRA BANK - +1.9% 📊 MARKET RECOVERY • SENSEX - 83,805.4 | +1.7% • NIFTY 50 - 25,732.6 | +1.5% 📌 BANK NIFTY के 14 constituents में से 12 stocks positive territory में trade कर रहे थे. 🌏 GLOBAL PRESSURE - Weak Asian markets के बावजूद Indian banking stocks में strong recovery. KOSPI 5.3% और Nikkei 2.9% तक गिरे. 💰 FII SUPPORT - FIIs ने Mond",
-      "has_media": false,
-      "version": "d5fee7ed78116aa5",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137410,
-      "posted_at": "2026-11-25T04:12:45+00:00",
-      "excerpt": "POSITIONAL TRADE PNB HOUSING Finance Looks Good ABOVE 1227-1228 SL 1200 Targets  7-15-20-25-30 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers with good volumes.",
-      "has_media": false,
-      "version": "c6107ddaf8ac8fa1",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "PNB HOUSING Finance",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 1200.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T04:36:12.884887+00:00"
-      }
     }
   ]
 }
