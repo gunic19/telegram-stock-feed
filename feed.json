@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T03:46:33.016971+00:00",
+  "updated_at": "2026-12-05T04:46:00.520834+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-05T02:44:06.813722+00:00",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 137774,
       "gap_detected": false,
-      "checked_at": "2026-12-05T03:46:33.016971+00:00",
-      "last_success": "2026-12-05T03:46:33.016971+00:00"
+      "checked_at": "2026-12-05T04:46:00.520834+00:00",
+      "last_success": "2026-12-05T04:46:00.520834+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,17 +9741,17 @@
       "pages": 1,
       "newest_id": 18584,
       "gap_detected": false,
-      "checked_at": "2026-12-05T03:46:33.016971+00:00",
-      "last_success": "2026-12-05T03:46:33.016971+00:00"
+      "checked_at": "2026-12-05T04:46:00.520834+00:00",
+      "last_success": "2026-12-05T04:46:00.520834+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44729,
+      "newest_id": 44731,
       "gap_detected": false,
-      "checked_at": "2026-12-05T03:46:33.016971+00:00",
-      "last_success": "2026-12-05T03:46:33.016971+00:00"
+      "checked_at": "2026-12-05T04:46:00.520834+00:00",
+      "last_success": "2026-12-05T04:46:00.520834+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113577,
       "gap_detected": false,
-      "checked_at": "2026-12-05T03:46:33.016971+00:00",
-      "last_success": "2026-12-05T03:46:33.016971+00:00"
+      "checked_at": "2026-12-05T04:46:00.520834+00:00",
+      "last_success": "2026-12-05T04:46:00.520834+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,17 +9768,17 @@
       "pages": 1,
       "newest_id": 155648,
       "gap_detected": false,
-      "checked_at": "2026-12-05T03:46:33.016971+00:00",
-      "last_success": "2026-12-05T03:46:33.016971+00:00"
+      "checked_at": "2026-12-05T04:46:00.520834+00:00",
+      "last_success": "2026-12-05T04:46:00.520834+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65318,
+      "newest_id": 65319,
       "gap_detected": false,
-      "checked_at": "2026-12-05T03:46:33.016971+00:00",
-      "last_success": "2026-12-05T03:46:33.016971+00:00"
+      "checked_at": "2026-12-05T04:46:00.520834+00:00",
+      "last_success": "2026-12-05T04:46:00.520834+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13810,
       "gap_detected": false,
-      "checked_at": "2026-12-05T03:46:33.016971+00:00",
-      "last_success": "2026-12-05T03:46:33.016971+00:00"
+      "checked_at": "2026-12-05T04:46:00.520834+00:00",
+      "last_success": "2026-12-05T04:46:00.520834+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,7 +9795,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-05T03:46:33.016971+00:00",
+      "checked_at": "2026-12-05T04:46:00.520834+00:00",
       "last_success": null
     }
   },
@@ -9811,6 +9811,39 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44731,
+      "posted_at": "2026-12-05T03:59:39+00:00",
+      "excerpt": "क्या आपका Favourite Stock सिर्फ एक Financial Trap है? [link]",
+      "has_media": false,
+      "version": "c63f748dd5f2e81c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-05T04:46:00.520834+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65319,
+      "posted_at": "2026-12-05T03:56:03+00:00",
+      "excerpt": "🚨 RBI Removes 15% FPI Cap on Corporate Bonds 🇮🇳 More flexibility for foreign investors ~ potential capital inflows & Rupee support. 🟢 Importers 🔴 Exporters 💥 Positive reform for Indian debt markets.",
+      "has_media": false,
+      "version": "aab268549eaf65f9",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-05T04:46:00.520834+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44730,
+      "posted_at": "2026-12-05T03:45:55+00:00",
+      "excerpt": "NIFTY का ये Monthly Chart आपको हैरान कर देगा! | ! ये देखा आपने? | NIFTY का MONTHLY CHART [link]",
+      "has_media": false,
+      "version": "5cd3befd18caa032",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-05T04:46:00.520834+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65318,
@@ -31789,39 +31822,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-25T06:49:07.492615+00:00"
       }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64949,
-      "posted_at": "2026-11-25T04:51:50+00:00",
-      "excerpt": "Jupiter wagon 11% up 🔥",
-      "has_media": false,
-      "version": "d7478b89712e2d4f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T05:38:09.450167+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113139,
-      "posted_at": "2026-11-25T04:50:51+00:00",
-      "excerpt": "DABUR HIGHER HIGHS ... 406/8 CROSSED IN FUTURE CAN SEE MOVES TOWARDS 411/14 AND THEN 418/24+",
-      "has_media": false,
-      "version": "bc0e0ed2f128d8a6",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T05:38:09.450167+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113138,
-      "posted_at": "2026-11-25T04:49:15+00:00",
-      "excerpt": "Dabur Hind lever Godrej cp Marico Britannia",
-      "has_media": false,
-      "version": "1cbbb9efb255841d",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T05:38:09.450167+00:00"
     }
   ]
 }
