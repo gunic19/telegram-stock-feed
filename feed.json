@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T08:03:37.994932+00:00",
+  "updated_at": "2026-12-05T08:56:44.544776+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-05T02:44:06.813722+00:00",
@@ -9730,10 +9730,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137779,
+      "newest_id": 137781,
       "gap_detected": false,
-      "checked_at": "2026-12-05T08:03:37.994932+00:00",
-      "last_success": "2026-12-05T08:03:37.994932+00:00"
+      "checked_at": "2026-12-05T08:56:44.544776+00:00",
+      "last_success": "2026-12-05T08:56:44.544776+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18584,
       "gap_detected": false,
-      "checked_at": "2026-12-05T08:03:37.994932+00:00",
-      "last_success": "2026-12-05T08:03:37.994932+00:00"
+      "checked_at": "2026-12-05T08:56:44.544776+00:00",
+      "last_success": "2026-12-05T08:56:44.544776+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44732,
       "gap_detected": false,
-      "checked_at": "2026-12-05T08:03:37.994932+00:00",
-      "last_success": "2026-12-05T08:03:37.994932+00:00"
+      "checked_at": "2026-12-05T08:56:44.544776+00:00",
+      "last_success": "2026-12-05T08:56:44.544776+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113584,
       "gap_detected": false,
-      "checked_at": "2026-12-05T08:03:37.994932+00:00",
-      "last_success": "2026-12-05T08:03:37.994932+00:00"
+      "checked_at": "2026-12-05T08:56:44.544776+00:00",
+      "last_success": "2026-12-05T08:56:44.544776+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,8 +9768,8 @@
       "pages": 1,
       "newest_id": 155648,
       "gap_detected": false,
-      "checked_at": "2026-12-05T08:03:37.994932+00:00",
-      "last_success": "2026-12-05T08:03:37.994932+00:00"
+      "checked_at": "2026-12-05T08:56:44.544776+00:00",
+      "last_success": "2026-12-05T08:56:44.544776+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9777,8 +9777,8 @@
       "pages": 1,
       "newest_id": 65320,
       "gap_detected": false,
-      "checked_at": "2026-12-05T08:03:37.994932+00:00",
-      "last_success": "2026-12-05T08:03:37.994932+00:00"
+      "checked_at": "2026-12-05T08:56:44.544776+00:00",
+      "last_success": "2026-12-05T08:56:44.544776+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13810,
       "gap_detected": false,
-      "checked_at": "2026-12-05T08:03:37.994932+00:00",
-      "last_success": "2026-12-05T08:03:37.994932+00:00"
+      "checked_at": "2026-12-05T08:56:44.544776+00:00",
+      "last_success": "2026-12-05T08:56:44.544776+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,7 +9795,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-05T08:03:37.994932+00:00",
+      "checked_at": "2026-12-05T08:56:44.544776+00:00",
       "last_success": null
     }
   },
@@ -9811,6 +9811,28 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 137781,
+      "posted_at": "2026-12-05T08:47:14+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🔥 ADMISSIONS ARE NOW OPEN! 🚀 FIRST COME, FIRST SERVED– 🔥 REGISTER EARLY TO SECURE YOUR SEAT! Don't wait until the last moment! Early registrations get priority. 📚 COURSE HIGHLIGHTS ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 EARLY REGISTRATION = PRIORITY ENROLLMENT! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "348dc98cfee3f321",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-05T08:56:44.544776+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137780,
+      "posted_at": "2026-12-05T08:46:57+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-05T08:56:44.544776+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113584,
@@ -31750,28 +31772,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-25T08:19:11.991825+00:00"
       }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113143,
-      "posted_at": "2026-11-25T05:19:20+00:00",
-      "excerpt": "RAILWAY STOCKS LOOKING FOR BUYING BEFORE BUDGET",
-      "has_media": false,
-      "version": "d914f4155f6f4adf",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T05:38:09.450167+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113142,
-      "posted_at": "2026-11-25T05:17:53+00:00",
-      "excerpt": "pfc / rec = big moves coming",
-      "has_media": false,
-      "version": "9d87bd88d5da0c6b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T05:38:09.450167+00:00"
     }
   ]
 }
