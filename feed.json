@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T02:44:06.813722+00:00",
+  "updated_at": "2026-12-05T03:46:33.016971+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-05T02:44:06.813722+00:00",
@@ -9730,10 +9730,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137772,
+      "newest_id": 137774,
       "gap_detected": false,
-      "checked_at": "2026-12-05T02:44:06.813722+00:00",
-      "last_success": "2026-12-05T02:44:06.813722+00:00"
+      "checked_at": "2026-12-05T03:46:33.016971+00:00",
+      "last_success": "2026-12-05T03:46:33.016971+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18584,
       "gap_detected": false,
-      "checked_at": "2026-12-05T02:44:06.813722+00:00",
-      "last_success": "2026-12-05T02:44:06.813722+00:00"
+      "checked_at": "2026-12-05T03:46:33.016971+00:00",
+      "last_success": "2026-12-05T03:46:33.016971+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44729,
       "gap_detected": false,
-      "checked_at": "2026-12-05T02:44:06.813722+00:00",
-      "last_success": "2026-12-05T02:44:06.813722+00:00"
+      "checked_at": "2026-12-05T03:46:33.016971+00:00",
+      "last_success": "2026-12-05T03:46:33.016971+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113577,
       "gap_detected": false,
-      "checked_at": "2026-12-05T02:44:06.813722+00:00",
-      "last_success": "2026-12-05T02:44:06.813722+00:00"
+      "checked_at": "2026-12-05T03:46:33.016971+00:00",
+      "last_success": "2026-12-05T03:46:33.016971+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,17 +9768,17 @@
       "pages": 1,
       "newest_id": 155648,
       "gap_detected": false,
-      "checked_at": "2026-12-05T02:44:06.813722+00:00",
-      "last_success": "2026-12-05T02:44:06.813722+00:00"
+      "checked_at": "2026-12-05T03:46:33.016971+00:00",
+      "last_success": "2026-12-05T03:46:33.016971+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65315,
+      "newest_id": 65318,
       "gap_detected": false,
-      "checked_at": "2026-12-05T02:44:06.813722+00:00",
-      "last_success": "2026-12-05T02:44:06.813722+00:00"
+      "checked_at": "2026-12-05T03:46:33.016971+00:00",
+      "last_success": "2026-12-05T03:46:33.016971+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13810,
       "gap_detected": false,
-      "checked_at": "2026-12-05T02:44:06.813722+00:00",
-      "last_success": "2026-12-05T02:44:06.813722+00:00"
+      "checked_at": "2026-12-05T03:46:33.016971+00:00",
+      "last_success": "2026-12-05T03:46:33.016971+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,7 +9795,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-05T02:44:06.813722+00:00",
+      "checked_at": "2026-12-05T03:46:33.016971+00:00",
       "last_success": null
     }
   },
@@ -9811,6 +9811,50 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65318,
+      "posted_at": "2026-12-05T03:28:35+00:00",
+      "excerpt": "Gold now 2.5% down Reason dollar index 105.22 😒",
+      "has_media": true,
+      "version": "eb0eab5306df9e39",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-05T03:46:33.016971+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65317,
+      "posted_at": "2026-12-05T03:25:06+00:00",
+      "excerpt": "Bitcoin crashed 10% On AI crypto Security",
+      "has_media": false,
+      "version": "99c928d147f13327",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-05T03:46:33.016971+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65316,
+      "posted_at": "2026-12-05T03:16:20+00:00",
+      "excerpt": "🐟 Peru Anchovy Crisis: Opportunity for India? 🇮🇳 Peru’s anchovy supply is facing a major disruption due to warmer ocean conditions, tightening global fishmeal supply. 🔹 Fishmeal prices may rise 🔹 Indian seafood exports could gain from supply substitution 🔹 Higher shrimp demand/prices could benefit Indian exporters 🔹 But rising feed costs may pressure margins Potentially positive for India’s seafood industry.",
+      "has_media": false,
+      "version": "37830c9a66a53a81",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-05T03:46:33.016971+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137774,
+      "posted_at": "2026-12-05T02:48:31+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🔥 ADMISSIONS ARE NOW OPEN! 🚀 FIRST COME, FIRST SERVED– 🔥 REGISTER EARLY TO SECURE YOUR SEAT! Don't wait until the last moment! Early registrations get priority. 📚 COURSE HIGHLIGHTS ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 EARLY REGISTRATION = PRIORITY ENROLLMENT! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "348dc98cfee3f321",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-05T03:46:33.016971+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113577,
@@ -31778,61 +31822,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-25T05:38:09.450167+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113137,
-      "posted_at": "2026-11-25T04:48:47+00:00",
-      "excerpt": "FMCG STOCKS ON BLAST MODE 📈 💥 🔥 🔥",
-      "has_media": false,
-      "version": "98b5603428c06591",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T05:38:09.450167+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44581,
-      "posted_at": "2026-11-25T04:37:48+00:00",
-      "excerpt": "📊 BUZZING STOCKS 📅 25 NOVEMBER 2026 🚀 TOP GAINERS 🔹 RMC SWITCHGEARS - Shares में 20% की तेजी. ₹521.84 Cr का distribution infrastructure project LoI मिला. 🔹 BRIGADE ENTERPRISES - Shares 5% ऊपर. Floris launch से ₹1,600 Cr की sales. Secunderabad में ₹180 Cr का land acquisition. 🔹 TURTLEMINT - Shares 5% ऊपर. Subsidiary के office पर GST inspection. Company ने कहा business operations unaffected हैं. 🔹 VISHNU CHEMICALS - Shares 1% ऊपर. Subsidiary की solar capacity में 4.19 MW का expansion. 🔴 OTHER STOCK MOVES 🔹 63 MOONS TECHNOLOGIES - Shares 2.5% नीचे. NSEL ने specified creditors के लिए ₹1,950 Cr settlement payout शुरू किया. 🔹 HYUNDAI MOTOR INDIA - Shares 2% नीचे. Select models और variants पर ₹8,00",
-      "has_media": false,
-      "version": "8c9b194e65e8a7e1",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-25T05:38:09.450167+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "RMC SWITCHGEARS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T09:40:39.884948+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137415,
-      "posted_at": "2026-11-25T04:35:48+00:00",
-      "excerpt": "We have just started today's sesison- please register and join fast [link]",
-      "has_media": false,
-      "version": "e51e1a66e6f3486f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113136,
-      "posted_at": "2026-11-25T04:35:32+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-25T04:36:12.884887+00:00"
     }
   ]
 }
