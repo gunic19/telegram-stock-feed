@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T08:56:44.544776+00:00",
+  "updated_at": "2026-12-05T09:57:27.902866+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-05T02:44:06.813722+00:00",
@@ -9730,10 +9730,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137781,
+      "newest_id": 137782,
       "gap_detected": false,
-      "checked_at": "2026-12-05T08:56:44.544776+00:00",
-      "last_success": "2026-12-05T08:56:44.544776+00:00"
+      "checked_at": "2026-12-05T09:57:27.902866+00:00",
+      "last_success": "2026-12-05T09:57:27.902866+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18584,
       "gap_detected": false,
-      "checked_at": "2026-12-05T08:56:44.544776+00:00",
-      "last_success": "2026-12-05T08:56:44.544776+00:00"
+      "checked_at": "2026-12-05T09:57:27.902866+00:00",
+      "last_success": "2026-12-05T09:57:27.902866+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44732,
       "gap_detected": false,
-      "checked_at": "2026-12-05T08:56:44.544776+00:00",
-      "last_success": "2026-12-05T08:56:44.544776+00:00"
+      "checked_at": "2026-12-05T09:57:27.902866+00:00",
+      "last_success": "2026-12-05T09:57:27.902866+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113584,
       "gap_detected": false,
-      "checked_at": "2026-12-05T08:56:44.544776+00:00",
-      "last_success": "2026-12-05T08:56:44.544776+00:00"
+      "checked_at": "2026-12-05T09:57:27.902866+00:00",
+      "last_success": "2026-12-05T09:57:27.902866+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,8 +9768,8 @@
       "pages": 1,
       "newest_id": 155648,
       "gap_detected": false,
-      "checked_at": "2026-12-05T08:56:44.544776+00:00",
-      "last_success": "2026-12-05T08:56:44.544776+00:00"
+      "checked_at": "2026-12-05T09:57:27.902866+00:00",
+      "last_success": "2026-12-05T09:57:27.902866+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9777,8 +9777,8 @@
       "pages": 1,
       "newest_id": 65320,
       "gap_detected": false,
-      "checked_at": "2026-12-05T08:56:44.544776+00:00",
-      "last_success": "2026-12-05T08:56:44.544776+00:00"
+      "checked_at": "2026-12-05T09:57:27.902866+00:00",
+      "last_success": "2026-12-05T09:57:27.902866+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13810,
       "gap_detected": false,
-      "checked_at": "2026-12-05T08:56:44.544776+00:00",
-      "last_success": "2026-12-05T08:56:44.544776+00:00"
+      "checked_at": "2026-12-05T09:57:27.902866+00:00",
+      "last_success": "2026-12-05T09:57:27.902866+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,7 +9795,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-05T08:56:44.544776+00:00",
+      "checked_at": "2026-12-05T09:57:27.902866+00:00",
       "last_success": null
     }
   },
@@ -9811,6 +9811,17 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 137782,
+      "posted_at": "2026-12-05T09:36:33+00:00",
+      "excerpt": "❇️ Register for Today's FREE LIVE Learning Session with StockPro Mentors Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) [link] ❇️ Topics- ✅ How to Filter Options Trades Using Gann Levels ✅ Live QnA Regarding Master Trader Course Timings: 5:00 PM - 6:00 PM (Today) 📲 Register now to avoid missing out—Today’s class has limited seats [link]",
+      "has_media": true,
+      "version": "cf805125cff941b3",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-05T09:57:27.902866+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 137781,
@@ -31744,28 +31755,6 @@
         "kind": "watch",
         "side": "NONE",
         "stock_text": "Texrail",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T08:19:11.991825+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64955,
-      "posted_at": "2026-11-25T05:19:31+00:00",
-      "excerpt": "Top 5 watchlist stocks for next week 👀 [link] Note :: No Buy Sell recommendation just shared for educational purposes. Consult with your financial advisor before buying or selling.",
-      "has_media": false,
-      "version": "d2b54a0b520a5041",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-11-25T05:38:09.450167+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
         "entry_as_posted": null,
         "first_target": null,
         "stop_loss": null,
