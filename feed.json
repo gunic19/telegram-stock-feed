@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T14:13:23.938210+00:00",
+  "updated_at": "2026-12-05T15:04:06.092471+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-05T02:44:06.813722+00:00",
@@ -9730,10 +9730,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137791,
+      "newest_id": 137793,
       "gap_detected": false,
-      "checked_at": "2026-12-05T14:13:23.938210+00:00",
-      "last_success": "2026-12-05T14:13:23.938210+00:00"
+      "checked_at": "2026-12-05T15:04:06.092471+00:00",
+      "last_success": "2026-12-05T15:04:06.092471+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18584,
       "gap_detected": false,
-      "checked_at": "2026-12-05T14:13:23.938210+00:00",
-      "last_success": "2026-12-05T14:13:23.938210+00:00"
+      "checked_at": "2026-12-05T15:04:06.092471+00:00",
+      "last_success": "2026-12-05T15:04:06.092471+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44733,
       "gap_detected": false,
-      "checked_at": "2026-12-05T14:13:23.938210+00:00",
-      "last_success": "2026-12-05T14:13:23.938210+00:00"
+      "checked_at": "2026-12-05T15:04:06.092471+00:00",
+      "last_success": "2026-12-05T15:04:06.092471+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113584,
       "gap_detected": false,
-      "checked_at": "2026-12-05T14:13:23.938210+00:00",
-      "last_success": "2026-12-05T14:13:23.938210+00:00"
+      "checked_at": "2026-12-05T15:04:06.092471+00:00",
+      "last_success": "2026-12-05T15:04:06.092471+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,17 +9768,17 @@
       "pages": 1,
       "newest_id": 155648,
       "gap_detected": false,
-      "checked_at": "2026-12-05T14:13:23.938210+00:00",
-      "last_success": "2026-12-05T14:13:23.938210+00:00"
+      "checked_at": "2026-12-05T15:04:06.092471+00:00",
+      "last_success": "2026-12-05T15:04:06.092471+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65321,
+      "newest_id": 65323,
       "gap_detected": false,
-      "checked_at": "2026-12-05T14:13:23.938210+00:00",
-      "last_success": "2026-12-05T14:13:23.938210+00:00"
+      "checked_at": "2026-12-05T15:04:06.092471+00:00",
+      "last_success": "2026-12-05T15:04:06.092471+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13810,
       "gap_detected": false,
-      "checked_at": "2026-12-05T14:13:23.938210+00:00",
-      "last_success": "2026-12-05T14:13:23.938210+00:00"
+      "checked_at": "2026-12-05T15:04:06.092471+00:00",
+      "last_success": "2026-12-05T15:04:06.092471+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,7 +9795,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-05T14:13:23.938210+00:00",
+      "checked_at": "2026-12-05T15:04:06.092471+00:00",
       "last_success": null
     }
   },
@@ -9811,6 +9811,39 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65323,
+      "posted_at": "2026-12-05T14:54:16+00:00",
+      "excerpt": "FIIS Game in EPACK Prefab Tech 👀 FII holding fell 11.10% → 0.71% , while South Asia Growth Fund appeared with 10.23% . Looks like the stake may have been shifted to the fund vehicle rather than fully exited. 👀",
+      "has_media": true,
+      "version": "a8087c7d5e2f1976",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-05T15:04:06.092471+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137793,
+      "posted_at": "2026-12-05T14:42:27+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🔥 ADMISSIONS ARE NOW OPEN! 🚀 FIRST COME, FIRST SERVED– 🔥 REGISTER EARLY TO SECURE YOUR SEAT! Don't wait until the last moment! Early registrations get priority. 📚 COURSE HIGHLIGHTS ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 EARLY REGISTRATION = PRIORITY ENROLLMENT! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "348dc98cfee3f321",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-05T15:04:06.092471+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65322,
+      "posted_at": "2026-12-05T14:31:43+00:00",
+      "excerpt": "🔋 Battery Storage Demand 👀 India’s data-centre sector’s battery storage demand is expected to rise from 1.7 GWh (2025) → 4.2 GWh by 2032. ⚡ Cumulative demand could reach 6.7 GWh, and up to 14.2 GWh in an accelerated growth scenario.",
+      "has_media": true,
+      "version": "d92d768167ae7961",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-05T15:04:06.092471+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 137791,
@@ -31688,52 +31721,6 @@
       "excerpt": "2000+ points sensex coming",
       "has_media": false,
       "version": "86cdaf1070d85831",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T05:38:09.450167+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137425,
-      "posted_at": "2026-11-25T05:31:00+00:00",
-      "excerpt": "POSITIONAL TRADE MPHASIS Looks Good ABOVE 2481 SL 2451 Targets  15-30-45-55 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers…",
-      "has_media": false,
-      "version": "2d7de1011a894ea3",
-      "category": "watch",
-      "symbol_candidate": "MPHASIS",
-      "stop_loss": 2451.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-25T05:38:09.450167+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "MPHASIS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 2451.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T05:38:09.450167+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113147,
-      "posted_at": "2026-11-25T05:30:51+00:00",
-      "excerpt": "MAAL LAAV MARKET",
-      "has_media": false,
-      "version": "02422e49def7e982",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T05:38:09.450167+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113146,
-      "posted_at": "2026-11-25T05:30:43+00:00",
-      "excerpt": "25980 needs to cross in future then 26018/24 next resistance levels above this 26042/64/80",
-      "has_media": false,
-      "version": "49436fada1538990",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-25T05:38:09.450167+00:00"
