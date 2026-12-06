@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T05:44:01.193006+00:00",
+  "updated_at": "2026-12-06T06:45:40.784004+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-06T03:32:30.309225+00:00",
@@ -9730,10 +9730,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137797,
+      "newest_id": 137799,
       "gap_detected": false,
-      "checked_at": "2026-12-06T05:44:01.193006+00:00",
-      "last_success": "2026-12-06T05:44:01.193006+00:00"
+      "checked_at": "2026-12-06T06:45:40.784004+00:00",
+      "last_success": "2026-12-06T06:45:40.784004+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18584,
       "gap_detected": false,
-      "checked_at": "2026-12-06T05:44:01.193006+00:00",
-      "last_success": "2026-12-06T05:44:01.193006+00:00"
+      "checked_at": "2026-12-06T06:45:40.784004+00:00",
+      "last_success": "2026-12-06T06:45:40.784004+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44734,
       "gap_detected": false,
-      "checked_at": "2026-12-06T05:44:01.193006+00:00",
-      "last_success": "2026-12-06T05:44:01.193006+00:00"
+      "checked_at": "2026-12-06T06:45:40.784004+00:00",
+      "last_success": "2026-12-06T06:45:40.784004+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113587,
       "gap_detected": false,
-      "checked_at": "2026-12-06T05:44:01.193006+00:00",
-      "last_success": "2026-12-06T05:44:01.193006+00:00"
+      "checked_at": "2026-12-06T06:45:40.784004+00:00",
+      "last_success": "2026-12-06T06:45:40.784004+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,8 +9768,8 @@
       "pages": 1,
       "newest_id": 155648,
       "gap_detected": false,
-      "checked_at": "2026-12-06T05:44:01.193006+00:00",
-      "last_success": "2026-12-06T05:44:01.193006+00:00"
+      "checked_at": "2026-12-06T06:45:40.784004+00:00",
+      "last_success": "2026-12-06T06:45:40.784004+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9777,8 +9777,8 @@
       "pages": 1,
       "newest_id": 65335,
       "gap_detected": false,
-      "checked_at": "2026-12-06T05:44:01.193006+00:00",
-      "last_success": "2026-12-06T05:44:01.193006+00:00"
+      "checked_at": "2026-12-06T06:45:40.784004+00:00",
+      "last_success": "2026-12-06T06:45:40.784004+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13810,
       "gap_detected": false,
-      "checked_at": "2026-12-06T05:44:01.193006+00:00",
-      "last_success": "2026-12-06T05:44:01.193006+00:00"
+      "checked_at": "2026-12-06T06:45:40.784004+00:00",
+      "last_success": "2026-12-06T06:45:40.784004+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,7 +9795,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-06T05:44:01.193006+00:00",
+      "checked_at": "2026-12-06T06:45:40.784004+00:00",
       "last_success": null
     }
   },
@@ -9811,6 +9811,28 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 137799,
+      "posted_at": "2026-12-06T06:00:51+00:00",
+      "excerpt": "❇️ Register for Today's FREE LIVE Learning Session with StockPro Mentors Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) & Mr. Yogesh BN [link] ❇️ Topics- ✅ What is GARP Investing? ✅ Key differences between GARP, Value, and Growth investing ✅ Core principles of GARP strategy ✅ Benefits and risks of GARP Investing ✅ Identifying Indian companies that align with the GARP approach ✅ Creating a qualitative screener for GARP Investing Timings: 5:00 PM -6:00 PM (Today) 📲 Register now to avoid missing out—Today’s class has limited seats [link]",
+      "has_media": true,
+      "version": "a7276de44e9f68cb",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-06T06:45:40.784004+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137798,
+      "posted_at": "2026-12-06T05:48:52+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🔥 ADMISSIONS ARE NOW OPEN! 🚀 FIRST COME, FIRST SERVED– 🔥 REGISTER EARLY TO SECURE YOUR SEAT! Don't wait until the last moment! Early registrations get priority. 📚 COURSE HIGHLIGHTS ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 EARLY REGISTRATION = PRIORITY ENROLLMENT! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "348dc98cfee3f321",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-06T06:45:40.784004+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65335,
@@ -31709,39 +31731,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-25T06:49:07.492615+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64962,
-      "posted_at": "2026-11-25T06:01:34+00:00",
-      "excerpt": "Har kutte ka din aata hai NIFTY BANK NIFTY k bad small cap ka v din aayega Har bar aata hai , har sal aata hai Intzar karo achhe stocks load kro, FII ki wajah se Large cap kitne sal bad ab chal rha...chal lene do",
-      "has_media": false,
-      "version": "679823c0b0fcee6c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44584,
-      "posted_at": "2026-11-25T05:55:26+00:00",
-      "excerpt": "🔴 SG MART | 20% LOWER CIRCUIT 📅 25 NOVEMBER 2026 📉 SHARP FALL - Shares ने 20% lower circuit hit किया और ₹829.45 पर पहुंच गए. 🏆 RECORD HIGH - Monday को stock ₹1,254.40 के all-time high पर पहुंचा था. इसके बाद लगातार profit booking देखने को मिली. ⚠️ WHY THE FALL? 🔹 FUNDRAISING PLAN - Company का board 26 November को equity shares और convertible securities के जरिए funds raise करने पर विचार करेगा. 🔹 APL APOLLO LINK - SG Mart का ownership APL Apollo promoters के पास है. Tata Steel के साथ APL Apollo promoter stake sale agreement के बाद दोनों stocks पर market की नजर है. 📊 STOCK PERFORMANCE • Last 5 Sessions - करीब 19% गिरावट • Last 6 Months - 35% gain • YTD - 117% gain 📋 Q2 FY27 PERFORMANCE • Revenue",
-      "has_media": false,
-      "version": "2e553c67dda81066",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "SG MART",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T10:43:39.846583+00:00"
-      }
     }
   ]
 }
