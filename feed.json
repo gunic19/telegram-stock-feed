@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T13:52:04.273271+00:00",
+  "updated_at": "2026-12-06T14:38:53.072371+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-06T03:32:30.309225+00:00",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 137806,
       "gap_detected": false,
-      "checked_at": "2026-12-06T13:52:04.273271+00:00",
-      "last_success": "2026-12-06T13:52:04.273271+00:00"
+      "checked_at": "2026-12-06T14:38:53.072371+00:00",
+      "last_success": "2026-12-06T14:38:53.072371+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18584,
       "gap_detected": false,
-      "checked_at": "2026-12-06T13:52:04.273271+00:00",
-      "last_success": "2026-12-06T13:52:04.273271+00:00"
+      "checked_at": "2026-12-06T14:38:53.072371+00:00",
+      "last_success": "2026-12-06T14:38:53.072371+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44734,
       "gap_detected": false,
-      "checked_at": "2026-12-06T13:52:04.273271+00:00",
-      "last_success": "2026-12-06T13:52:04.273271+00:00"
+      "checked_at": "2026-12-06T14:38:53.072371+00:00",
+      "last_success": "2026-12-06T14:38:53.072371+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113587,
       "gap_detected": false,
-      "checked_at": "2026-12-06T13:52:04.273271+00:00",
-      "last_success": "2026-12-06T13:52:04.273271+00:00"
+      "checked_at": "2026-12-06T14:38:53.072371+00:00",
+      "last_success": "2026-12-06T14:38:53.072371+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,17 +9768,17 @@
       "pages": 1,
       "newest_id": 155648,
       "gap_detected": false,
-      "checked_at": "2026-12-06T13:52:04.273271+00:00",
-      "last_success": "2026-12-06T13:52:04.273271+00:00"
+      "checked_at": "2026-12-06T14:38:53.072371+00:00",
+      "last_success": "2026-12-06T14:38:53.072371+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65336,
+      "newest_id": 65338,
       "gap_detected": false,
-      "checked_at": "2026-12-06T13:52:04.273271+00:00",
-      "last_success": "2026-12-06T13:52:04.273271+00:00"
+      "checked_at": "2026-12-06T14:38:53.072371+00:00",
+      "last_success": "2026-12-06T14:38:53.072371+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13813,
       "gap_detected": false,
-      "checked_at": "2026-12-06T13:52:04.273271+00:00",
-      "last_success": "2026-12-06T13:52:04.273271+00:00"
+      "checked_at": "2026-12-06T14:38:53.072371+00:00",
+      "last_success": "2026-12-06T14:38:53.072371+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,7 +9795,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-06T13:52:04.273271+00:00",
+      "checked_at": "2026-12-06T14:38:53.072371+00:00",
       "last_success": null
     }
   },
@@ -9811,6 +9811,17 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65338,
+      "posted_at": "2026-12-06T13:57:41+00:00",
+      "excerpt": "Give atleast 100 likes on Twitter for hard work then I will share 🙈",
+      "has_media": false,
+      "version": "38cf77ec5dbae61b",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-06T14:38:53.072371+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 137806,
@@ -31665,28 +31676,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-25T06:49:07.492615+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137434,
-      "posted_at": "2026-11-25T06:09:22+00:00",
-      "excerpt": "BLUE STAR LIMITED ✅ 𝟏𝟎/𝟏𝟎/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟏𝟓𝟗𝟎 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟏𝟖𝟒𝟓 aligning with the technical study discussed 📊 A classic example of how technical levels and price action can provide insights for learning purposes only 🎥 Watch the full analysis: [link] 📌 This is not investment advice. Please consult a SEBI-registered advisor before making decisions",
-      "has_media": false,
-      "version": "38c9e1198eaf071a",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "BLUE STAR LIMITED",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T10:43:39.846583+00:00"
-      }
     }
   ]
 }
