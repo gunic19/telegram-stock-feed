@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T04:40:22.706852+00:00",
+  "updated_at": "2026-12-06T05:44:01.193006+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-06T03:32:30.309225+00:00",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 137797,
       "gap_detected": false,
-      "checked_at": "2026-12-06T04:40:22.706852+00:00",
-      "last_success": "2026-12-06T04:40:22.706852+00:00"
+      "checked_at": "2026-12-06T05:44:01.193006+00:00",
+      "last_success": "2026-12-06T05:44:01.193006+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,17 +9741,17 @@
       "pages": 1,
       "newest_id": 18584,
       "gap_detected": false,
-      "checked_at": "2026-12-06T04:40:22.706852+00:00",
-      "last_success": "2026-12-06T04:40:22.706852+00:00"
+      "checked_at": "2026-12-06T05:44:01.193006+00:00",
+      "last_success": "2026-12-06T05:44:01.193006+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44733,
+      "newest_id": 44734,
       "gap_detected": false,
-      "checked_at": "2026-12-06T04:40:22.706852+00:00",
-      "last_success": "2026-12-06T04:40:22.706852+00:00"
+      "checked_at": "2026-12-06T05:44:01.193006+00:00",
+      "last_success": "2026-12-06T05:44:01.193006+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113587,
       "gap_detected": false,
-      "checked_at": "2026-12-06T04:40:22.706852+00:00",
-      "last_success": "2026-12-06T04:40:22.706852+00:00"
+      "checked_at": "2026-12-06T05:44:01.193006+00:00",
+      "last_success": "2026-12-06T05:44:01.193006+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,17 +9768,17 @@
       "pages": 1,
       "newest_id": 155648,
       "gap_detected": false,
-      "checked_at": "2026-12-06T04:40:22.706852+00:00",
-      "last_success": "2026-12-06T04:40:22.706852+00:00"
+      "checked_at": "2026-12-06T05:44:01.193006+00:00",
+      "last_success": "2026-12-06T05:44:01.193006+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65333,
+      "newest_id": 65335,
       "gap_detected": false,
-      "checked_at": "2026-12-06T04:40:22.706852+00:00",
-      "last_success": "2026-12-06T04:40:22.706852+00:00"
+      "checked_at": "2026-12-06T05:44:01.193006+00:00",
+      "last_success": "2026-12-06T05:44:01.193006+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13810,
       "gap_detected": false,
-      "checked_at": "2026-12-06T04:40:22.706852+00:00",
-      "last_success": "2026-12-06T04:40:22.706852+00:00"
+      "checked_at": "2026-12-06T05:44:01.193006+00:00",
+      "last_success": "2026-12-06T05:44:01.193006+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,7 +9795,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-06T04:40:22.706852+00:00",
+      "checked_at": "2026-12-06T05:44:01.193006+00:00",
       "last_success": null
     }
   },
@@ -9811,6 +9811,28 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65335,
+      "posted_at": "2026-12-06T05:34:14+00:00",
+      "excerpt": "New closing auction rules (Monday) - FED Interest rate decision (Thursday)",
+      "has_media": false,
+      "version": "716f18909fc99523",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-06T05:44:01.193006+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44734,
+      "posted_at": "2026-12-06T05:15:07+00:00",
+      "excerpt": "क्या GOLD ने बना लिया अपना आखिरी LOW? अब बड़ा REVERSAL या फिर एक नया TRAP? [link]",
+      "has_media": false,
+      "version": "30d09d4e9b1cfbf6",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-06T05:44:01.193006+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113587,
@@ -31720,28 +31742,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-25T10:43:39.846583+00:00"
       }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113153,
-      "posted_at": "2026-11-25T05:55:18+00:00",
-      "excerpt": "Dabur Hind lever Godrej cp Marico Britannia",
-      "has_media": false,
-      "version": "1cbbb9efb255841d",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113152,
-      "posted_at": "2026-11-25T05:48:57+00:00",
-      "excerpt": "23.11.2026",
-      "has_media": true,
-      "version": "add10d45a9384f6e",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00"
     }
   ]
 }
