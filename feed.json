@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T16:25:56.965232+00:00",
+  "updated_at": "2026-12-06T17:24:24.460367+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-06T03:32:30.309225+00:00",
@@ -9730,10 +9730,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137810,
+      "newest_id": 137812,
       "gap_detected": false,
-      "checked_at": "2026-12-06T16:25:56.965232+00:00",
-      "last_success": "2026-12-06T16:25:56.965232+00:00"
+      "checked_at": "2026-12-06T17:24:24.460367+00:00",
+      "last_success": "2026-12-06T17:24:24.460367+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18584,
       "gap_detected": false,
-      "checked_at": "2026-12-06T16:25:56.965232+00:00",
-      "last_success": "2026-12-06T16:25:56.965232+00:00"
+      "checked_at": "2026-12-06T17:24:24.460367+00:00",
+      "last_success": "2026-12-06T17:24:24.460367+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44734,
       "gap_detected": false,
-      "checked_at": "2026-12-06T16:25:56.965232+00:00",
-      "last_success": "2026-12-06T16:25:56.965232+00:00"
+      "checked_at": "2026-12-06T17:24:24.460367+00:00",
+      "last_success": "2026-12-06T17:24:24.460367+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113589,
       "gap_detected": false,
-      "checked_at": "2026-12-06T16:25:56.965232+00:00",
-      "last_success": "2026-12-06T16:25:56.965232+00:00"
+      "checked_at": "2026-12-06T17:24:24.460367+00:00",
+      "last_success": "2026-12-06T17:24:24.460367+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,26 +9768,26 @@
       "pages": 1,
       "newest_id": 155648,
       "gap_detected": false,
-      "checked_at": "2026-12-06T16:25:56.965232+00:00",
-      "last_success": "2026-12-06T16:25:56.965232+00:00"
+      "checked_at": "2026-12-06T17:24:24.460367+00:00",
+      "last_success": "2026-12-06T17:24:24.460367+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65340,
+      "newest_id": 65342,
       "gap_detected": false,
-      "checked_at": "2026-12-06T16:25:56.965232+00:00",
-      "last_success": "2026-12-06T16:25:56.965232+00:00"
+      "checked_at": "2026-12-06T17:24:24.460367+00:00",
+      "last_success": "2026-12-06T17:24:24.460367+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13813,
+      "newest_id": 13817,
       "gap_detected": false,
-      "checked_at": "2026-12-06T16:25:56.965232+00:00",
-      "last_success": "2026-12-06T16:25:56.965232+00:00"
+      "checked_at": "2026-12-06T17:24:24.460367+00:00",
+      "last_success": "2026-12-06T17:24:24.460367+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9795,66 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-06T16:25:56.965232+00:00",
+      "checked_at": "2026-12-06T17:24:24.460367+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-06",
-    "requests_today": 2,
+    "requests_today": 3,
     "cooldown_until": null,
-    "last_success": "2026-12-06T15:31:07.569090+00:00",
-    "last_attempt": "2026-12-06T15:31:07.569090+00:00",
+    "last_success": "2026-12-06T17:24:24.460367+00:00",
+    "last_attempt": "2026-12-06T17:24:24.460367+00:00",
     "last_error": null,
     "pending": 0,
-    "status": "idle",
-    "message": "No text shortlisted for AI."
+    "status": "ok",
+    "message": "AI processed 1/1 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 137812,
+      "posted_at": "2026-12-06T17:19:44+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🔥 ADMISSIONS ARE NOW OPEN! 🚀 FIRST COME, FIRST SERVED– 🔥 REGISTER EARLY TO SECURE YOUR SEAT! Don't wait until the last moment! Early registrations get priority. 📚 COURSE HIGHLIGHTS ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 EARLY REGISTRATION = PRIORITY ENROLLMENT! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "348dc98cfee3f321",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-06T17:24:24.460367+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65342,
+      "posted_at": "2026-12-06T16:55:34+00:00",
+      "excerpt": "Major US stock exchanges will officially begin 23-hour trading, 5 days a week, tonight at 9 PM ET.",
+      "has_media": false,
+      "version": "8b4c74b43b3f296f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-06T17:24:24.460367+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65341,
+      "posted_at": "2026-12-06T16:51:24+00:00",
+      "excerpt": "One more breakout stock in radar 👀 Anyone can guess the name 🤔 [link]",
+      "has_media": false,
+      "version": "6d632be4ca436767",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-06T17:24:24.460367+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-06T17:24:24.460367+00:00"
+      }
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65340,
@@ -31618,50 +31662,6 @@
       "excerpt": "dabur uc levels 439.40 ... hit 429.35 = just 10 rs away",
       "has_media": false,
       "version": "2c29bef52607d1a5",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44585,
-      "posted_at": "2026-11-25T06:20:23+00:00",
-      "excerpt": "🔴 HFCL | 5% LOWER CIRCUIT 📅 25 NOVEMBER 2026 📉 SHARP FALL - HFCL shares hit 5% lower circuit on Wednesday. Sterlite Technologies also declined 5%. 🔻 MONTHLY CORRECTION - HFCL में पिछले एक महीने में करीब 30% की गिरावट. हालांकि stock 2026 में multibagger रहा है. 🌐 GLOBAL AI SELLOFF • Nasdaq Composite 1.5% नीचे बंद. • Nvidia में करीब 6% की गिरावट. • AMD और Micron में 11% तक की गिरावट. ⚠️ WHY ARE AI STOCKS UNDER PRESSURE? 🔹 DATA CENTRE CONCERNS - Investors को चिंता है कि भारी AI investments से expected returns समय पर मिल पाएंगे या नहीं. 🔹 BORROWING COSTS - Data centre expansion के लिए debt-funded investments और rising financing costs पर सवाल उठ रहे हैं. 🔹 SECTOR EXPOSURE - HFCL और Sterlite Techn",
-      "has_media": false,
-      "version": "60506632f19d3cc3",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155354,
-      "posted_at": "2026-11-25T06:18:11+00:00",
-      "excerpt": "DMART DMART 3550 CE 113-115 SUPPORT 70 VIEW 170 Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "feeca571efc23f81",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "DMART",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T09:40:39.884948+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64964,
-      "posted_at": "2026-11-25T06:17:55+00:00",
-      "excerpt": "Har kutte ka din aata hai NIFTY BANK NIFTY k bad small cap ka v din aayega Har bar aata hai , har sal aata hai Intzar karo achhe stocks load kro, FII ki wajah se Large cap kitne sal bad ab chal rha...chal lene do",
-      "has_media": false,
-      "version": "679823c0b0fcee6c",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-25T06:49:07.492615+00:00"
