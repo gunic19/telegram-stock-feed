@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T00:22:20.758214+00:00",
+  "updated_at": "2026-12-07T01:57:44.227064+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-06T03:32:30.309225+00:00",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 137812,
       "gap_detected": false,
-      "checked_at": "2026-12-07T00:22:20.758214+00:00",
-      "last_success": "2026-12-07T00:22:20.758214+00:00"
+      "checked_at": "2026-12-07T01:57:44.227064+00:00",
+      "last_success": "2026-12-07T01:57:44.227064+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18584,
       "gap_detected": false,
-      "checked_at": "2026-12-07T00:22:20.758214+00:00",
-      "last_success": "2026-12-07T00:22:20.758214+00:00"
+      "checked_at": "2026-12-07T01:57:44.227064+00:00",
+      "last_success": "2026-12-07T01:57:44.227064+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,17 +9750,17 @@
       "pages": 1,
       "newest_id": 44734,
       "gap_detected": false,
-      "checked_at": "2026-12-07T00:22:20.758214+00:00",
-      "last_success": "2026-12-07T00:22:20.758214+00:00"
+      "checked_at": "2026-12-07T01:57:44.227064+00:00",
+      "last_success": "2026-12-07T01:57:44.227064+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113589,
+      "newest_id": 113591,
       "gap_detected": false,
-      "checked_at": "2026-12-07T00:22:20.758214+00:00",
-      "last_success": "2026-12-07T00:22:20.758214+00:00"
+      "checked_at": "2026-12-07T01:57:44.227064+00:00",
+      "last_success": "2026-12-07T01:57:44.227064+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,8 +9768,8 @@
       "pages": 1,
       "newest_id": 155648,
       "gap_detected": false,
-      "checked_at": "2026-12-07T00:22:20.758214+00:00",
-      "last_success": "2026-12-07T00:22:20.758214+00:00"
+      "checked_at": "2026-12-07T01:57:44.227064+00:00",
+      "last_success": "2026-12-07T01:57:44.227064+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9777,8 +9777,8 @@
       "pages": 1,
       "newest_id": 65342,
       "gap_detected": false,
-      "checked_at": "2026-12-07T00:22:20.758214+00:00",
-      "last_success": "2026-12-07T00:22:20.758214+00:00"
+      "checked_at": "2026-12-07T01:57:44.227064+00:00",
+      "last_success": "2026-12-07T01:57:44.227064+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13817,
       "gap_detected": false,
-      "checked_at": "2026-12-07T00:22:20.758214+00:00",
-      "last_success": "2026-12-07T00:22:20.758214+00:00"
+      "checked_at": "2026-12-07T01:57:44.227064+00:00",
+      "last_success": "2026-12-07T01:57:44.227064+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,7 +9795,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-07T00:22:20.758214+00:00",
+      "checked_at": "2026-12-07T01:57:44.227064+00:00",
       "last_success": null
     }
   },
@@ -9811,6 +9811,28 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 113591,
+      "posted_at": "2026-12-07T01:52:46+00:00",
+      "excerpt": "🌅 Morning Commentary 07.12.2026 🌅 ✅ Gift Nifty showing Flat to positive opening 25894 (+50.40 points) .. Actual opening may vary ... ✅ With Jobs data coming not as expected the chances of Rate hike by Fed is fading out (instead of 50 bps hike , 25bps may happen) ✅ Stocks /Sector that can be in Focus today 🤜 Textile Stocks = Welspun Living , SportKing, Nitin Spinner, Nahar Spinning , Nahar Mills , KPR mills , Ambika Cotton , Arvind mills, Monte Carlo , PDS , Kitex , Indocount , Gokex, Spal etc 🤜 Railways = RVNL, Railtel , Rites, IRCTC ... looking interesting. 🤜 Capital Goods = BHEL , Siemens , ABB, Cummins in focus ... 🤜 Sugar Stocks = Mawana , Ponni Erode, Magad, Avadh, Balrampur , Dhampur e",
+      "has_media": false,
+      "version": "dda76503015d4b9a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T01:57:44.227064+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113590,
+      "posted_at": "2026-12-07T01:08:18+00:00",
+      "excerpt": "Suprabhat 🌅 investors 🙏 💐",
+      "has_media": false,
+      "version": "246f7ef470dda864",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T01:57:44.227064+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 137812,
@@ -31629,39 +31651,6 @@
       "excerpt": "IF $ 38 BROKEN CAN SEE $ 33/32 THAT IS FINAL SUPPORT ZONE IF IT DO NOT SUSTAIN THERE CAN SEE $ 28/26 ALSO",
       "has_media": false,
       "version": "5b20d7a316bb9cb7",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113160,
-      "posted_at": "2026-11-25T06:35:43+00:00",
-      "excerpt": "140k TARGET THA SILVER MEIN ... TODAY 143k NOW",
-      "has_media": false,
-      "version": "bdffc06849625f0d",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "SILVER",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T09:40:39.884948+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113159,
-      "posted_at": "2026-11-25T06:28:27+00:00",
-      "excerpt": "dabur uc levels 439.40 ... hit 429.35 = just 10 rs away",
-      "has_media": false,
-      "version": "2c29bef52607d1a5",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-25T06:49:07.492615+00:00"
