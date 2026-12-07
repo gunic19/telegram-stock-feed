@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T15:08:53.663701+00:00",
+  "updated_at": "2026-12-07T16:29:33.887491+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-07T04:16:19.200198+00:00",
@@ -9762,10 +9762,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137877,
+      "newest_id": 137880,
       "gap_detected": false,
-      "checked_at": "2026-12-07T15:08:53.663701+00:00",
-      "last_success": "2026-12-07T15:08:53.663701+00:00"
+      "checked_at": "2026-12-07T16:29:33.887491+00:00",
+      "last_success": "2026-12-07T16:29:33.887491+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9773,8 +9773,8 @@
       "pages": 1,
       "newest_id": 18590,
       "gap_detected": false,
-      "checked_at": "2026-12-07T15:08:53.663701+00:00",
-      "last_success": "2026-12-07T15:08:53.663701+00:00"
+      "checked_at": "2026-12-07T16:29:33.887491+00:00",
+      "last_success": "2026-12-07T16:29:33.887491+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9782,44 +9782,44 @@
       "pages": 1,
       "newest_id": 44752,
       "gap_detected": false,
-      "checked_at": "2026-12-07T15:08:53.663701+00:00",
-      "last_success": "2026-12-07T15:08:53.663701+00:00"
+      "checked_at": "2026-12-07T16:29:33.887491+00:00",
+      "last_success": "2026-12-07T16:29:33.887491+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113618,
+      "newest_id": 113621,
       "gap_detected": false,
-      "checked_at": "2026-12-07T15:08:53.663701+00:00",
-      "last_success": "2026-12-07T15:08:53.663701+00:00"
+      "checked_at": "2026-12-07T16:29:33.887491+00:00",
+      "last_success": "2026-12-07T16:29:33.887491+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155668,
+      "newest_id": 155670,
       "gap_detected": false,
-      "checked_at": "2026-12-07T15:08:53.663701+00:00",
-      "last_success": "2026-12-07T15:08:53.663701+00:00"
+      "checked_at": "2026-12-07T16:29:33.887491+00:00",
+      "last_success": "2026-12-07T16:29:33.887491+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65393,
+      "newest_id": 65396,
       "gap_detected": false,
-      "checked_at": "2026-12-07T15:08:53.663701+00:00",
-      "last_success": "2026-12-07T15:08:53.663701+00:00"
+      "checked_at": "2026-12-07T16:29:33.887491+00:00",
+      "last_success": "2026-12-07T16:29:33.887491+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13840,
+      "newest_id": 13841,
       "gap_detected": false,
-      "checked_at": "2026-12-07T15:08:53.663701+00:00",
-      "last_success": "2026-12-07T15:08:53.663701+00:00"
+      "checked_at": "2026-12-07T16:29:33.887491+00:00",
+      "last_success": "2026-12-07T16:29:33.887491+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9827,22 +9827,143 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-07T15:08:53.663701+00:00",
+      "checked_at": "2026-12-07T16:29:33.887491+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-07",
-    "requests_today": 10,
-    "cooldown_until": "2026-12-07T16:08:53.663701+00:00",
+    "requests_today": 11,
+    "cooldown_until": "2026-12-07T17:29:33.887491+00:00",
     "last_success": "2026-12-07T10:00:03.205977+00:00",
-    "last_attempt": "2026-12-07T15:08:53.663701+00:00",
+    "last_attempt": "2026-12-07T16:29:33.887491+00:00",
     "last_error": "HTTP 503",
     "pending": 9,
     "status": "error",
     "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65396,
+      "posted_at": "2026-12-07T16:04:04+00:00",
+      "excerpt": "Black box 814 for short term trading Support 780 Upside 860-880-900-920 Accumulate.. India will make 70% of all data centre in 5 years means 5 year bull time for data centre stocks",
+      "has_media": true,
+      "version": "2d7461917875d1ec",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T16:29:33.887491+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137880,
+      "posted_at": "2026-12-07T16:02:28+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🚀 ADMISSIONS NOW OPEN! Take the next step towards becoming a more confident and disciplined trader. 📚 What You'll Get: ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 Early Registration Gets Priority Enrollment! Seats are limited. Register early to secure your admission. 📞 Contact StockPro Team: [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "38af1f743d0561a0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T16:29:33.887491+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137879,
+      "posted_at": "2026-12-07T16:02:26+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-07T16:29:33.887491+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113621,
+      "posted_at": "2026-12-07T15:59:43+00:00",
+      "excerpt": "GAS STOCK = GAIL AND PETRONET - SOMETHING COOKING AS TOLD IN MORNING COMMENTARY",
+      "has_media": false,
+      "version": "bc9357cf1b841c7f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T16:29:33.887491+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113620,
+      "posted_at": "2026-12-07T15:57:44+00:00",
+      "excerpt": "Bharat Forge, BEML & Data Patterns: तीनों कंपनियों के consortium को India का अपना fifth-generation fighter jet बनाने के project के लिए चुना गया है। करीब ₹15,000 करोड़ के इस project से तीनों कंपनियों को फायदा हो सकता है।",
+      "has_media": false,
+      "version": "faef8ceb5d57f594",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T16:29:33.887491+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113619,
+      "posted_at": "2026-12-07T15:49:17+00:00",
+      "excerpt": "Bharat Forge-led consortium wins project to develop India's indigenous fifth-generation fighter jet AMCA: Report [link]",
+      "has_media": false,
+      "version": "78f9561fe35c7223",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T16:29:33.887491+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65395,
+      "posted_at": "2026-12-07T15:48:38+00:00",
+      "excerpt": "Nifty small cap index 👀 Small cap Index to Nifty :: jab mere chalne ka time hota toh hi Sara natak hota 😁",
+      "has_media": true,
+      "version": "13a8f672d10704ea",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T16:29:33.887491+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65394,
+      "posted_at": "2026-12-07T15:23:28+00:00",
+      "excerpt": "Good News possible Govt Considers Minimum STT on Cash Equity : CNBC",
+      "has_media": false,
+      "version": "1940614000e1c94a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T16:29:33.887491+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137878,
+      "posted_at": "2026-12-07T15:21:26+00:00",
+      "excerpt": "Hi Everyone, StockPro is looking to collaborate with influencers, bloggers, online communities, podcasters, YouTube channel owners, and Instagram creators for our upcoming projects and future assignments. If you have a strong audience base or an active community on any social media platform and are interested in exploring collaboration opportunities with StockPro, we would love to connect with you. Please fill out the Google Form below so that our team can review your profile and get in touch with you for potential collaborations. Google Form: [link] Thanks & Regards, Team StockPro",
+      "has_media": false,
+      "version": "3f461aebe7db7032",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T16:29:33.887491+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155670,
+      "posted_at": "2026-12-07T15:12:36+00:00",
+      "excerpt": "POSITIONAL VIEW SYRMA 1700CE CMP 30-31 Support 12 For 50+",
+      "has_media": false,
+      "version": "df6238dcb46ac4d6",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T16:29:33.887491+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13841,
+      "posted_at": "2026-12-07T15:10:06+00:00",
+      "excerpt": "BHARAT FORGE, BEML AND DATA PATTERNS CONSORTIUM WINS ₹15,000 CRORE AMCA FIGHTER JET PROJECT: ANI",
+      "has_media": false,
+      "version": "9d5abbdf435c1db7",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T16:29:33.887491+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113618,
@@ -31326,140 +31447,6 @@
       "excerpt": "☕️ COFFEE DAY ENTERPRISES 📅 26 NOVEMBER 2026 ⚠️ SEBI APPOINTS FORENSIC AUDITOR SEBI ने Coffee Day Enterprises में alleged ₹3,535 Cr fund diversion मामले की जांच के लिए forensic auditor नियुक्त किया है. 🔍 KEY DEVELOPMENTS ▪️ Forensic Auditor - CLA Indus Value Consulting. ▪️ Alleged Fund Diversion - ₹3,535 Cr. ▪️ Funds कथित तौर पर CDEL की 7 subsidiaries से Mysore Amalgamated Coffee Estates Ltd (MACEL) में transfer हुए. ▪️ MACEL का संबंध company के promoters से बताया गया है. ⚖️ SAT DIRECTIONS ▪️ 5 November 2026 को SAT ने fresh और independent investigation का आदेश दिया. ▪️ SEBI को 6 months के भीतर investigation पूरी करने का निर्देश. ▪️ Ultimate beneficiaries की पहचान करने को कहा गया. ▪️ संबंधित ",
       "has_media": false,
       "version": "b52e16279b58eece",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T09:56:16.562561+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13706,
-      "posted_at": "2026-11-26T09:32:55+00:00",
-      "excerpt": "HCLTECH Good setup Nazar rakhna ispe",
-      "has_media": true,
-      "version": "acf742b06af32380",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T09:56:16.562561+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113213,
-      "posted_at": "2026-11-26T09:24:13+00:00",
-      "excerpt": "iNFY BLAST MODE",
-      "has_media": false,
-      "version": "cd7bc3b98337338c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T09:56:16.562561+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155406,
-      "posted_at": "2026-11-26T09:23:31+00:00",
-      "excerpt": "OPTION BUYING VIEW SYRMA TECH 1500CE CMP 72-73 Support 60 For 88-97",
-      "has_media": false,
-      "version": "04bcf3eb7186b0e9",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T09:56:16.562561+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113212,
-      "posted_at": "2026-11-26T09:21:19+00:00",
-      "excerpt": "adani ent / port anytime moves",
-      "has_media": false,
-      "version": "0092fe280c84e1f9",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T09:56:16.562561+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155405,
-      "posted_at": "2026-11-26T09:20:43+00:00",
-      "excerpt": "SX 84000CE Hero Zero Study CML 70-75",
-      "has_media": false,
-      "version": "68286ce06356d7ea",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T09:56:16.562561+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113211,
-      "posted_at": "2026-11-26T09:20:00+00:00",
-      "excerpt": "84100 CE = SPIKE",
-      "has_media": false,
-      "version": "b951423d58d71012",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T09:56:16.562561+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113210,
-      "posted_at": "2026-11-26T09:18:13+00:00",
-      "excerpt": "STRONG BUYING EMERGING RAILWAYS = IRCON / RAITEL / RVNL / RITES",
-      "has_media": false,
-      "version": "3b94f8a20556debb",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T09:56:16.562561+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113209,
-      "posted_at": "2026-11-26T09:17:10+00:00",
-      "excerpt": "spike at 14.45 to 14.52 time zone ?",
-      "has_media": false,
-      "version": "cfc3e1b3f2d1c957",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T09:56:16.562561+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137482,
-      "posted_at": "2026-11-26T09:16:21+00:00",
-      "excerpt": "POSITIONAL TRADE BRIGADE ENT (BRIGADE) Looks Good ABOVE 621-623 SL 570 Targets  700-725-750-775 Hold few weeks Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers…",
-      "has_media": false,
-      "version": "e2854ea0927e8a72",
-      "category": "watch",
-      "symbol_candidate": "BRIGADE",
-      "stop_loss": 570.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-26T09:56:16.562561+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "BRIGADE",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 570.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T09:56:16.562561+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113208,
-      "posted_at": "2026-11-26T09:16:14+00:00",
-      "excerpt": "after reliance = now jio finance joins the game",
-      "has_media": false,
-      "version": "f354f068bf58869c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T09:56:16.562561+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113207,
-      "posted_at": "2026-11-26T09:13:41+00:00",
-      "excerpt": "mota bhai = blasting moves",
-      "has_media": false,
-      "version": "a3a21497ae5d9c96",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-26T09:56:16.562561+00:00"
