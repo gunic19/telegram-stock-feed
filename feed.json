@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T10:00:03.205977+00:00",
+  "updated_at": "2026-12-07T11:15:23.164251+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-07T04:16:19.200198+00:00",
@@ -9762,28 +9762,28 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137865,
+      "newest_id": 137867,
       "gap_detected": false,
-      "checked_at": "2026-12-07T10:00:03.205977+00:00",
-      "last_success": "2026-12-07T10:00:03.205977+00:00"
+      "checked_at": "2026-12-07T11:15:23.164251+00:00",
+      "last_success": "2026-12-07T11:15:23.164251+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 18589,
+      "newest_id": 18590,
       "gap_detected": false,
-      "checked_at": "2026-12-07T10:00:03.205977+00:00",
-      "last_success": "2026-12-07T10:00:03.205977+00:00"
+      "checked_at": "2026-12-07T11:15:23.164251+00:00",
+      "last_success": "2026-12-07T11:15:23.164251+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44750,
+      "newest_id": 44752,
       "gap_detected": false,
-      "checked_at": "2026-12-07T10:00:03.205977+00:00",
-      "last_success": "2026-12-07T10:00:03.205977+00:00"
+      "checked_at": "2026-12-07T11:15:23.164251+00:00",
+      "last_success": "2026-12-07T11:15:23.164251+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9791,17 +9791,17 @@
       "pages": 1,
       "newest_id": 113615,
       "gap_detected": false,
-      "checked_at": "2026-12-07T10:00:03.205977+00:00",
-      "last_success": "2026-12-07T10:00:03.205977+00:00"
+      "checked_at": "2026-12-07T11:15:23.164251+00:00",
+      "last_success": "2026-12-07T11:15:23.164251+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155662,
+      "newest_id": 155663,
       "gap_detected": false,
-      "checked_at": "2026-12-07T10:00:03.205977+00:00",
-      "last_success": "2026-12-07T10:00:03.205977+00:00"
+      "checked_at": "2026-12-07T11:15:23.164251+00:00",
+      "last_success": "2026-12-07T11:15:23.164251+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9809,8 +9809,8 @@
       "pages": 1,
       "newest_id": 65386,
       "gap_detected": false,
-      "checked_at": "2026-12-07T10:00:03.205977+00:00",
-      "last_success": "2026-12-07T10:00:03.205977+00:00"
+      "checked_at": "2026-12-07T11:15:23.164251+00:00",
+      "last_success": "2026-12-07T11:15:23.164251+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9818,8 +9818,8 @@
       "pages": 1,
       "newest_id": 13833,
       "gap_detected": false,
-      "checked_at": "2026-12-07T10:00:03.205977+00:00",
-      "last_success": "2026-12-07T10:00:03.205977+00:00"
+      "checked_at": "2026-12-07T11:15:23.164251+00:00",
+      "last_success": "2026-12-07T11:15:23.164251+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9827,22 +9827,88 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-07T10:00:03.205977+00:00",
+      "checked_at": "2026-12-07T11:15:23.164251+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-07",
-    "requests_today": 6,
-    "cooldown_until": null,
+    "requests_today": 7,
+    "cooldown_until": "2026-12-07T12:15:23.164251+00:00",
     "last_success": "2026-12-07T10:00:03.205977+00:00",
-    "last_attempt": "2026-12-07T10:00:03.205977+00:00",
-    "last_error": null,
+    "last_attempt": "2026-12-07T11:15:23.164251+00:00",
+    "last_error": "HTTP 503",
     "pending": 6,
-    "status": "ok",
-    "message": "AI processed 8/8 shortlisted posts; outputs unverified."
+    "status": "error",
+    "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155663,
+      "posted_at": "2026-12-07T11:09:10+00:00",
+      "excerpt": "OPTION BUYING VIEW ETERNAL 275CE CMP 11.75 Support 10 For 13-15++",
+      "has_media": false,
+      "version": "7c14892117cc9a23",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T11:15:23.164251+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44752,
+      "posted_at": "2026-12-07T10:44:46+00:00",
+      "excerpt": "NIFTY EXPIRY: पुराने शिखर पर नई चुनौती! | क्या कहता है चार्ट? | एक महत्वपूर्ण PRICE ACTION SETUP [link]",
+      "has_media": false,
+      "version": "4a43d510b91966bb",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T11:15:23.164251+00:00"
+    },
+    {
+      "channel": "motilaloswalofficial",
+      "message_id": 18590,
+      "posted_at": "2026-12-07T10:39:15+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-07T11:15:23.164251+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44751,
+      "posted_at": "2026-12-07T10:35:12+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-07T11:15:23.164251+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137867,
+      "posted_at": "2026-12-07T10:30:06+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🚀 ADMISSIONS NOW OPEN! Take the next step towards becoming a more confident and disciplined trader. 📚 What You'll Get: ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 Early Registration Gets Priority Enrollment! Seats are limited. Register early to secure your admission. 📞 Contact StockPro Team: [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "38af1f743d0561a0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T11:15:23.164251+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137866,
+      "posted_at": "2026-12-07T10:30:03+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-07T11:15:23.164251+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113615,
@@ -31471,107 +31537,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-26T08:51:55.837469+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155393,
-      "posted_at": "2026-11-26T08:18:15+00:00",
-      "excerpt": "Expiry Option SENSEX 84000CE 130 to 220++ TGT achieved 80+ points",
-      "has_media": false,
-      "version": "667e4848116d58bc",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-26T08:51:55.837469+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "SENSEX",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T11:00:28.028450+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155392,
-      "posted_at": "2026-11-26T08:09:27+00:00",
-      "excerpt": "OPTION BUYING VIEW BHEL 420PE CMP 12.3 Support 9 For 15-18+",
-      "has_media": false,
-      "version": "1ab7bae9fc2c2549",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T08:51:55.837469+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44602,
-      "posted_at": "2026-11-26T07:56:55+00:00",
-      "excerpt": "⛏️ MAHANADI COALFIELDS IPO 📅 LISTING - 27 NOVEMBER 2026 🏦 COAL INDIA SUBSIDIARY की होगी STOCK MARKET DEBUT. 💰 IPO DETAILS ▪️ Issue Size - ₹8,981 Cr ▪️ Price Band - ₹129 to ₹136 ▪️ Anchor Investors - ₹2,295 Cr ▪️ IPO - Final day पर fully subscribed ▪️ Issue Type - Entirely Offer For Sale 📊 COMPANY HIGHLIGHTS ▪️ FY26 Domestic Coal Production Contribution - 21% ▪️ Operational Mines - 17 ▪️ Audited Coal Reserves - 9,840 Million Tonnes ▪️ Estimated Mine Life - 45 Years ▪️ FY26 EBITDA Margin - 41.7% 🚀 FUTURE EXPANSION ▪️ Coal Washery Capacity को 10 MTPA से बढ़ाकर 37 MTPA करने की योजना. ▪️ Coal Gasification और Renewable Energy में diversification. ▪️ Mineral Mining और Rare Earth Elements में भी exp",
-      "has_media": false,
-      "version": "808924a846def987",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T08:51:55.837469+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137473,
-      "posted_at": "2026-11-26T07:52:03+00:00",
-      "excerpt": "POSITIONAL TRADE BRIGADE ENT (BRIGADE) Looks Good ABOVE 621-623 SL 570 Targets  700-725-750-775 Hold few weeks Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers…",
-      "has_media": false,
-      "version": "e2854ea0927e8a72",
-      "category": "watch",
-      "symbol_candidate": "BRIGADE",
-      "stop_loss": 570.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-26T08:51:55.837469+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "BRIGADE",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 570.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T08:51:55.837469+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44601,
-      "posted_at": "2026-11-26T07:50:24+00:00",
-      "excerpt": "🍬 SUGAR STOCKS RALLY UP TO 15% 📅 26 NOVEMBER 2026 🚀 ISMA ने FY27 के लिए sugar production में गिरावट का अनुमान दिया. इसके बाद sugar stocks में जोरदार buying देखने को मिली. 📊 STOCK PERFORMANCE 🟢 DHAMPUR SUGAR - +15% 🟢 UTTAM SUGAR - +12% 🟢 SHREE RENUKA SUGARS - +12% 🟢 BAJAJ HINDUSTHAN - +9% 🟢 BALRAMPUR CHINI - +7% 🟢 DALMIA BHARAT SUGAR - +7% 📉 ISMA PRODUCTION ESTIMATES ▪️ FY27 Gross Output - 265.21 Lakh Tonnes ▪️ Previous Season - 312.13 Lakh Tonnes ▪️ Decline - लगभग 15% 🌾 KEY REASONS ▪️ Sugarcane acreage घटकर 55.53 lakh hectares. ▪️ Previous Year - 57.35 lakh hectares. ▪️ Maharashtra में production 112.45 से घटकर 86.85 lakh tonnes expected. ▪️ Uttar Pradesh में production 95.42 से घटकर 88.96 l",
-      "has_media": false,
-      "version": "1ae80b79a91dc714",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T08:51:55.837469+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155391,
-      "posted_at": "2026-11-26T07:48:39+00:00",
-      "excerpt": "Sensex Sensex 84000 ce 210 support 150 view 250 Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "89593808fa516592",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-26T07:50:26.429970+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "Sensex",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T08:51:55.837469+00:00"
-      }
     }
   ]
 }
