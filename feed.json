@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T05:40:53.406343+00:00",
+  "updated_at": "2026-12-07T07:02:09.019915+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-07T04:16:19.200198+00:00",
@@ -9761,38 +9761,38 @@
     "stockpro_online": {
       "state": "ok",
       "message": "Latest public preview checked",
-      "pages": 2,
-      "newest_id": 137840,
+      "pages": 1,
+      "newest_id": 137856,
       "gap_detected": false,
-      "checked_at": "2026-12-07T05:40:53.406343+00:00",
-      "last_success": "2026-12-07T05:40:53.406343+00:00"
+      "checked_at": "2026-12-07T07:02:09.019915+00:00",
+      "last_success": "2026-12-07T07:02:09.019915+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 18587,
+      "newest_id": 18588,
       "gap_detected": false,
-      "checked_at": "2026-12-07T05:40:53.406343+00:00",
-      "last_success": "2026-12-07T05:40:53.406343+00:00"
+      "checked_at": "2026-12-07T07:02:09.019915+00:00",
+      "last_success": "2026-12-07T07:02:09.019915+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44743,
+      "newest_id": 44744,
       "gap_detected": false,
-      "checked_at": "2026-12-07T05:40:53.406343+00:00",
-      "last_success": "2026-12-07T05:40:53.406343+00:00"
+      "checked_at": "2026-12-07T07:02:09.019915+00:00",
+      "last_success": "2026-12-07T07:02:09.019915+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113606,
+      "newest_id": 113608,
       "gap_detected": false,
-      "checked_at": "2026-12-07T05:40:53.406343+00:00",
-      "last_success": "2026-12-07T05:40:53.406343+00:00"
+      "checked_at": "2026-12-07T07:02:09.019915+00:00",
+      "last_success": "2026-12-07T07:02:09.019915+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9800,26 +9800,26 @@
       "pages": 1,
       "newest_id": 155654,
       "gap_detected": false,
-      "checked_at": "2026-12-07T05:40:53.406343+00:00",
-      "last_success": "2026-12-07T05:40:53.406343+00:00"
+      "checked_at": "2026-12-07T07:02:09.019915+00:00",
+      "last_success": "2026-12-07T07:02:09.019915+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65369,
+      "newest_id": 65373,
       "gap_detected": false,
-      "checked_at": "2026-12-07T05:40:53.406343+00:00",
-      "last_success": "2026-12-07T05:40:53.406343+00:00"
+      "checked_at": "2026-12-07T07:02:09.019915+00:00",
+      "last_success": "2026-12-07T07:02:09.019915+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13827,
+      "newest_id": 13829,
       "gap_detected": false,
-      "checked_at": "2026-12-07T05:40:53.406343+00:00",
-      "last_success": "2026-12-07T05:40:53.406343+00:00"
+      "checked_at": "2026-12-07T07:02:09.019915+00:00",
+      "last_success": "2026-12-07T07:02:09.019915+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9827,22 +9827,271 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-07T05:40:53.406343+00:00",
+      "checked_at": "2026-12-07T07:02:09.019915+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-07",
-    "requests_today": 3,
+    "requests_today": 4,
     "cooldown_until": null,
-    "last_success": "2026-12-07T05:40:53.406343+00:00",
-    "last_attempt": "2026-12-07T05:40:53.406343+00:00",
+    "last_success": "2026-12-07T07:02:09.019915+00:00",
+    "last_attempt": "2026-12-07T07:02:09.019915+00:00",
     "last_error": null,
-    "pending": 13,
+    "pending": 17,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13829,
+      "posted_at": "2026-12-07T06:58:52+00:00",
+      "excerpt": "HCLTECH Good setup Nazar rakhna ispe",
+      "has_media": true,
+      "version": "acf742b06af32380",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44744,
+      "posted_at": "2026-12-07T06:50:12+00:00",
+      "excerpt": "🔴 JUBILANT FOODWORKS | CFO RESIGNS 📅 7 DECEMBER 2026 • CFO: Suman S. Hegde • Resignation submitted: 5 December 2026 • Reason: External professional opportunity. • Last Working Day: 8 January 2027. • Successor: Not yet announced. • Share Price: ₹402.30 • Stock Decline: 2.74% at 11:16 AM. 📌 Company ने CFO के resignation की जानकारी exchange filing के जरिए दी है। Source: Moneycontrol",
+      "has_media": false,
+      "version": "c4e5a6e79e3bd386",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65373,
+      "posted_at": "2026-12-07T06:41:44+00:00",
+      "excerpt": "Technical view SASKEN tech technical setup 😍 Kya lagta rouding bottom baneyga 👀",
+      "has_media": true,
+      "version": "d20c050e894e639e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65372,
+      "posted_at": "2026-12-07T06:31:55+00:00",
+      "excerpt": "Sasken tech 3.5% up",
+      "has_media": false,
+      "version": "88ece0ffb4607aca",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13828,
+      "posted_at": "2026-12-07T06:30:49+00:00",
+      "excerpt": "TCS LTD Bullish above 2589. Targets: 2900 | 3100 For Educational Purposes Only.",
+      "has_media": true,
+      "version": "9550c0153e8912ad",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137856,
+      "posted_at": "2026-12-07T06:28:51+00:00",
+      "excerpt": "WOCKHARDT fresh breakout above 2470",
+      "has_media": true,
+      "version": "771f45f228eae554",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137855,
+      "posted_at": "2026-12-07T06:20:11+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🚀 ADMISSIONS NOW OPEN! Take the next step towards becoming a more confident and disciplined trader. 📚 What You'll Get: ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 Early Registration Gets Priority Enrollment! Seats are limited. Register early to secure your admission. 📞 Contact StockPro Team: [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "38af1f743d0561a0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137854,
+      "posted_at": "2026-12-07T06:19:48+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113608,
+      "posted_at": "2026-12-07T06:19:27+00:00",
+      "excerpt": "adani group seeing buying from lower levels",
+      "has_media": false,
+      "version": "0318669e2c0c36a6",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137853,
+      "posted_at": "2026-12-07T06:15:50+00:00",
+      "excerpt": "WOCKHARDT fresh breakout above 2470",
+      "has_media": false,
+      "version": "003b4342846814b0",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137851,
+      "posted_at": "2026-12-07T06:11:28+00:00",
+      "excerpt": "WOCKHARDT fresh breakout above 2470",
+      "has_media": false,
+      "version": "003b4342846814b0",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137850,
+      "posted_at": "2026-12-07T06:06:46+00:00",
+      "excerpt": "POSITIONAL TRADE WOCKHARDT PHARMA Looks Good above 1610 SL 1400 Targets 1700-1800-1900-2000 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers…",
+      "has_media": false,
+      "version": "1960951edc6d89e3",
+      "category": "watch",
+      "symbol_candidate": "PHARMA",
+      "stop_loss": 1400.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137848,
+      "posted_at": "2026-12-07T06:04:05+00:00",
+      "excerpt": "GAIL INDIA LIMITED ✅ 𝟐𝟏/𝟏𝟎/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟏𝟕𝟎 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟏𝟗𝟖.𝟓𝟎 aligning with the technical study discussed 📊 A classic example of how technical levels and price action can provide insights for learning purposes only 🎥 Watch the full analysis: [link] 📌 This is not investment advice. Please consult a SEBI-registered advisor before making decisions",
+      "has_media": false,
+      "version": "a9e88b4f81f7c68f",
+      "category": "watch",
+      "reason": "Watch wording detected; confirm symbol and context.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137847,
+      "posted_at": "2026-12-07T06:03:53+00:00",
+      "excerpt": "GREAT EASTERN SHIPPING CO LTD ✅ 𝟎𝟓/𝟏𝟐/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟏𝟔𝟗𝟓 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟏𝟕𝟐𝟐 aligning with the technical study discussed 📊 A classic example of how technical levels and price action can provide insights for learning purposes only 🎥 Watch the full analysis: [link] 📌 This is not investment advice. Please consult a SEBI-registered advisor before making decisions",
+      "has_media": false,
+      "version": "645f4b385ef5541f",
+      "category": "watch",
+      "reason": "Watch wording detected; confirm symbol and context.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137846,
+      "posted_at": "2026-12-07T06:03:40+00:00",
+      "excerpt": "A-ONE STEELS INDIA LIMITED ✅ 𝟐𝟎/𝟏𝟎/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟒𝟑𝟎 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟓𝟔𝟒.𝟗𝟎 aligning with the technical study discussed 📊 A classic example of how technical levels and price action can provide insights for learning purposes only 🎥 Watch the full analysis: [link] 📌 This is not investment advice. Please consult a SEBI-registered advisor before making decisions",
+      "has_media": false,
+      "version": "528e2ef5989355a5",
+      "category": "watch",
+      "reason": "Watch wording detected; confirm symbol and context.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137845,
+      "posted_at": "2026-12-07T06:03:27+00:00",
+      "excerpt": "HD FIRE PROTECT LTD ✅ 𝟏𝟐/𝟏𝟏/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟑𝟎𝟓 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟑𝟐𝟒 aligning with the technical study discussed 📊 A classic example of how technical levels and price action can provide insights for learning purposes only 🎥 Watch the full analysis: [link] 📌 This is not investment advice. Please consult a SEBI-registered advisor before making decisions",
+      "has_media": false,
+      "version": "1145a51ceeadc107",
+      "category": "watch",
+      "reason": "Watch wording detected; confirm symbol and context.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137844,
+      "posted_at": "2026-12-07T06:03:02+00:00",
+      "excerpt": "COFORGE LIMITED ✅ 𝟏𝟓/𝟏𝟎/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟏𝟗𝟕𝟎 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟐𝟐𝟏𝟗.𝟖 aligning with the technical study discussed 📊 A classic example of how technical levels and price action can provide insights for learning purposes only 🎥 Watch the full analysis: [link] 📌 This is not investment advice. Please consult a SEBI-registered advisor before making decisions",
+      "has_media": false,
+      "version": "e194843f29d5777a",
+      "category": "watch",
+      "reason": "Watch wording detected; confirm symbol and context.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137843,
+      "posted_at": "2026-12-07T06:02:49+00:00",
+      "excerpt": "DR REDDY LABORATORIES ✅ 𝟎𝟑/𝟏𝟐/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟏𝟒𝟏𝟕 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟏𝟒𝟒𝟏 aligning with the technical study discussed 📊 A classic example of how technical levels and price action can provide insights for learning purposes only 🎥 Watch the full analysis: [link] 📌 This is not investment advice. Please consult a SEBI-registered advisor before making decisions",
+      "has_media": false,
+      "version": "c1acefda0e1f33ae",
+      "category": "watch",
+      "reason": "Watch wording detected; confirm symbol and context.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137842,
+      "posted_at": "2026-12-07T06:02:36+00:00",
+      "excerpt": "LTM LIMITED ✅ 𝟐𝟏/𝟏𝟎/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟒𝟒𝟐𝟎 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟒𝟓𝟒𝟎 aligning with the technical study discussed 📊 A classic example of how technical levels and price action can provide insights for learning purposes only 🎥 Watch the full analysis: [link] 📌 This is not investment advice. Please consult a SEBI-registered advisor before making decisions",
+      "has_media": false,
+      "version": "040c5a7c7213b78b",
+      "category": "watch",
+      "reason": "Watch wording detected; confirm symbol and context.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65371,
+      "posted_at": "2026-12-07T05:55:51+00:00",
+      "excerpt": "Check Stock name 👇 [link]",
+      "has_media": false,
+      "version": "da3072a57e06cc06",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113607,
+      "posted_at": "2026-12-07T05:42:34+00:00",
+      "excerpt": "haji mastan ka bhai = channel chod ke gaye .. blocked permanently",
+      "has_media": true,
+      "version": "764704ed636dfdbc",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
+    {
+      "channel": "motilaloswalofficial",
+      "message_id": 18588,
+      "posted_at": "2026-12-07T05:42:22+00:00",
+      "excerpt": "Conviction Delivery Idea BUY HCLTECH CMP 1482.80 SL 1417.00 TGT 1605.70 Stock has broken out of the past 7 months range with positive volumes Disclaimer - [link]",
+      "has_media": false,
+      "version": "0f01fd113f21814e",
+      "category": "call",
+      "side": "BUY",
+      "symbol_candidate": "HCLTECH",
+      "reason": "Automatically detected, not verified. Confirm symbol, entry and context.",
+      "entry_as_posted": 1482.8,
+      "first_target": 1605.7,
+      "stop_loss": 1417.0,
+      "observed_at": "2026-12-07T07:02:09.019915+00:00"
+    },
     {
       "channel": "motilaloswalofficial",
       "message_id": 18587,
@@ -10117,7 +10366,18 @@
       "symbol_candidate": "SYNCOMF",
       "stop_loss": 28.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-07T05:40:53.406343+00:00"
+      "observed_at": "2026-12-07T05:40:53.406343+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "SYNCOM",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 28.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T07:02:09.019915+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -10152,7 +10412,18 @@
       "symbol_candidate": "CUPID",
       "stop_loss": 410.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-07T05:40:53.406343+00:00"
+      "observed_at": "2026-12-07T05:40:53.406343+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "CUPID",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 410.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T07:02:09.019915+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10185,7 +10456,18 @@
       "version": "bc4c303fee42f78e",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-07T05:40:53.406343+00:00"
+      "observed_at": "2026-12-07T05:40:53.406343+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "BOSCH",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T07:02:09.019915+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10196,7 +10478,18 @@
       "version": "bfc0a36617825f00",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-07T05:40:53.406343+00:00"
+      "observed_at": "2026-12-07T05:40:53.406343+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "BOSCH",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T07:02:09.019915+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -10262,7 +10555,18 @@
       "version": "f3f096d5cebb2bfc",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-07T05:40:53.406343+00:00"
+      "observed_at": "2026-12-07T05:40:53.406343+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T07:02:09.019915+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10284,7 +10588,18 @@
       "version": "bfc0a36617825f00",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-07T05:40:53.406343+00:00"
+      "observed_at": "2026-12-07T05:40:53.406343+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "BOSCH",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T07:02:09.019915+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -10308,7 +10623,18 @@
       "symbol_candidate": "COHANCE",
       "stop_loss": 450.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-07T05:40:53.406343+00:00"
+      "observed_at": "2026-12-07T05:40:53.406343+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "COHANCE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 450.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T07:02:09.019915+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10321,7 +10647,18 @@
       "symbol_candidate": "BOSCH",
       "stop_loss": 53800.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-07T05:40:53.406343+00:00"
+      "observed_at": "2026-12-07T05:40:53.406343+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "BOSCH",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 53800.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T07:02:09.019915+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -31215,394 +31552,6 @@
         "stop_loss": null,
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-26T07:50:26.429970+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64983,
-      "posted_at": "2026-11-26T04:47:00+00:00",
-      "excerpt": "E2E upper circuit ✅",
-      "has_media": false,
-      "version": "ad1124c207edb845",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137464,
-      "posted_at": "2026-11-26T04:33:26+00:00",
-      "excerpt": "We have just started today's sesison- please register and join fast [link]",
-      "has_media": false,
-      "version": "e51e1a66e6f3486f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113189,
-      "posted_at": "2026-11-26T04:30:03+00:00",
-      "excerpt": "gail and petronet lng ready for break out",
-      "has_media": false,
-      "version": "fab498d4425bf742",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113188,
-      "posted_at": "2026-11-26T04:28:42+00:00",
-      "excerpt": "DEFENSE / RAILWAYS / POWER = BUDGET THEME STOCKS",
-      "has_media": false,
-      "version": "572cbc08325b484f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44597,
-      "posted_at": "2026-11-26T04:26:13+00:00",
-      "excerpt": "🔔 CRYSTAL CROP PROTECTION 📅 26 NOVEMBER 2026 📈 STOCK MARKET DEBUT 🟢 BSE Listing - ₹280 ▪️ Listing Gain - 2.94% 🟢 NSE Listing - ₹278 ▪️ Listing Gain - 2.21% 📊 IPO DETAILS ▪️ Issue Size - ₹456 Cr ▪️ Price Band - ₹259 to ₹272 ▪️ IPO Subscription - 17 Times ▪️ Post Listing Market Cap - ₹4,568.97 Cr 🏭 COMPANY UPDATE Crystal Crop Protection एक R&D focused agrochemical company है. कंपनी crop protection products और hybrid seeds के business में मौजूद है. 📈 FY26 PERFORMANCE ▪️ Revenue Growth - 16% YoY ▪️ Profit Growth - 22% YoY 📌 IPO को मिले strong response के बाद कंपनी के shares ने stock market में premium के साथ debut किया. Source: Moneycontrol",
-      "has_media": false,
-      "version": "73b2784f18c8ccc1",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "CRYSTAL CROP PROTECTION",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T07:50:26.429970+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137463,
-      "posted_at": "2026-11-26T04:25:51+00:00",
-      "excerpt": "POSITIONAL TRADE TECHM Looks Good ABOVE 1835 SL 1815 Targets  10-20-30-40 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers with good volumes.",
-      "has_media": false,
-      "version": "9f563287e94f84e7",
-      "category": "watch",
-      "symbol_candidate": "TECHM",
-      "stop_loss": 1815.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "TECHM",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 1815.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T05:13:52.819920+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137462,
-      "posted_at": "2026-11-26T04:22:18+00:00",
-      "excerpt": "POSITIONAL TRADE PERSISTENT Looks Good ABOVE 6280 SL 6240 Targets  20-40-60-80&100-125-150-175-200 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers with good volumes.",
-      "has_media": false,
-      "version": "3c45fbb40d32c837",
-      "category": "watch",
-      "symbol_candidate": "PERSISTENT",
-      "stop_loss": 6240.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "PERSISTENT",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 6240.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T05:13:52.819920+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155370,
-      "posted_at": "2026-11-26T04:21:33+00:00",
-      "excerpt": "Midcp 14500 ce only above 311 support 270 view 340 Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "1f2fc09e3901344c",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "Midcp 14500 ce",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T07:50:26.429970+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113187,
-      "posted_at": "2026-11-26T04:20:55+00:00",
-      "excerpt": "RAILWAY STOCKS NOW TV CHANNEL DISCUSSION",
-      "has_media": false,
-      "version": "319af2472bfc82c2",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64982,
-      "posted_at": "2026-11-26T04:17:34+00:00",
-      "excerpt": "Midcap index small cap index green 💚 portfolio 2% up NIFTY Bank NIFTY sensex red ♥️ Wo alag level ka FII hai 😂",
-      "has_media": false,
-      "version": "7d94581731afe1bc",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64981,
-      "posted_at": "2026-11-26T04:15:34+00:00",
-      "excerpt": "JWL 20% Texrail 4% both firing on chart",
-      "has_media": false,
-      "version": "26599bb220d28bcd",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137461,
-      "posted_at": "2026-11-26T04:11:47+00:00",
-      "excerpt": "POSITIONAL TRADE MPHASIS Looks Good ABOVE 2481 SL 2451 Targets  15-30-45-55 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers…",
-      "has_media": true,
-      "version": "514cecab2f4d9f8f",
-      "category": "watch",
-      "symbol_candidate": "MPHASIS",
-      "stop_loss": 2451.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "MPHASIS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 2451.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T05:13:52.819920+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44596,
-      "posted_at": "2026-11-26T04:09:37+00:00",
-      "excerpt": "🔔 LG ELECTRONICS INDIA 📅 26 NOVEMBER 2026 📉 PROMOTER STAKE SALE ▪️ Promoter LG Electronics Inc. ने कंपनी में 2% तक stake बेचने का ऐलान किया. ▪️ Total Shares - 1.36 Crore ▪️ Current Promoter Holding - 85% ▪️ Stake Sale के बाद Holding - 83% 📌 KEY DETAILS ▪️ Sale Open Market Transactions के जरिए होगी. ▪️ Deal एक या multiple tranches में हो सकती है. ▪️ Transaction 31 December 2026 तक पूरा होने की उम्मीद है. 🎯 WHY THE STAKE SALE? SEBI के Minimum Public Shareholding यानी MPS norms को पूरा करने के लिए यह stake sale की जा रही है. 📊 SHARE PERFORMANCE ▪️ 25 November Close - ₹1,818.40 ▪️ Gain - 2.30% ▪️ 2026 में अब तक करीब 21.20% की तेजी. 📌 WATCHPOINT Promoter stake sale के चलते LG Electronics India का",
-      "has_media": false,
-      "version": "7c61a458c23375f6",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "LG ELECTRONICS INDIA",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T07:50:26.429970+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137460,
-      "posted_at": "2026-11-26T04:08:43+00:00",
-      "excerpt": "POSITIONAL TRADE CUMMINS Looks Good ABOVE 4120 SL 4070 Targets  -20-40-60-80-100-125-150 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross…",
-      "has_media": false,
-      "version": "e9a63a4fafa6537b",
-      "category": "watch",
-      "symbol_candidate": "CUMMINS",
-      "stop_loss": 4070.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "CUMMINS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 4070.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T05:13:52.819920+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137459,
-      "posted_at": "2026-11-26T04:05:16+00:00",
-      "excerpt": "POSITIONAL TRADE JWL Looks Good ABOVE 239 SL 210 Targets 250-260-270-280 Hold few weeks Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers with good volumes.",
-      "has_media": false,
-      "version": "90f51b6913dac4b5",
-      "category": "watch",
-      "symbol_candidate": "JWL",
-      "stop_loss": 210.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "JWL",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 210.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T07:50:26.429970+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137458,
-      "posted_at": "2026-11-26T04:02:51+00:00",
-      "excerpt": "INFY Fresh breakout above 1122",
-      "has_media": false,
-      "version": "3c069f58b3dc096e",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-26T05:13:52.819920+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "INFY",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T08:51:55.837469+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137457,
-      "posted_at": "2026-11-26T04:01:37+00:00",
-      "excerpt": "POSITIONAL TRADE GREAVES COTTON (GREAVESCOT) Looks Good ABOVE 206 SL 180 Targets  5-10-15-20-25 points from entry Hold few weeks Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to…",
-      "has_media": true,
-      "version": "965fc560da2dcd55",
-      "category": "watch",
-      "symbol_candidate": "GREAVESCOT",
-      "stop_loss": 180.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-26T04:02:42.292414+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "GREAVES COTTON (GREAVESCOT)",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 180.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T04:02:42.292414+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64980,
-      "posted_at": "2026-11-26T03:58:19+00:00",
-      "excerpt": "JWL 20% Texrail 4% both firing on chart",
-      "has_media": false,
-      "version": "26599bb220d28bcd",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T04:02:42.292414+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137456,
-      "posted_at": "2026-11-26T03:57:27+00:00",
-      "excerpt": "POSITIONAL TRADE JWL Looks Good ABOVE 239 SL 210 Targets 250-260-270-280 Hold few weeks Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers with good volumes.",
-      "has_media": false,
-      "version": "90f51b6913dac4b5",
-      "category": "watch",
-      "symbol_candidate": "JWL",
-      "stop_loss": 210.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-26T04:02:42.292414+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "JWL",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 210.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T04:02:42.292414+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113186,
-      "posted_at": "2026-11-26T03:56:31+00:00",
-      "excerpt": "railway stocks looking interesting",
-      "has_media": false,
-      "version": "d200d3c46913c19a",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T04:02:42.292414+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113185,
-      "posted_at": "2026-11-26T03:55:52+00:00",
-      "excerpt": "petronet above 334.35 crossed future can see moves towards 336/38/42+ - keep eyes on that",
-      "has_media": false,
-      "version": "8fae0edf821552b3",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T04:02:42.292414+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155369,
-      "posted_at": "2026-11-26T03:54:47+00:00",
-      "excerpt": "BSE BSE CASH ABOVE 3860 support 3760 view 4000 Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "2c2cf8e94f33ed40",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-26T04:02:42.292414+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "BSE",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T04:02:42.292414+00:00"
       }
     }
   ]
