@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T12:25:50.857162+00:00",
+  "updated_at": "2026-12-07T13:57:59.958471+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-07T04:16:19.200198+00:00",
@@ -9762,10 +9762,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137870,
+      "newest_id": 137874,
       "gap_detected": false,
-      "checked_at": "2026-12-07T12:25:50.857162+00:00",
-      "last_success": "2026-12-07T12:25:50.857162+00:00"
+      "checked_at": "2026-12-07T13:57:59.958471+00:00",
+      "last_success": "2026-12-07T13:57:59.958471+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9773,8 +9773,8 @@
       "pages": 1,
       "newest_id": 18590,
       "gap_detected": false,
-      "checked_at": "2026-12-07T12:25:50.857162+00:00",
-      "last_success": "2026-12-07T12:25:50.857162+00:00"
+      "checked_at": "2026-12-07T13:57:59.958471+00:00",
+      "last_success": "2026-12-07T13:57:59.958471+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 44752,
       "gap_detected": false,
-      "checked_at": "2026-12-07T12:25:50.857162+00:00",
-      "last_success": "2026-12-07T12:25:50.857162+00:00"
+      "checked_at": "2026-12-07T13:57:59.958471+00:00",
+      "last_success": "2026-12-07T13:57:59.958471+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9791,8 +9791,8 @@
       "pages": 1,
       "newest_id": 113616,
       "gap_detected": false,
-      "checked_at": "2026-12-07T12:25:50.857162+00:00",
-      "last_success": "2026-12-07T12:25:50.857162+00:00"
+      "checked_at": "2026-12-07T13:57:59.958471+00:00",
+      "last_success": "2026-12-07T13:57:59.958471+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9800,26 +9800,26 @@
       "pages": 1,
       "newest_id": 155663,
       "gap_detected": false,
-      "checked_at": "2026-12-07T12:25:50.857162+00:00",
-      "last_success": "2026-12-07T12:25:50.857162+00:00"
+      "checked_at": "2026-12-07T13:57:59.958471+00:00",
+      "last_success": "2026-12-07T13:57:59.958471+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65386,
+      "newest_id": 65390,
       "gap_detected": false,
-      "checked_at": "2026-12-07T12:25:50.857162+00:00",
-      "last_success": "2026-12-07T12:25:50.857162+00:00"
+      "checked_at": "2026-12-07T13:57:59.958471+00:00",
+      "last_success": "2026-12-07T13:57:59.958471+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13833,
+      "newest_id": 13837,
       "gap_detected": false,
-      "checked_at": "2026-12-07T12:25:50.857162+00:00",
-      "last_success": "2026-12-07T12:25:50.857162+00:00"
+      "checked_at": "2026-12-07T13:57:59.958471+00:00",
+      "last_success": "2026-12-07T13:57:59.958471+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9827,22 +9827,110 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-07T12:25:50.857162+00:00",
+      "checked_at": "2026-12-07T13:57:59.958471+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-07",
-    "requests_today": 8,
-    "cooldown_until": "2026-12-07T13:25:50.857162+00:00",
+    "requests_today": 9,
+    "cooldown_until": "2026-12-07T14:57:59.958471+00:00",
     "last_success": "2026-12-07T10:00:03.205977+00:00",
-    "last_attempt": "2026-12-07T12:25:50.857162+00:00",
+    "last_attempt": "2026-12-07T13:57:59.958471+00:00",
     "last_error": "HTTP 503",
     "pending": 6,
     "status": "error",
     "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 137874,
+      "posted_at": "2026-12-07T13:52:25+00:00",
+      "excerpt": "🔥 Today's Informative Youtube Video Out ✅ StockPro | From Index Data to Stock Study [link]",
+      "has_media": false,
+      "version": "814a95f75f8a455f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T13:57:59.958471+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137873,
+      "posted_at": "2026-12-07T13:50:54+00:00",
+      "excerpt": "🔥 Today's Informative Youtube Video Out ✅ StockPro | From Index Data to Stock Study [link]",
+      "has_media": false,
+      "version": "814a95f75f8a455f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T13:57:59.958471+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65390,
+      "posted_at": "2026-12-07T13:44:06+00:00",
+      "excerpt": "Sasken tech 13% apex frozen 15% Today as discussed Join 2027 premium group swing at 50% discount @kingmindofindia @Conceptual_investor Limited seat counting 😍 Join or miss opportunity",
+      "has_media": false,
+      "version": "c40431e07255a281",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T13:57:59.958471+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13837,
+      "posted_at": "2026-12-07T13:11:23+00:00",
+      "excerpt": "My Friend Telegram Private Community Sureshot Swing SET-UPs Intraday Set-ups IPOs Updates Market News Today's Free For My Members Join fast limited seats 👇 [link]",
+      "has_media": false,
+      "version": "c972679061e70715",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T13:57:59.958471+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65389,
+      "posted_at": "2026-12-07T13:09:06+00:00",
+      "excerpt": "🚗 Maruti Suzuki strengthens its leadership! 🇮🇳 Maruti’s PV market share hit ~40.2% in Nov 2026, up from 38.5% YoY. 📈 Market share gain: +1.7 percentage points Maruti continues to dominate India’s passenger-vehicle market. 🔥",
+      "has_media": true,
+      "version": "af173b8881c175a2",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T13:57:59.958471+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137872,
+      "posted_at": "2026-12-07T12:56:48+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🚀 ADMISSIONS NOW OPEN! Take the next step towards becoming a more confident and disciplined trader. 📚 What You'll Get: ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 Early Registration Gets Priority Enrollment! Seats are limited. Register early to secure your admission. 📞 Contact StockPro Team: [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "38af1f743d0561a0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T13:57:59.958471+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137871,
+      "posted_at": "2026-12-07T12:56:21+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-07T13:57:59.958471+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65388,
+      "posted_at": "2026-12-07T12:47:08+00:00",
+      "excerpt": "Fiis buying is continued now Diis is also supporting",
+      "has_media": true,
+      "version": "58a10a5f99bb7f5a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T13:57:59.958471+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113616,
@@ -9996,6 +10084,17 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-07T10:00:03.205977+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65386,
+      "posted_at": "2026-12-07T09:22:24+00:00",
+      "excerpt": "Sasken tech 13% apex frozen 15% Today as discussed Join 2027 premium group swing at 50% discount @kingmindofindia @Conceptual_investor Limited seat counting 😍 Join or miss opportunity",
+      "has_media": false,
+      "version": "c40431e07255a281",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T13:57:59.958471+00:00"
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -31422,118 +31521,6 @@
       "excerpt": "THE MASTER BLASTER CLOSURE THE HERO CALLS 💪",
       "has_media": false,
       "version": "5c1fcece9f8c6288",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T08:51:55.837469+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155400,
-      "posted_at": "2026-11-26T08:41:43+00:00",
-      "excerpt": "SENSEX 84000CE 130 to 230 🔥 🔥 Second Time 135 to 87 ❌ Third Time 75 to 150 🔥 🔥 🔥",
-      "has_media": true,
-      "version": "24b95f3b3ac31b8f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T08:51:55.837469+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155399,
-      "posted_at": "2026-11-26T08:40:27+00:00",
-      "excerpt": "POSITIONAL VIEW COFORGE 2000CE CMP 77-78 SUPPORT 50 FOR 110+",
-      "has_media": false,
-      "version": "557a06f91d560969",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T08:51:55.837469+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155398,
-      "posted_at": "2026-11-26T08:40:22+00:00",
-      "excerpt": "SX 84000CE Hero Zero Study CML 70-75",
-      "has_media": false,
-      "version": "68286ce06356d7ea",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T08:51:55.837469+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113203,
-      "posted_at": "2026-11-26T08:40:09+00:00",
-      "excerpt": "infosys / tech mahindra big moves = short covering",
-      "has_media": false,
-      "version": "8f87166b42604507",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T08:51:55.837469+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155397,
-      "posted_at": "2026-11-26T08:37:02+00:00",
-      "excerpt": "SX 84000CE Hero Zero Study CML 70-75",
-      "has_media": false,
-      "version": "68286ce06356d7ea",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T08:51:55.837469+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155396,
-      "posted_at": "2026-11-26T08:36:48+00:00",
-      "excerpt": "OPTION BUYING VIEW BHEL 420PE CMP 12.3 Support 9 For 15-18+",
-      "has_media": false,
-      "version": "1ab7bae9fc2c2549",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T08:51:55.837469+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155395,
-      "posted_at": "2026-11-26T08:36:11+00:00",
-      "excerpt": "POSITIONAL VIEW COFORGE 2000CE CMP 77-78 SUPPORT 50 FOR 110+",
-      "has_media": false,
-      "version": "557a06f91d560969",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-26T08:51:55.837469+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137474,
-      "posted_at": "2026-11-26T08:33:53+00:00",
-      "excerpt": "POSITIONAL TRADE CUMMINS Looks Good ABOVE 4120 SL 4070 Targets  -20-40-60-80-100-125-150 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross…",
-      "has_media": false,
-      "version": "e9a63a4fafa6537b",
-      "category": "watch",
-      "symbol_candidate": "CUMMINS",
-      "stop_loss": 4070.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-26T08:51:55.837469+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "CUMMINS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 4070.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-26T08:51:55.837469+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113202,
-      "posted_at": "2026-11-26T08:33:53+00:00",
-      "excerpt": "infosys days high",
-      "has_media": false,
-      "version": "26c5b366e26c667f",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-26T08:51:55.837469+00:00"
