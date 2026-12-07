@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T01:57:44.227064+00:00",
+  "updated_at": "2026-12-07T03:01:43.950316+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-06T03:32:30.309225+00:00",
@@ -9730,10 +9730,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137812,
+      "newest_id": 137816,
       "gap_detected": false,
-      "checked_at": "2026-12-07T01:57:44.227064+00:00",
-      "last_success": "2026-12-07T01:57:44.227064+00:00"
+      "checked_at": "2026-12-07T03:01:43.950316+00:00",
+      "last_success": "2026-12-07T03:01:43.950316+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,53 +9741,53 @@
       "pages": 1,
       "newest_id": 18584,
       "gap_detected": false,
-      "checked_at": "2026-12-07T01:57:44.227064+00:00",
-      "last_success": "2026-12-07T01:57:44.227064+00:00"
+      "checked_at": "2026-12-07T03:01:43.950316+00:00",
+      "last_success": "2026-12-07T03:01:43.950316+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44734,
+      "newest_id": 44736,
       "gap_detected": false,
-      "checked_at": "2026-12-07T01:57:44.227064+00:00",
-      "last_success": "2026-12-07T01:57:44.227064+00:00"
+      "checked_at": "2026-12-07T03:01:43.950316+00:00",
+      "last_success": "2026-12-07T03:01:43.950316+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113591,
+      "newest_id": 113592,
       "gap_detected": false,
-      "checked_at": "2026-12-07T01:57:44.227064+00:00",
-      "last_success": "2026-12-07T01:57:44.227064+00:00"
+      "checked_at": "2026-12-07T03:01:43.950316+00:00",
+      "last_success": "2026-12-07T03:01:43.950316+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155648,
+      "newest_id": 155649,
       "gap_detected": false,
-      "checked_at": "2026-12-07T01:57:44.227064+00:00",
-      "last_success": "2026-12-07T01:57:44.227064+00:00"
+      "checked_at": "2026-12-07T03:01:43.950316+00:00",
+      "last_success": "2026-12-07T03:01:43.950316+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65342,
+      "newest_id": 65349,
       "gap_detected": false,
-      "checked_at": "2026-12-07T01:57:44.227064+00:00",
-      "last_success": "2026-12-07T01:57:44.227064+00:00"
+      "checked_at": "2026-12-07T03:01:43.950316+00:00",
+      "last_success": "2026-12-07T03:01:43.950316+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13817,
+      "newest_id": 13820,
       "gap_detected": false,
-      "checked_at": "2026-12-07T01:57:44.227064+00:00",
-      "last_success": "2026-12-07T01:57:44.227064+00:00"
+      "checked_at": "2026-12-07T03:01:43.950316+00:00",
+      "last_success": "2026-12-07T03:01:43.950316+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9795,209 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-07T01:57:44.227064+00:00",
+      "checked_at": "2026-12-07T03:01:43.950316+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-07",
-    "requests_today": 0,
+    "requests_today": 1,
     "cooldown_until": null,
-    "last_success": "2026-12-06T17:24:24.460367+00:00",
-    "last_attempt": "2026-12-06T17:24:24.460367+00:00",
+    "last_success": "2026-12-07T03:01:43.950316+00:00",
+    "last_attempt": "2026-12-07T03:01:43.950316+00:00",
     "last_error": null,
     "pending": 0,
-    "status": "idle",
-    "message": "No text shortlisted for AI."
+    "status": "ok",
+    "message": "AI processed 3/3 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44736,
+      "posted_at": "2026-12-07T02:59:31+00:00",
+      "excerpt": "🌍 PRE-MARKET UPDATE | बाजार से जुड़ी बड़ी खबरें 📅 7 DECEMBER 2026 📈 GIFT NIFTY GIFT Nifty 25,888 पर trade कर रहा था और 44 points ऊपर था। Nifty 50 में positive opening के संकेत। 🌏 ASIAN MARKETS AI trade को लेकर बढ़ती चिंता के बीच Asian markets में कमजोरी। 🔴 Nikkei 225: -0.15% 🔴 S&P ASX 200: -0.13% 🇺🇸 US MARKET CLOSING पिछले शुक्रवार अमेरिकी बाजारों में गिरावट देखने को मिली। 🔴 Dow Jones: -0.77% 🔴 S&P 500: -1.47% 🔴 Nasdaq Composite: -2.37% 🛢 COMMODITY UPDATE Brent Crude February Futures: $92.79 प्रति बैरल। 🟢 Gold Futures: +0.58% 🟢 Silver Futures: +0.57% 📉 AI TRADE CONCERNS Nvidia से जुड़े विवाद और AI कंपनियों के बढ़ते Capital Expenditure को लेकर global technology shares में दबाव देखने को मिला। ",
+      "has_media": false,
+      "version": "a7a2a862de772bb1",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T03:01:43.950316+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44735,
+      "posted_at": "2026-12-07T02:53:16+00:00",
+      "excerpt": "📊 FII & DII CASH MARKET ACTIVITY 📅 04 DECEMBER 2026 🔴 FII ACTIVITY Buy: ₹12,452 Cr Sell: ₹12,909 Cr Net: -₹456 Cr 🟢 DII ACTIVITY Buy: ₹16,147 Cr Sell: ₹15,404 Cr Net: +₹743 Cr 📌 MARKET INSIGHT FIIs remained net sellers while DIIs provided buying support in the cash market.",
+      "has_media": false,
+      "version": "ece36c4db221bdc7",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-07T03:01:43.950316+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T03:01:43.950316+00:00"
+      }
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13820,
+      "posted_at": "2026-12-07T02:52:21+00:00",
+      "excerpt": "CAS changes from today!",
+      "has_media": true,
+      "version": "2251c1b2fdf73bcb",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T03:01:43.950316+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13819,
+      "posted_at": "2026-12-07T02:50:59+00:00",
+      "excerpt": "SEBI SOCIAL MEDIA MANDATE & MANDATORY DISCLAIMER AS REQUIRED BY SEBI KIND ATTENTION OF ALL MEMBERS Disclaimer from Admins as per SEBI norms: Equity Investment are subject to 100% market risks. Refer your financial consultant advice before Investing. This group/channel is only for Educational and Learning, Knowledge Purposes. Admins have no responsibility for your intended decision & financial losses. Keep calculated & always analyzed your cash position and risk bearing capacity before following msg of our group postings. Stock market investments are VERY RISKY and being part of this group, you agree that you understand the Market risks involved. Profits and Losses are part of Share market. K",
+      "has_media": false,
+      "version": "10b65f956b8430d8",
+      "category": "news",
+      "reason": "Possible company news; AI/name and original require verification.",
+      "observed_at": "2026-12-07T03:01:43.950316+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T03:01:43.950316+00:00"
+      }
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13818,
+      "posted_at": "2026-12-07T02:50:52+00:00",
+      "excerpt": "💐 GOOD MORNING 😊 🙏 🌄",
+      "has_media": false,
+      "version": "f064367430620c51",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T03:01:43.950316+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65349,
+      "posted_at": "2026-12-07T02:49:40+00:00",
+      "excerpt": "LG Energy Solution halted battery production across all its plants worldwide",
+      "has_media": true,
+      "version": "dde6d869d7d6e56c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T03:01:43.950316+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113592,
+      "posted_at": "2026-12-07T02:39:21+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-07T03:01:43.950316+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65346,
+      "posted_at": "2026-12-07T02:36:26+00:00",
+      "excerpt": "CAS rule changed now , read carefully",
+      "has_media": true,
+      "version": "72e31851c001691d",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T03:01:43.950316+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137816,
+      "posted_at": "2026-12-07T02:34:51+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🔥 ADMISSIONS ARE NOW OPEN! 🚀 FIRST COME, FIRST SERVED– 🔥 REGISTER EARLY TO SECURE YOUR SEAT! Don't wait until the last moment! Early registrations get priority. 📚 COURSE HIGHLIGHTS ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 EARLY REGISTRATION = PRIORITY ENROLLMENT! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "348dc98cfee3f321",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T03:01:43.950316+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137814,
+      "posted_at": "2026-12-07T02:34:18+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-07T03:01:43.950316+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65344,
+      "posted_at": "2026-12-07T02:32:42+00:00",
+      "excerpt": "BREAKING: 🇮🇱 The Benjamin Netanyahu era is officially coming to an end in Israel. Former military chief Gadi Eisenkot has formed a new Israeli government, paving the way to replace Netanyahu as Prime Minister after a crucial parliament vote.",
+      "has_media": false,
+      "version": "fc9743cac4272e04",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T03:01:43.950316+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65343,
+      "posted_at": "2026-12-07T02:29:22+00:00",
+      "excerpt": "BREAKING: 🇮🇱 The Benjamin Netanyahu era is officially coming to an end in Israel. Former military chief Gadi Eisenkot has formed a new Israeli government, paving the way to replace Netanyahu as Prime Minister after a crucial parliament vote.",
+      "has_media": true,
+      "version": "f6b0ed83bb3c8428",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T03:01:43.950316+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155649,
+      "posted_at": "2026-12-07T02:11:56+00:00",
+      "excerpt": "🙏 GOOD MORNING ALL 🌻 🌺 Have A Profitable Day today 🌹 NOTE: POSTS HERE ARE BASED ON MY RESEARCH AND ARE FOR EDUCATIONAL PURPOSES ONLY. We are not liable for any Profit or Loss. PLEASE CONSULT YOUR FINANCIAL ADVISOR BEFORE BUYING OR SELLING. THANKS! ✨ Few useful Abbreviations for new traders: SL: Stop Loss TGT: Target CMP: Current Market PRICE BTST: Buy Today Sell Tomorrow STBT: Sell Today Buy Tomorrow The profit/loss figures mentioned are indicative and based on assumptions. Futures: Single Lot OPTIONS: Single lot Index: 4-5lots",
+      "has_media": false,
+      "version": "c4f956dc1071b58d",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-07T03:01:43.950316+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T03:01:43.950316+00:00"
+      }
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137813,
+      "posted_at": "2026-12-07T02:08:13+00:00",
+      "excerpt": "❇️ Register for Today's LIVE Market Session with StockPro Chief Mentor Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) [link] ❇️ 𝗗𝗜𝗦𝗖𝗨𝗦𝗦𝗜𝗢𝗡 𝗧𝗢𝗣𝗜𝗖𝗦- ⚜️ Early Morning Stock Market Discussions ⚜️ Early Morning Stock Selection Session ⚜️ LIVE QnA Regarding upcoming Master Trader Course? Timings: 10:00 AM -11:00 AM (Today) 📲 Register Now Via This Link [link]",
+      "has_media": true,
+      "version": "a2e04f2a38c1e509",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T03:01:43.950316+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113591,
@@ -31429,231 +31616,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-25T10:43:39.846583+00:00"
       }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64965,
-      "posted_at": "2026-11-25T07:20:57+00:00",
-      "excerpt": "Same situation 😁 😁",
-      "has_media": true,
-      "version": "90752e1d7e459641",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T08:19:11.991825+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155359,
-      "posted_at": "2026-11-25T07:18:56+00:00",
-      "excerpt": "TORNTPHARMA breakout above 4900",
-      "has_media": true,
-      "version": "27c7cb207875732c",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-25T08:19:11.991825+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "TORNTPHARMA",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T12:52:53.588687+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155358,
-      "posted_at": "2026-11-25T07:11:00+00:00",
-      "excerpt": "Selling pressure in market",
-      "has_media": false,
-      "version": "a40a35a6278b6e7f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T08:19:11.991825+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155357,
-      "posted_at": "2026-11-25T07:10:50+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-25T08:19:11.991825+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155356,
-      "posted_at": "2026-11-25T07:09:04+00:00",
-      "excerpt": "HUL HUL 2060 CE 75-77 SUPPORT 60 VIEW 90 Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "fd4bd10344b03d07",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-25T08:19:11.991825+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "HUL",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T12:52:53.588687+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113167,
-      "posted_at": "2026-11-25T07:02:59+00:00",
-      "excerpt": "TWEET !!! TODAY DABUR IS TOP F&O GAINER",
-      "has_media": true,
-      "version": "13208fc01018de19",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T08:19:11.991825+00:00"
-    },
-    {
-      "channel": "motilaloswalofficial",
-      "message_id": 18560,
-      "posted_at": "2026-11-25T06:58:50+00:00",
-      "excerpt": "Conviction Delivery Idea BUY DRREDDY CMP 1407.40 SL 1360 TGT 1503 - On verge of breakout above previous high resistance Disclaimer - [link]",
-      "has_media": true,
-      "version": "e7707c2bf263d321",
-      "category": "call",
-      "side": "BUY",
-      "symbol_candidate": "DRREDDY",
-      "reason": "Automatically detected, not verified. Confirm symbol, entry and context.",
-      "entry_as_posted": 1407.4,
-      "first_target": 1503.0,
-      "stop_loss": 1360.0,
-      "observed_at": "2026-11-25T08:19:11.991825+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "call",
-        "side": "BUY",
-        "stock_text": "DRREDDY",
-        "entry_as_posted": 1407.4,
-        "first_target": 1503.0,
-        "stop_loss": 1360.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T12:52:53.588687+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113166,
-      "posted_at": "2026-11-25T06:57:00+00:00",
-      "excerpt": "आसमां में बदलाव, बहुत सारे आने लगे। चांदी के अंदर अब चांद तारे भी नज़र आने लगे। 🥈",
-      "has_media": false,
-      "version": "f3021547f6a8b8bd",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T08:19:11.991825+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113165,
-      "posted_at": "2026-11-25T06:54:30+00:00",
-      "excerpt": "pfc and rec before merger can see strong moves",
-      "has_media": false,
-      "version": "441b9f280a83d02c",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-25T08:19:11.991825+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "pfc",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T12:52:53.588687+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113164,
-      "posted_at": "2026-11-25T06:43:43+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113163,
-      "posted_at": "2026-11-25T06:43:39+00:00",
-      "excerpt": "China’s housing market is getting crushed. YoY, China’s new home prices fell -2.4% last month, marking their 40th consecutive decline. New home prices in 70 Chinese cities, excluding state-subsidized housing, fell -0.2% MoM in October. At the same time, used home prices, subject to less government intervention, decreased -0.2% MoM. Meanwhile, property investment dropped -22% in the first 10 months of the year, its largest decline for this period on record, while residential property sales dropped -14%. China’s new-home sales are expected to continue falling over the next 3 years, as elevated inventories and weak demand force developers to cut prices. China's 2008 is happening now.",
-      "has_media": false,
-      "version": "22be7074f6c990ce",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155355,
-      "posted_at": "2026-11-25T06:39:48+00:00",
-      "excerpt": "DMART DMART 3550 CE 113-115 SUPPORT 70 VIEW 170 Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "feeca571efc23f81",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "DMART",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T09:40:39.884948+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113162,
-      "posted_at": "2026-11-25T06:36:57+00:00",
-      "excerpt": "sell gold / silver = switch to equity is the mantra at the moment in bigger market circle",
-      "has_media": false,
-      "version": "03070407d1edb204",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T09:40:39.884948+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113161,
-      "posted_at": "2026-11-25T06:36:18+00:00",
-      "excerpt": "IF $ 38 BROKEN CAN SEE $ 33/32 THAT IS FINAL SUPPORT ZONE IF IT DO NOT SUSTAIN THERE CAN SEE $ 28/26 ALSO",
-      "has_media": false,
-      "version": "5b20d7a316bb9cb7",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T06:49:07.492615+00:00"
     }
   ]
 }
