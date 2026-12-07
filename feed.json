@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T17:34:48.956161+00:00",
+  "updated_at": "2026-12-07T18:36:05.725286+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-07T04:16:19.200198+00:00",
@@ -9764,8 +9764,8 @@
       "pages": 1,
       "newest_id": 137880,
       "gap_detected": false,
-      "checked_at": "2026-12-07T17:34:48.956161+00:00",
-      "last_success": "2026-12-07T17:34:48.956161+00:00"
+      "checked_at": "2026-12-07T18:36:05.725286+00:00",
+      "last_success": "2026-12-07T18:36:05.725286+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9773,8 +9773,8 @@
       "pages": 1,
       "newest_id": 18590,
       "gap_detected": false,
-      "checked_at": "2026-12-07T17:34:48.956161+00:00",
-      "last_success": "2026-12-07T17:34:48.956161+00:00"
+      "checked_at": "2026-12-07T18:36:05.725286+00:00",
+      "last_success": "2026-12-07T18:36:05.725286+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 44752,
       "gap_detected": false,
-      "checked_at": "2026-12-07T17:34:48.956161+00:00",
-      "last_success": "2026-12-07T17:34:48.956161+00:00"
+      "checked_at": "2026-12-07T18:36:05.725286+00:00",
+      "last_success": "2026-12-07T18:36:05.725286+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9791,17 +9791,17 @@
       "pages": 1,
       "newest_id": 113621,
       "gap_detected": false,
-      "checked_at": "2026-12-07T17:34:48.956161+00:00",
-      "last_success": "2026-12-07T17:34:48.956161+00:00"
+      "checked_at": "2026-12-07T18:36:05.725286+00:00",
+      "last_success": "2026-12-07T18:36:05.725286+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155670,
+      "newest_id": 155671,
       "gap_detected": false,
-      "checked_at": "2026-12-07T17:34:48.956161+00:00",
-      "last_success": "2026-12-07T17:34:48.956161+00:00"
+      "checked_at": "2026-12-07T18:36:05.725286+00:00",
+      "last_success": "2026-12-07T18:36:05.725286+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9809,8 +9809,8 @@
       "pages": 1,
       "newest_id": 65397,
       "gap_detected": false,
-      "checked_at": "2026-12-07T17:34:48.956161+00:00",
-      "last_success": "2026-12-07T17:34:48.956161+00:00"
+      "checked_at": "2026-12-07T18:36:05.725286+00:00",
+      "last_success": "2026-12-07T18:36:05.725286+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9818,8 +9818,8 @@
       "pages": 1,
       "newest_id": 13845,
       "gap_detected": false,
-      "checked_at": "2026-12-07T17:34:48.956161+00:00",
-      "last_success": "2026-12-07T17:34:48.956161+00:00"
+      "checked_at": "2026-12-07T18:36:05.725286+00:00",
+      "last_success": "2026-12-07T18:36:05.725286+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9827,22 +9827,33 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-07T17:34:48.956161+00:00",
+      "checked_at": "2026-12-07T18:36:05.725286+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-07",
-    "requests_today": 12,
-    "cooldown_until": "2026-12-07T18:34:48.956161+00:00",
+    "requests_today": 13,
+    "cooldown_until": "2026-12-07T19:36:05.725286+00:00",
     "last_success": "2026-12-07T10:00:03.205977+00:00",
-    "last_attempt": "2026-12-07T17:34:48.956161+00:00",
+    "last_attempt": "2026-12-07T18:36:05.725286+00:00",
     "last_error": "HTTP 503",
     "pending": 9,
     "status": "error",
     "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155671,
+      "posted_at": "2026-12-07T17:37:39+00:00",
+      "excerpt": "Stock Gainers (SEBI REGISTERED) ⭐️ Live Analysis of 7th DEC 1. OPTION ANALYSIS CONFORGE 2220CE 75 TO 97 🔥 LAURUS LAB 2700CE 119 TO 131 🔥 ETERNAL 375CE 11.75 TO 11.80 Note: Those who are tracking our Live Analysis please read our disclaimer Focus On the Right Analysis FOR PRIME  MEMBERSHIP PING @SG005 ✔️",
+      "has_media": false,
+      "version": "88b3a946fa6e1a3b",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T18:36:05.725286+00:00"
+    },
     {
       "channel": "stockmarketadviser91",
       "message_id": 13845,
@@ -31427,17 +31438,6 @@
       "version": "e85145a2aa024eec",
       "category": "review",
       "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-26T13:24:25.439254+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64990,
-      "posted_at": "2026-11-26T12:45:05+00:00",
-      "excerpt": "Day 2 , very important chart patterns, save & share",
-      "has_media": true,
-      "version": "80ecf858b14d4c53",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-26T13:24:25.439254+00:00"
     }
   ]
