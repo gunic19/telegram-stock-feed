@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T03:01:43.950316+00:00",
+  "updated_at": "2026-12-07T04:16:19.200198+00:00",
   "catalog": {
     "state": "ok",
-    "fetched_at": "2026-12-06T03:32:30.309225+00:00",
+    "fetched_at": "2026-12-07T04:16:19.200198+00:00",
     "source": "NSE EQUITY_L.csv EQ series",
     "stocks": [
       {
@@ -1563,6 +1563,10 @@
         "name": "The Byke Hospitality Ltd"
       },
       {
+        "sym": "CALSOFT",
+        "name": "California Software Company Limited"
+      },
+      {
         "sym": "CAMLINFINE",
         "name": "Camlin Fine Sciences Limited"
       },
@@ -2025,6 +2029,10 @@
       {
         "sym": "DABUR",
         "name": "Dabur India Limited"
+      },
+      {
+        "sym": "DAICHI",
+        "name": "Dai-Ichi Karkaria Limited"
       },
       {
         "sym": "DALBHARAT",
@@ -3203,10 +3211,6 @@
         "name": "Gopal Snacks Limited"
       },
       {
-        "sym": "GOYALALUM",
-        "name": "Goyal Aluminiums Limited"
-      },
-      {
         "sym": "GPIL",
         "name": "Godawari Power And Ispat limited"
       },
@@ -3351,6 +3355,10 @@
         "name": "Gulf Oil Lubricants India Limited"
       },
       {
+        "sym": "GULFPETRO",
+        "name": "GP Petroleums Limited"
+      },
+      {
         "sym": "GULPOLY",
         "name": "Gulshan Polyols Limited"
       },
@@ -3381,10 +3389,6 @@
       {
         "sym": "HALDYNGL",
         "name": "Haldyn Glass Limited"
-      },
-      {
-        "sym": "HALEOSLABS",
-        "name": "HALEOS LABS LIMITED"
       },
       {
         "sym": "HAPPSTMNDS",
@@ -3537,6 +3541,10 @@
       {
         "sym": "HEXT",
         "name": "Hexaware Technologies Limited"
+      },
+      {
+        "sym": "HFCL",
+        "name": "HFCL Limited"
       },
       {
         "sym": "HGINFRA",
@@ -4443,6 +4451,10 @@
         "name": "Kalpataru Limited"
       },
       {
+        "sym": "KALYANIFRG",
+        "name": "Kalyani Forge Limited"
+      },
+      {
         "sym": "KALYANKJIL",
         "name": "Kalyan Jewellers India Limited"
       },
@@ -5085,6 +5097,10 @@
       {
         "sym": "LXCHEM",
         "name": "Laxmi Organic Industries Limited"
+      },
+      {
+        "sym": "LYKALABS",
+        "name": "Lyka Labs Limited"
       },
       {
         "sym": "M&M",
@@ -5843,10 +5859,6 @@
         "name": "Neelamalai Agro Industries Limited"
       },
       {
-        "sym": "NECCLTD",
-        "name": "North Eastern Carrying Corporation Limited"
-      },
-      {
         "sym": "NECLIFE",
         "name": "Nectar Lifesciences Limited"
       },
@@ -5969,6 +5981,10 @@
       {
         "sym": "NIRAJ",
         "name": "Niraj Cement Structurals Limited"
+      },
+      {
+        "sym": "NIRAJISPAT",
+        "name": "Niraj Ispat Industries Limited"
       },
       {
         "sym": "NIRLON",
@@ -6309,6 +6325,10 @@
       {
         "sym": "PANSARI",
         "name": "Pansari Developers Limited"
+      },
+      {
+        "sym": "PAR",
+        "name": "Par Drugs And Chemicals Limited"
       },
       {
         "sym": "PARACABLES",
@@ -6807,6 +6827,10 @@
         "name": "Pyramid Technoplast Limited"
       },
       {
+        "sym": "QMSMEDI",
+        "name": "QMS Medical Allied Services Limited"
+      },
+      {
         "sym": "QPOWER",
         "name": "Quality Power Electrical Equipments Limited"
       },
@@ -6857,6 +6881,10 @@
       {
         "sym": "RAINBOW",
         "name": "Rainbow Childrens Medicare Limited"
+      },
+      {
+        "sym": "RAJCC",
+        "name": "Raj Consumer Care Limited"
       },
       {
         "sym": "RAJMET",
@@ -7103,16 +7131,16 @@
         "name": "Rane (Madras) Limited"
       },
       {
+        "sym": "RNBDENIMS",
+        "name": "R&B Denims Limited"
+      },
+      {
         "sym": "ROHLTD",
         "name": "Royal Orchid Hotels Limited"
       },
       {
         "sym": "ROLEXRINGS",
         "name": "Rolex Rings Limited"
-      },
-      {
-        "sym": "ROML",
-        "name": "Raj Oil Mills Limited"
       },
       {
         "sym": "ROSSARI",
@@ -7625,6 +7653,10 @@
       {
         "sym": "SHAH",
         "name": "Shah Metacorp Limited"
+      },
+      {
+        "sym": "SHAHALLOYS",
+        "name": "Shah Alloys Limited"
       },
       {
         "sym": "SHAHINVEST",
@@ -8499,10 +8531,6 @@
         "name": "Taj GVK Hotels & Resorts Limited"
       },
       {
-        "sym": "TAKE",
-        "name": "TAKE Limited"
-      },
-      {
         "sym": "TALBROAUTO",
         "name": "Talbros Automotive Components Limited"
       },
@@ -8725,10 +8753,6 @@
       {
         "sym": "THOMASCOOK",
         "name": "Thomas Cook  (India)  Limited"
-      },
-      {
-        "sym": "THOMASCOTT",
-        "name": "Thomas Scott (India) Limited"
       },
       {
         "sym": "THYROCARE",
@@ -8995,6 +9019,10 @@
         "name": "Ujaas Energy Limited"
       },
       {
+        "sym": "UFBL",
+        "name": "United Foodbrands Limited"
+      },
+      {
         "sym": "UFLEX",
         "name": "UFLEX Limited"
       },
@@ -9073,6 +9101,10 @@
       {
         "sym": "UNITEDTEA",
         "name": "The United Nilgiri Tea Estates Company Limited"
+      },
+      {
+        "sym": "UNIVASTU",
+        "name": "Univastu India Limited"
       },
       {
         "sym": "UNIVCABLES",
@@ -9732,62 +9764,62 @@
       "pages": 1,
       "newest_id": 137816,
       "gap_detected": false,
-      "checked_at": "2026-12-07T03:01:43.950316+00:00",
-      "last_success": "2026-12-07T03:01:43.950316+00:00"
+      "checked_at": "2026-12-07T04:16:19.200198+00:00",
+      "last_success": "2026-12-07T04:16:19.200198+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 18584,
+      "newest_id": 18585,
       "gap_detected": false,
-      "checked_at": "2026-12-07T03:01:43.950316+00:00",
-      "last_success": "2026-12-07T03:01:43.950316+00:00"
+      "checked_at": "2026-12-07T04:16:19.200198+00:00",
+      "last_success": "2026-12-07T04:16:19.200198+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44736,
+      "newest_id": 44739,
       "gap_detected": false,
-      "checked_at": "2026-12-07T03:01:43.950316+00:00",
-      "last_success": "2026-12-07T03:01:43.950316+00:00"
+      "checked_at": "2026-12-07T04:16:19.200198+00:00",
+      "last_success": "2026-12-07T04:16:19.200198+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113592,
+      "newest_id": 113597,
       "gap_detected": false,
-      "checked_at": "2026-12-07T03:01:43.950316+00:00",
-      "last_success": "2026-12-07T03:01:43.950316+00:00"
+      "checked_at": "2026-12-07T04:16:19.200198+00:00",
+      "last_success": "2026-12-07T04:16:19.200198+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155649,
+      "newest_id": 155654,
       "gap_detected": false,
-      "checked_at": "2026-12-07T03:01:43.950316+00:00",
-      "last_success": "2026-12-07T03:01:43.950316+00:00"
+      "checked_at": "2026-12-07T04:16:19.200198+00:00",
+      "last_success": "2026-12-07T04:16:19.200198+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65349,
+      "newest_id": 65358,
       "gap_detected": false,
-      "checked_at": "2026-12-07T03:01:43.950316+00:00",
-      "last_success": "2026-12-07T03:01:43.950316+00:00"
+      "checked_at": "2026-12-07T04:16:19.200198+00:00",
+      "last_success": "2026-12-07T04:16:19.200198+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13820,
+      "newest_id": 13824,
       "gap_detected": false,
-      "checked_at": "2026-12-07T03:01:43.950316+00:00",
-      "last_success": "2026-12-07T03:01:43.950316+00:00"
+      "checked_at": "2026-12-07T04:16:19.200198+00:00",
+      "last_success": "2026-12-07T04:16:19.200198+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9827,297 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-07T03:01:43.950316+00:00",
+      "checked_at": "2026-12-07T04:16:19.200198+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-07",
-    "requests_today": 1,
+    "requests_today": 2,
     "cooldown_until": null,
-    "last_success": "2026-12-07T03:01:43.950316+00:00",
-    "last_attempt": "2026-12-07T03:01:43.950316+00:00",
+    "last_success": "2026-12-07T04:16:19.200198+00:00",
+    "last_attempt": "2026-12-07T04:16:19.200198+00:00",
     "last_error": null,
     "pending": 0,
     "status": "ok",
-    "message": "AI processed 3/3 shortlisted posts; outputs unverified."
+    "message": "AI processed 4/4 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65358,
+      "posted_at": "2026-12-07T04:13:33+00:00",
+      "excerpt": "Nifty IT 3% up 🔥 🔥 Keep eyes on IT stocks 👀",
+      "has_media": false,
+      "version": "c80180b9d1353a4a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155654,
+      "posted_at": "2026-12-07T04:07:32+00:00",
+      "excerpt": "SONACOM ATH",
+      "has_media": true,
+      "version": "f59d853d4f334487",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113597,
+      "posted_at": "2026-12-07T04:07:14+00:00",
+      "excerpt": "STRONG BUYING IN FMCG STOCKS NOW",
+      "has_media": false,
+      "version": "28edbfb59f5467e5",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113596,
+      "posted_at": "2026-12-07T04:05:41+00:00",
+      "excerpt": "NYKAA 364/66 CROSSED 368 LAST RESISTANCE ABOVE THIS CAN SEE MOVES TOWARDS 372/76/78/84+",
+      "has_media": false,
+      "version": "bcff8c8ea6ae5106",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113595,
+      "posted_at": "2026-12-07T04:05:10+00:00",
+      "excerpt": "BANK OF INDIA / UNION / INDIAN BANK SHOWING STRENGTH",
+      "has_media": false,
+      "version": "85c58c278d36bc4b",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13824,
+      "posted_at": "2026-12-07T04:02:53+00:00",
+      "excerpt": "IT me HCL tech positive dikh raha hai Vese 1365 par hi entry ho chuki hai apni baki fresh move 1470 se upar milega",
+      "has_media": true,
+      "version": "a08cb7cccf58132a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65357,
+      "posted_at": "2026-12-07T04:01:12+00:00",
+      "excerpt": "One more breakout stock in radar 👀 Anyone can guess the name 🤔 [link]",
+      "has_media": false,
+      "version": "6d632be4ca436767",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T04:16:19.200198+00:00"
+      }
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155653,
+      "posted_at": "2026-12-07T03:53:59+00:00",
+      "excerpt": "Option Buying View COFORGE 2220CE CMP 75-77 Support 65 For 85-95",
+      "has_media": false,
+      "version": "e8afd7dbed1deda4",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113594,
+      "posted_at": "2026-12-07T03:53:17+00:00",
+      "excerpt": "blasting moves in sugar stocks = triveni , avadh , balrampur , ponni erode, eid parry etc",
+      "has_media": false,
+      "version": "c0f2af40b7c21010",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65356,
+      "posted_at": "2026-12-07T03:46:19+00:00",
+      "excerpt": "Korea Under massive Cyber attack LG plant shutdown, Korean Data centre in trouble Cybersecurity is biggest emerging theme",
+      "has_media": false,
+      "version": "4e8532d9897a5fd9",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113593,
+      "posted_at": "2026-12-07T03:46:11+00:00",
+      "excerpt": "gail blasted",
+      "has_media": false,
+      "version": "12fa35712c5a3516",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65355,
+      "posted_at": "2026-12-07T03:38:43+00:00",
+      "excerpt": "LG Energy Solution halted battery production across all its plants worldwide",
+      "has_media": false,
+      "version": "591c75f16cfb5fdd",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "motilaloswalofficial",
+      "message_id": 18585,
+      "posted_at": "2026-12-07T03:37:52+00:00",
+      "excerpt": "📊 Market Update – 7 December 2026 🔴 GIFT NIFTY GIFT Nifty is trading around 25,868, up approximately 35 points (+0.14%), indicating a mildly positive opening for Indian markets. Asian markets turned weak after opening higher. Brent crude is trading near $92 per barrel, keeping inflation concerns in focus. 🌍 Global Cues US markets ended sharply lower on Friday. The Dow Jones declined 0.77%, the S&P 500 fell 1.47%, and Nasdaq dropped 2.37%, led by selling in technology stocks. 📌 Key Factors to Watch RBI’s recent 50 bps repo rate hike to 6%. Brent crude and rupee movement. FII/DII activity. Global market sentiment and banking stocks. 📈 Options Data & Key Levels Nifty:25600–25950 Sensex: [phone]",
+      "has_media": false,
+      "version": "206047e79536afa2",
+      "category": "watch",
+      "reason": "Watch wording detected; confirm symbol and context.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T04:16:19.200198+00:00"
+      }
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155651,
+      "posted_at": "2026-12-07T03:30:24+00:00",
+      "excerpt": "Weekly CHART",
+      "has_media": true,
+      "version": "761ee445ad39769a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65354,
+      "posted_at": "2026-12-07T03:25:36+00:00",
+      "excerpt": "Weak retailers are Kicked out from mkt by operator : CNBC",
+      "has_media": true,
+      "version": "efd3b28c311703a0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13823,
+      "posted_at": "2026-12-07T03:18:15+00:00",
+      "excerpt": "BEML LTD Short-term targets already achieved for me and my members. Now almost ready for the next mid-term move. ✅ CMP: 2355 Add More: Near 2000 Mid-Term Targets: 2500 | 2700 | 3000+ Patience will be key. For Educational Purposes Only.",
+      "has_media": true,
+      "version": "169aa0486c9a0a05",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44739,
+      "posted_at": "2026-12-07T03:17:30+00:00",
+      "excerpt": "📊 BULK & BLOCK DEALS 📅 7 DECEMBER 2026 🔹 CORONA REMEDIES Sepia Investments sold 11.56 lakh shares representing 1.89% stake for ₹256.21 Cr. HDFC Mutual Fund bought the entire stake at ₹2,216.5 per share. Sepia sold a total 5.69% stake during the current week. 🔹 ONE 97 COMMUNICATIONS Discovery Global Citizens Mauritius purchased 1.6 lakh shares worth ₹27.93 Cr. BNP Paribas Financial Markets was the seller. Deal Price: ₹1,746 per share. 🔹 DCX SYSTEMS Ajay & Brinda Upadhyaya Private Trust acquired 7 lakh shares representing 0.62% stake. Deal Value: ₹10.65 Cr Deal Price: ₹152.16 per share. 🔹 HGS INDIA Tiger Strategies Fund-I sold 82,800 shares worth ₹1.37 Cr. Deal Price: ₹166.29 per share. 📌 ये t",
+      "has_media": false,
+      "version": "2d7e7311a07b8079",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44738,
+      "posted_at": "2026-12-07T03:09:52+00:00",
+      "excerpt": "📌 STOCKS TO WATCH TODAY 📅 7 DECEMBER 2026 🔹 BRAINBEES SOLUTIONS Swara Baby Products IPO Size reduced to ₹631.7 Cr from ₹800 Cr. Fresh Issue ₹450 Cr and OFS ₹181.7 Cr. 🔹 ADANI PORTS Acquired Karanja Terminal & Logistics for ₹682.01 Cr. Plans investment of over ₹2,000 Cr in 10 years. 🔹 ZYDUS LIFESCIENCES US FDA inspection at Ahmedabad transdermal facility concluded with Zero Observations. 🔹 OSWAL PUMPS Received MSEDCL empanelment for 9,900 solar water pumps. Order Value ₹233.56 Cr. 🔹 INDIAN OIL CORPORATION Board approved 4 projects worth ₹16,649 Cr including Green Ammonia and Refining projects. 🔹 SAATVIK GREEN ENERGY Secured order for 200 MW N-Type TOPCon Solar Modules. Execution by February 2",
+      "has_media": false,
+      "version": "f8156945b2f559ce",
+      "category": "watch",
+      "reason": "Watch wording detected; confirm symbol and context.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T04:16:19.200198+00:00"
+      }
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65353,
+      "posted_at": "2026-12-07T03:07:37+00:00",
+      "excerpt": "LG Energy Solution halted battery production across all its plants worldwide",
+      "has_media": true,
+      "version": "dde6d869d7d6e56c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44737,
+      "posted_at": "2026-12-07T03:04:46+00:00",
+      "excerpt": "📊 QUARTERLY RESULTS | तिमाही नतीजे 📅 7 DECEMBER 2026 ✈️ SPICEJET – Q4FY26 (Consolidated YoY) 🔴 Net Loss: ₹692.97 Cr vs Profit of ₹341.8 Cr कंपनी को पिछले साल के मुनाफे के मुकाबले इस बार घाटा हुआ। 📉 Revenue: ₹1,398.1 Cr | Down 4.6% पिछले साल Revenue ₹1,465.6 Cr था। 💱 Forex Loss: ₹251.5 Cr vs Gain of ₹8.2 Cr ✈️ Aircraft Lease Rentals: ₹305.6 Cr vs ₹163.7 Cr 📌 Total Expenses: ₹2,268.7 Cr vs ₹1,616.3 Cr Source: Moneycontrol",
+      "has_media": false,
+      "version": "1c1661f30b8256d0",
+      "category": "news",
+      "reason": "Possible company news; AI/name and original require verification.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-07T04:16:19.200198+00:00"
+      }
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65350,
+      "posted_at": "2026-12-07T03:02:02+00:00",
+      "excerpt": "\"Gadi \"New Israel PM making govt with Support of Arab party which will never allow him to attack IRAN again , Finally war will permanently end 😍",
+      "has_media": true,
+      "version": "a9a57d0f3bdc2ccd",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-07T04:16:19.200198+00:00"
+    },
     {
       "channel": "GHANSHYAMTECH",
       "message_id": 44736,
@@ -31351,270 +31658,6 @@
         "stop_loss": null,
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-25T12:52:53.588687+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137444,
-      "posted_at": "2026-11-25T10:32:36+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions…",
-      "has_media": false,
-      "version": "e761c48649be886b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T10:43:39.846583+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137443,
-      "posted_at": "2026-11-25T10:32:29+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 4 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "167047b5adbb56d1",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T10:43:39.846583+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44589,
-      "posted_at": "2026-11-25T10:30:25+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-25T10:43:39.846583+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155363,
-      "posted_at": "2026-11-25T09:51:11+00:00",
-      "excerpt": "HOLDING OPTION BUYING KALYAN JWELLERY 700CE CMP 15 Support 5 For 25-35",
-      "has_media": false,
-      "version": "4b5b28639e29b137",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T10:43:39.846583+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113171,
-      "posted_at": "2026-11-25T09:45:12+00:00",
-      "excerpt": "PFC CLOSING ABOVE 334/35 AND REC CLOSING AROUND 300/302 WOULD BE INTERESTING",
-      "has_media": false,
-      "version": "4b2ccfb0ec11c37f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T10:43:39.846583+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64969,
-      "posted_at": "2026-11-25T09:40:03+00:00",
-      "excerpt": "Apollo tyre 423 Looking good due to falling crude & breakout on chart",
-      "has_media": true,
-      "version": "a20c476da9605c0f",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-25T09:40:39.884948+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "Apollo tyre",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T12:52:53.588687+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44588,
-      "posted_at": "2026-11-25T09:36:51+00:00",
-      "excerpt": "🛢 INDIA PETROLEUM EXPORTS | APR-OCT FY27 📅 25 NOVEMBER 2026 📉 EXPORT VOLUME DOWN - Petroleum product exports 13% गिरकर 32.1 Million Tonnes रहे. पिछले साल इसी अवधि में 37.1 Million Tonnes थे. 💰 EXPORT VALUE UP - Higher crude prices के चलते export value 47% बढ़कर $34.1 Billion पहुंची. 🌍 CRUDE OIL PRICES - Indian crude basket का average price October में $119.9 per barrel रहा. October 2025 में यह $65.08 था. 🇮🇳 DOMESTIC CONSUMPTION - Petroleum products consumption 3.2% घटकर 134.2 Million Tonnes रही. ⚠️ IMPORT BILL SURGES 🔹 Crude Imports - 2.6% बढ़कर 146.6 Million Tonnes. 🔹 Import Bill - 53.5% उछलकर $111 Billion. 📊 OCTOBER EXPORT UPDATE • Export volume - +5.8% to 5.4 Million Tonnes. • Export valu",
-      "has_media": false,
-      "version": "7099b60de0873e66",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T09:40:39.884948+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113170,
-      "posted_at": "2026-11-25T09:25:01+00:00",
-      "excerpt": "CELEBRATIONS FOR 2027 MAY START WITH PARTIES = LIQUOR / PIZZA / DELIVERY STOCKS IN FOCUS",
-      "has_media": false,
-      "version": "0be219dcd0b5a442",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T09:40:39.884948+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137442,
-      "posted_at": "2026-11-25T09:09:18+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions…",
-      "has_media": false,
-      "version": "e761c48649be886b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T09:40:39.884948+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137439,
-      "posted_at": "2026-11-25T09:08:13+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 4 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "167047b5adbb56d1",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T09:40:39.884948+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113169,
-      "posted_at": "2026-11-25T09:01:31+00:00",
-      "excerpt": "DELHI & OTHER METRO CITY POLLUTION = PUSH FOR CNG / PNG likely !!!",
-      "has_media": false,
-      "version": "9c436abe9dbe7f4f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T09:40:39.884948+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113168,
-      "posted_at": "2026-11-25T09:00:20+00:00",
-      "excerpt": "CELEBRATIONS FOR 2027 MAY START WITH PARTIES = LIQUOR / PIZZA / DELIVERY STOCKS IN FOCUS",
-      "has_media": false,
-      "version": "0be219dcd0b5a442",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T09:40:39.884948+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155362,
-      "posted_at": "2026-11-25T08:49:50+00:00",
-      "excerpt": "आखिर ऐसी तेजी का क्या फायदा, जब स्टॉक्स ऊपर ही नहीं जा रहे हैं? सब वहीं के वहीं रेंग रहे हैं। 😑",
-      "has_media": false,
-      "version": "659b6253e1bc4020",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T09:40:39.884948+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155361,
-      "posted_at": "2026-11-25T08:41:49+00:00",
-      "excerpt": "Dabur breakout",
-      "has_media": true,
-      "version": "15f992540f9193c6",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-25T09:40:39.884948+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "Dabur",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T12:52:53.588687+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64967,
-      "posted_at": "2026-11-25T08:40:29+00:00",
-      "excerpt": "Very useful candle, must save these pattern",
-      "has_media": true,
-      "version": "c6d08830b37471ca",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T09:40:39.884948+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44587,
-      "posted_at": "2026-11-25T08:33:59+00:00",
-      "excerpt": "💊 CIPLA | USFDA APPROVAL 📅 25 NOVEMBER 2026 🚀 MAJOR PRODUCT LAUNCH - Cipla ने US में asthma treatment Flovent HFA का first generic equivalent launch किया. USFDA से approval भी मिल गया. 💰 $350 MILLION MARKET US में Fluticasone HFA 110 mcg और 220 mcg products का market करीब $350 million का है. 🤝 CIPLA-TEVA PARTNERSHIP 🔹 CIPLA - Product manufacture और supply करेगी. 🔹 TEVA PHARMACEUTICALS - US market में product commercialise करेगी. Teva के पास ANDA ownership है. 💊 PRODUCT DETAILS • Drug - Fluticasone HFA • Strengths - 110 mcg और 220 mcg • Dosage - Metered Dose Inhaler • Use - Asthma का long-term maintenance treatment. • Approved for patients aged 4 years and above. 📈 STOCK REACTION Cipla shares",
-      "has_media": false,
-      "version": "8c960c562c925bc1",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T09:40:39.884948+00:00"
-    },
-    {
-      "channel": "motilaloswalofficial",
-      "message_id": 18562,
-      "posted_at": "2026-11-25T08:20:24+00:00",
-      "excerpt": "Join Now : [link]",
-      "has_media": true,
-      "version": "8221482e22e815a0",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T09:40:39.884948+00:00"
-    },
-    {
-      "channel": "motilaloswalofficial",
-      "message_id": 18561,
-      "posted_at": "2026-11-25T08:05:23+00:00",
-      "excerpt": "Join Now : [link]",
-      "has_media": true,
-      "version": "8221482e22e815a0",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T08:19:11.991825+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44586,
-      "posted_at": "2026-11-25T07:34:00+00:00",
-      "excerpt": "🛒 FMCG STOCKS RALLY | 3-MONTH HIGH 📅 25 NOVEMBER 2026 🚀 NIFTY FMCG - करीब 2.6% उछलकर 49,559.3 पर पहुंचा. तीन महीने से ज्यादा का high बनाया. 🏆 TOP GAINERS 🔹 HUL - +4.0% | ₹2,099.50 🔹 TATA CONSUMER - +3.9% | ₹1,177.50 🔹 ITC - +3.0% | ₹310 🔹 NESTLE INDIA - +2.1% | ₹1,333.70 🔹 TRENT - +3.4% | ₹3,335.10 💰 FII BUYING SUPPORT FIIs लगातार 10 trading sessions से net buyers रहे. इस दौरान Indian equities में ₹71,662 Cr से ज्यादा का investment आया. 🛢 LOWER CRUDE PRICES Brent Crude करीब $90.80 पर trade कर रहा था. November में अब तक करीब 23% की गिरावट. इससे FMCG companies के packaging और transportation costs को राहत मिल सकती है. 📊 MARKET RECOVERY 🟢 SENSEX - +2.3% | 84,306.5 🟢 NIFTY 50 - +2.2% | 25,900.3 📌",
-      "has_media": false,
-      "version": "7929b4a6dbd74eab",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T08:19:11.991825+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155360,
-      "posted_at": "2026-11-25T07:30:46+00:00",
-      "excerpt": "FMCG SECTOR IS LEADING TODAY",
-      "has_media": true,
-      "version": "12cc1a1cf05a3944",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-25T08:19:11.991825+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64966,
-      "posted_at": "2026-11-25T07:24:41+00:00",
-      "excerpt": "Jupiter wagon 15% up 🔥 🔥 Reason is here 👇 JUPITER WAGONS: CO SIGNS PACT WITH WOOJIN FOR METRO COACH MANUFACTURING AND PROPULSION TECHNOLOGY; TO HOLD 80% IN JV",
-      "has_media": false,
-      "version": "72e107885fe8dd3c",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-25T08:19:11.991825+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "JUPITER WAGONS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-25T10:43:39.846583+00:00"
       }
     }
   ]
