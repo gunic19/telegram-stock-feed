@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T03:24:32.692952+00:00",
+  "updated_at": "2026-12-08T04:39:30.801676+00:00",
   "catalog": {
     "state": "ok",
-    "fetched_at": "2026-12-07T04:16:19.200198+00:00",
+    "fetched_at": "2026-12-08T04:39:30.801676+00:00",
     "source": "NSE EQUITY_L.csv EQ series",
     "stocks": [
       {
@@ -1057,6 +1057,10 @@
       {
         "sym": "BAJAJINDEF",
         "name": "Indef Manufacturing Limited"
+      },
+      {
+        "sym": "BAJAJNIV",
+        "name": "Bajaj Nivesh Limited"
       },
       {
         "sym": "BAJAJST",
@@ -5175,10 +5179,6 @@
         "name": "Mahindra Logistics Limited"
       },
       {
-        "sym": "MAHSCOOTER",
-        "name": "Maharashtra Scooters Limited"
-      },
-      {
         "sym": "MAHSEAMLES",
         "name": "Maharashtra Seamless Limited"
       },
@@ -7357,10 +7357,6 @@
       {
         "sym": "SAKUMA",
         "name": "Sakuma Exports Limited"
-      },
-      {
-        "sym": "SALASAR",
-        "name": "Salasar Techno Engineering Limited"
       },
       {
         "sym": "SALONA",
@@ -9762,64 +9758,64 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137883,
+      "newest_id": 137891,
       "gap_detected": false,
-      "checked_at": "2026-12-08T03:24:32.692952+00:00",
-      "last_success": "2026-12-08T03:24:32.692952+00:00"
+      "checked_at": "2026-12-08T04:39:30.801676+00:00",
+      "last_success": "2026-12-08T04:39:30.801676+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 18590,
+      "newest_id": 18591,
       "gap_detected": false,
-      "checked_at": "2026-12-08T03:24:32.692952+00:00",
-      "last_success": "2026-12-08T03:24:32.692952+00:00"
+      "checked_at": "2026-12-08T04:39:30.801676+00:00",
+      "last_success": "2026-12-08T04:39:30.801676+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44756,
+      "newest_id": 44758,
       "gap_detected": false,
-      "checked_at": "2026-12-08T03:24:32.692952+00:00",
-      "last_success": "2026-12-08T03:24:32.692952+00:00"
+      "checked_at": "2026-12-08T04:39:30.801676+00:00",
+      "last_success": "2026-12-08T04:39:30.801676+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113624,
+      "newest_id": 113635,
       "gap_detected": false,
-      "checked_at": "2026-12-08T03:24:32.692952+00:00",
-      "last_success": "2026-12-08T03:24:32.692952+00:00"
+      "checked_at": "2026-12-08T04:39:30.801676+00:00",
+      "last_success": "2026-12-08T04:39:30.801676+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155673,
+      "newest_id": 155681,
       "gap_detected": false,
-      "checked_at": "2026-12-08T03:24:32.692952+00:00",
-      "last_success": "2026-12-08T03:24:32.692952+00:00"
+      "checked_at": "2026-12-08T04:39:30.801676+00:00",
+      "last_success": "2026-12-08T04:39:30.801676+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65402,
+      "newest_id": 65416,
       "gap_detected": false,
-      "checked_at": "2026-12-08T03:24:32.692952+00:00",
-      "last_success": "2026-12-08T03:24:32.692952+00:00"
+      "checked_at": "2026-12-08T04:39:30.801676+00:00",
+      "last_success": "2026-12-08T04:39:30.801676+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13849,
+      "newest_id": 13854,
       "gap_detected": false,
-      "checked_at": "2026-12-08T03:24:32.692952+00:00",
-      "last_success": "2026-12-08T03:24:32.692952+00:00"
+      "checked_at": "2026-12-08T04:39:30.801676+00:00",
+      "last_success": "2026-12-08T04:39:30.801676+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9827,22 +9823,516 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-08T03:24:32.692952+00:00",
+      "checked_at": "2026-12-08T04:39:30.801676+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-08",
-    "requests_today": 1,
-    "cooldown_until": "2026-12-08T04:24:32.692952+00:00",
+    "requests_today": 2,
+    "cooldown_until": "2026-12-08T05:39:30.801676+00:00",
     "last_success": "2026-12-07T21:22:46.756114+00:00",
-    "last_attempt": "2026-12-08T03:24:32.692952+00:00",
+    "last_attempt": "2026-12-08T04:39:30.801676+00:00",
     "last_error": "HTTP 503",
-    "pending": 6,
+    "pending": 16,
     "status": "error",
     "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 113635,
+      "posted_at": "2026-12-08T04:38:51+00:00",
+      "excerpt": "25980... 26018/24 crossed can see 26064/80/26114+",
+      "has_media": false,
+      "version": "fba9257781e7b092",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113634,
+      "posted_at": "2026-12-08T04:38:13+00:00",
+      "excerpt": "britannia = 5114/18 crossed can see sharp upmoves",
+      "has_media": false,
+      "version": "09d3c29bafe93569",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65416,
+      "posted_at": "2026-12-08T04:36:23+00:00",
+      "excerpt": "🚗 Maruti Suzuki strengthens its leadership! 🇮🇳 Maruti’s PV market share hit ~40.2% in Nov 2026, up from 38.5% YoY. 📈 Market share gain: +1.7 percentage points Maruti continues to dominate India’s passenger-vehicle market. 🔥",
+      "has_media": true,
+      "version": "af173b8881c175a2",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137891,
+      "posted_at": "2026-12-08T04:33:42+00:00",
+      "excerpt": "❇️ Register for Today's LIVE Market Session with StockPro Chief Mentor Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) [link] ❇️ 𝗗𝗜𝗦𝗖𝗨𝗦𝗦𝗜𝗢𝗡 𝗧𝗢𝗣𝗜𝗖𝗦- ⚜️ Early Morning Stock Market Discussions…",
+      "has_media": false,
+      "version": "e7311ccd38e3cdae",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137890,
+      "posted_at": "2026-12-08T04:33:38+00:00",
+      "excerpt": "We have just started today's SESSION- please register and join fast [link]",
+      "has_media": false,
+      "version": "560f7ca5b7ce83f7",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137889,
+      "posted_at": "2026-12-08T04:30:35+00:00",
+      "excerpt": "POSITIONAL TRADE AURIONPRO (AURIONPRO) Looks Good ABOVE 637 SL 580 Targets 660-675-685-700-720 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers…",
+      "has_media": false,
+      "version": "2b555856e2d35e47",
+      "category": "watch",
+      "symbol_candidate": "AURIONPRO",
+      "stop_loss": 580.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113633,
+      "posted_at": "2026-12-08T04:28:26+00:00",
+      "excerpt": "AMCA PROJECT - LOSSING IS NEGATIVE FOR BEL / HAL",
+      "has_media": false,
+      "version": "4f1f956b54a6cdc7",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44758,
+      "posted_at": "2026-12-08T04:23:19+00:00",
+      "excerpt": "📈 MARKET UPDATE 📅 08 DECEMBER 2026 🟢 MARKET RECOVERY Sensex दिन के Low से करीब 300 Points Recover हुआ. Nifty 25,950 के ऊपर पहुंचा. 🔹 KEY REASONS BEHIND MARKET RISE 1️⃣ CRUDE OIL PRICE FALL Brent Crude 0.3% गिरकर $89.60 प्रति Barrel पर आया. लगातार चौथे Session में गिरावट की संभावना. IEA के अनुसार इस Quarter Global Oil Market में Supply Surplus की स्थिति बन सकती है. 2️⃣ FII BUYING RETURNS FIIs ने लगातार 2 Sessions की Selling के बाद फिर से Buying की. 8 December को ₹683 Cr की Equity खरीदारी की. 3️⃣ RUPEE APPRECIATION Indian Rupee 24 Paise मजबूत होकर 92.48 प्रति Dollar पर पहुंचा. पिछले Session का Closing Level 92.72 था. 📌 MARKET INSIGHT Crude Oil में गिरावट FII Buying और Rupee की मजबूती से Indian",
+      "has_media": false,
+      "version": "77e025f1314d641a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137888,
+      "posted_at": "2026-12-08T04:21:50+00:00",
+      "excerpt": "BOSCH fresh breakout above 55000",
+      "has_media": false,
+      "version": "bfc0a36617825f00",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13854,
+      "posted_at": "2026-12-08T04:21:25+00:00",
+      "excerpt": "BEML LTD Short-term targets already achieved for me and my members. Now almost ready for the next mid-term move. ✅ CMP: 2355 Add More: Near 2000 Mid-Term Targets: 2500 | 2700 | 3000+ Patience will be key. For Educational Purposes Only.",
+      "has_media": true,
+      "version": "169aa0486c9a0a05",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65414,
+      "posted_at": "2026-12-08T04:18:20+00:00",
+      "excerpt": "TRUMP will be impeached Today from President post 😂 Democrate introduces articles of impeachment against President Trump over Iran war.",
+      "has_media": true,
+      "version": "49611a1bdffa5392",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137887,
+      "posted_at": "2026-12-08T04:16:14+00:00",
+      "excerpt": "POSITIONAL TRADE DATA PATTERN Looks Good ABOVE 4340 SL 4240 Targets  30-60-90-120-150-175-200 points from entry Hold few days Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to…",
+      "has_media": false,
+      "version": "ef5a62787e05e1a2",
+      "category": "watch",
+      "symbol_candidate": "PATTERN",
+      "stop_loss": 4240.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13853,
+      "posted_at": "2026-12-08T04:15:13+00:00",
+      "excerpt": "Adani power achank isliye gira aaj Kyuki 187 ki rate se 13000 crore ki bulk deal Hui hai Jo ki positive news hai Down me add kr lena thoda 185 mile to",
+      "has_media": true,
+      "version": "1882fa0babf8d9e4",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65413,
+      "posted_at": "2026-12-08T04:13:58+00:00",
+      "excerpt": "Rolex Ring 3% up keep eyes",
+      "has_media": true,
+      "version": "5bdf5b4c4d1423b0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137886,
+      "posted_at": "2026-12-08T04:12:43+00:00",
+      "excerpt": "POSITIONAL TRADE AURIONPRO (AURIONPRO) Looks Good ABOVE 637 SL 580 Targets 660-675-685-700-720 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
+      "has_media": false,
+      "version": "470e446a300d9cde",
+      "category": "watch",
+      "symbol_candidate": "AURIONPRO",
+      "stop_loss": 580.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44757,
+      "posted_at": "2026-12-08T04:12:17+00:00",
+      "excerpt": "🚀 DEFENCE STOCKS IN ACTION 📅 08 DECEMBER 2026 🔹 DATA PATTERNS Shares में 10% का Upper Circuit लगा. Stock ₹4,829 पर पहुंचा. 🔹 BHARAT FORGE Shares में 5.7% की तेजी. Stock ₹1,947 पर पहुंचा. 🔹 BEML Shares में 3.2% की तेजी. Stock ₹2,514 पर पहुंचा. 📌 REASON BEHIND THE RALLY Bharat Forge led consortium ने ₹15,000 Cr के AMCA Fighter Aircraft Development Project के लिए Lowest Bidder का स्थान हासिल किया. 🔹 Project Details India के 5th Generation Fighter Aircraft AMCA के 5 prototypes develop किए जाएंगे. 🔹 COMPETITION Consortium ने Tata Advanced Systems और L&T BEL तथा Dynamatic Technologies के consortium को पीछे छोड़ा. 📊 MARKET INSIGHT ₹15,000 Cr के Defence Project में जीत के बाद Bharat Forge BEML और Da",
+      "has_media": false,
+      "version": "7c16ed67c05a32ba",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113632,
+      "posted_at": "2026-12-08T04:11:42+00:00",
+      "excerpt": "above 594 = hdfc life knocking 600+",
+      "has_media": false,
+      "version": "371c361296f691fb",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65412,
+      "posted_at": "2026-12-08T04:08:53+00:00",
+      "excerpt": "Precam shaft 8%",
+      "has_media": false,
+      "version": "b6229a8876fb118c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137885,
+      "posted_at": "2026-12-08T04:05:24+00:00",
+      "excerpt": "SCALPING TRADE CUPID Looks Good ABOVE 432 SL 410 Targets 440-445-450 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
+      "has_media": false,
+      "version": "991897dd73927548",
+      "category": "watch",
+      "symbol_candidate": "CUPID",
+      "stop_loss": 410.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113631,
+      "posted_at": "2026-12-08T04:05:11+00:00",
+      "excerpt": "Adani power 11000 cr block deal 🤝",
+      "has_media": false,
+      "version": "caf7f771168b9468",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65411,
+      "posted_at": "2026-12-08T04:03:53+00:00",
+      "excerpt": "🚨 BREAKING NEWS Defence stock in focus 👀 🇮🇳 Bharat Forge-led consortium wins ₹15,000 crore AMCA development project. The consortium includes Bharat Forge, BEML & Data Patterns and will develop India’s indigenous 5th-gen AMCA fighter with DRDO.",
+      "has_media": false,
+      "version": "ac0dce5d900dbb30",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155681,
+      "posted_at": "2026-12-08T04:03:51+00:00",
+      "excerpt": "Blockbuster Breakout ROSSTECH",
+      "has_media": true,
+      "version": "d2cb84bbc20e6895",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113630,
+      "posted_at": "2026-12-08T04:03:43+00:00",
+      "excerpt": "BREAK OUT STOCKS DELHIVERY HDFCLIFE NYKAA",
+      "has_media": false,
+      "version": "edecfb2fc9ba7ea3",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65410,
+      "posted_at": "2026-12-08T04:03:25+00:00",
+      "excerpt": "Rolex Ring 188 accumulation Support 182 Upside 196-200++ Today's high was 196",
+      "has_media": false,
+      "version": "7241f75a55dcbfb4",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113629,
+      "posted_at": "2026-12-08T04:01:46+00:00",
+      "excerpt": "GAME IS BACK IN TATA CHEMICALS AND INVESTMENT",
+      "has_media": false,
+      "version": "79282c9ba6d17324",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113628,
+      "posted_at": "2026-12-08T04:01:16+00:00",
+      "excerpt": "442/444 CROSSED NEXT RESISTANCE IS 448 AND ABOVE THIS CAN SEE 452/54 BHEL ABOVE 456/8 KHULA AASMAN",
+      "has_media": false,
+      "version": "9da901322defdbe3",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13852,
+      "posted_at": "2026-12-08T03:59:10+00:00",
+      "excerpt": "AdaniPower LargeTrade | 73.4 Cr Shares (3.86% Equity) Worth ₹13,650 Cr Change Hands At An Avg ₹187/sh Via Block Deals Sources Say: Leading Global Fund Likely Seller In Adani Power Block, Domestic MFs Are Likely Buyers Alert: GQG Holds Nearly 4% Stake In Adani Power",
+      "has_media": false,
+      "version": "583f4750006fc1c5",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13851,
+      "posted_at": "2026-12-08T03:58:31+00:00",
+      "excerpt": "SHRI SHANTANU ROY CMD, BEML Expect to deliver the first AMCA prototype within 30 months The 5th AMCA prototype will be delivered by 2033 BEML has 30% share in consortium, Bharat Forge 50%, & Data Patterns 20% We are confident in delivering these orders; DRDO is placing strong confidence in us",
+      "has_media": false,
+      "version": "f341780ca7cddd66",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13850,
+      "posted_at": "2026-12-08T03:58:15+00:00",
+      "excerpt": "Adani Green Operationalises 3,510 MWh Battery Energy Storage System Projs At Khavda, Gujarat Operational Renewable Generation Capacity Reaches 20,762.7 MW, BESS Capacity At 10,142 MWh",
+      "has_media": true,
+      "version": "7a1cc9e49576d9fb",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137884,
+      "posted_at": "2026-12-08T03:56:57+00:00",
+      "excerpt": "SCALPING TRADE MAZDOCK Looks Good ABOVE 1970 SL 1930 Targets 15-30-45-60 points from entry Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers…",
+      "has_media": false,
+      "version": "1dcc208e297bf0b0",
+      "category": "watch",
+      "symbol_candidate": "MAZDOCK",
+      "stop_loss": 1930.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155680,
+      "posted_at": "2026-12-08T03:55:28+00:00",
+      "excerpt": "Now SOLAR IND 20000CE CMP 730-740 Support 670 For 850++ Option Buying",
+      "has_media": false,
+      "version": "9cbf28b5eaf05d58",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155679,
+      "posted_at": "2026-12-08T03:54:07+00:00",
+      "excerpt": "Now SOLAR IND 20000CE CMP 730-740 Support 670 For 850++ Option Buying",
+      "has_media": false,
+      "version": "9cbf28b5eaf05d58",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65408,
+      "posted_at": "2026-12-08T03:54:04+00:00",
+      "excerpt": "IZMO chart is looking good 😍 If volume rise it can hit 830-850 again Today",
+      "has_media": true,
+      "version": "75cff7a753ef0f39",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65407,
+      "posted_at": "2026-12-08T03:53:59+00:00",
+      "excerpt": "IZMO 5% up 🔥 🔥 very strong on chart",
+      "has_media": false,
+      "version": "73b1f592f5bb7f91",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155678,
+      "posted_at": "2026-12-08T03:53:18+00:00",
+      "excerpt": "OPTION BUYING VIEW DATA PATTERN 5000CE CMP 195+ SL 175 For 220",
+      "has_media": false,
+      "version": "bd3c4e00280fa1f5",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113627,
+      "posted_at": "2026-12-08T03:52:00+00:00",
+      "excerpt": "hdfc group seeing buying = bank / life / amc",
+      "has_media": false,
+      "version": "0d700c0129db8555",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155677,
+      "posted_at": "2026-12-08T03:51:19+00:00",
+      "excerpt": "OPTION BUYING VIEW DATA PATTERN 5000CE CMP 195+ SL 175 For 220",
+      "has_media": false,
+      "version": "bd3c4e00280fa1f5",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65403,
+      "posted_at": "2026-12-08T03:50:58+00:00",
+      "excerpt": "NIFTY green Auto ancillary very strong move Today",
+      "has_media": false,
+      "version": "9a4eab2408fd6ca4",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155676,
+      "posted_at": "2026-12-08T03:50:14+00:00",
+      "excerpt": "OPTION BUYING VIEW DATA PATTERN 5000CE CMP 195+ SL 175 For 220",
+      "has_media": false,
+      "version": "bd3c4e00280fa1f5",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113626,
+      "posted_at": "2026-12-08T03:48:53+00:00",
+      "excerpt": "britania ready for blast",
+      "has_media": false,
+      "version": "475f34f31bea9293",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155675,
+      "posted_at": "2026-12-08T03:47:46+00:00",
+      "excerpt": "SFC TECH CHART MUST Study",
+      "has_media": false,
+      "version": "ab469f81a9680860",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155674,
+      "posted_at": "2026-12-08T03:47:22+00:00",
+      "excerpt": "Equity Pick HEGAM CMP 373 Support 360 For 400+",
+      "has_media": false,
+      "version": "5268e89af152ed5c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113625,
+      "posted_at": "2026-12-08T03:38:42+00:00",
+      "excerpt": "Big Duty plans coming on gold and silver import in budget ???????",
+      "has_media": false,
+      "version": "6a49767a0ac8c883",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
+    {
+      "channel": "motilaloswalofficial",
+      "message_id": 18591,
+      "posted_at": "2026-12-08T03:33:32+00:00",
+      "excerpt": "3 Things tha decide market Today 📊 Market Update – 8 December 2026 🔴 GIFT NIFTY GIFT Nifty is trading around 25,976, down approximately 18 points (-0.07%), indicating a largely flat opening for Indian markets. Asian markets are trading mostly lower, following overnight weakness on Wall Street. Brent crude is trading around $89.23 per barrel, easing slightly and offering some relief on inflation concerns. 🌍 Global Cues US markets ended sharply lower on Monday. The Dow Jones declined 0.67%, the S&P 500 fell 1.02%, and Nasdaq dropped 1.49%, amid continued selling pressure in technology stocks. 📈 Options Data & Key Levels Nifty: 25700 - 26200 Sensex: 83500- 855000 Bank Nifty: 63500 - 65000 Motil",
+      "has_media": false,
+      "version": "22794f36822237a9",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T04:39:30.801676+00:00"
+    },
     {
       "channel": "GHANSHYAMTECH",
       "message_id": 44756,
@@ -30920,591 +31410,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113226,
-      "posted_at": "2026-11-27T04:10:29+00:00",
-      "excerpt": "budget wish list / sector to be focus defense = allocation may increase railways = new railway upgradation Banks = PSU bank merger / disinvestment Market BUZZ = INCOME TAX MAY GO = ONLY GST MAY REMAIN .... (this is buzz )",
-      "has_media": false,
-      "version": "bb699af0c67e7fac",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-27T05:45:56.633420+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155425,
-      "posted_at": "2026-11-27T04:10:00+00:00",
-      "excerpt": "GET TRADES WITH PROPER ENTRY AND EXIT levels only in PRIME TO GET YOUR PRIME ACCESS, PING @SG005 ✔️ ✔️",
-      "has_media": false,
-      "version": "99ad3600f377970f",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-27T05:45:56.633420+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65006,
-      "posted_at": "2026-11-27T04:09:56+00:00",
-      "excerpt": "Krishna defence 1170 to 1239 check out chart for 1300",
-      "has_media": false,
-      "version": "5c3278f1023f514d",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137497,
-      "posted_at": "2026-11-27T04:08:07+00:00",
-      "excerpt": "POSITIONAL TRADE RAYMOND LTD Looks Good ABOVE 1195 SL 1100 Targets  1250-1300-1350-1400 Hold few weeks Please consult your financial advisor before investing All research is for educational purposes only. Stock is ready to cross past barriers with…",
-      "has_media": false,
-      "version": "29563357b5279669",
-      "category": "watch",
-      "symbol_candidate": "LTD",
-      "stop_loss": 1100.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "RAYMOND LTD",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 1100.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-27T05:45:56.633420+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155424,
-      "posted_at": "2026-11-27T04:06:15+00:00",
-      "excerpt": "OPTION BUYING VIEW BSE 4000CE CMP 210 Support 180 For 230-250+",
-      "has_media": false,
-      "version": "20f2fc52113b4649",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155423,
-      "posted_at": "2026-11-27T04:05:40+00:00",
-      "excerpt": "ANGEL ONE 380CE CMP 13.7 Support 2 points",
-      "has_media": false,
-      "version": "ab6a9c59624537e7",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155422,
-      "posted_at": "2026-11-27T04:05:08+00:00",
-      "excerpt": "OPTION BUYING VIEW BSE 4000CE CMP 210 Support 180 For 230-250+",
-      "has_media": false,
-      "version": "20f2fc52113b4649",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13711,
-      "posted_at": "2026-11-27T04:03:28+00:00",
-      "excerpt": "#PROMO Option trading ke liye ye link badi mushkil se mila hai join now Zero to Hero big jackpot trade Join fast ⏩ NITFY-SENSEX-GOLD-SILVER ,SWING TRADING DAILY 4_5 CALLS & 24×7 CUSTOMER SUPPORT ALl MEMBERS JOIN FAST ROCKET GROUP FREE JOIN FAST ALL MEMBERS [link] [link] [link]",
-      "has_media": false,
-      "version": "392fd7d0b3c5cc82",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155420,
-      "posted_at": "2026-11-27T04:03:26+00:00",
-      "excerpt": "THE PRIME BULLISH MORNING 💪 #PRIMEPOWER",
-      "has_media": true,
-      "version": "994bf48a034b3585",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13710,
-      "posted_at": "2026-11-27T04:03:24+00:00",
-      "excerpt": "STOCKS WATCHLIST 🟢 POSITIVE • Coal India – Mahanadi Coalfields listing today. • NSE – RBI issues no-objection certificate for corporate bond index futures. • OmniTech Engineering – Bags order from BrahMos Aerospace. • SKF India – Completes capacity expansion at Haridwar plant. • Ashiana Housing – Announces senior living project in Chennai. • Leela Palaces, Lemon Tree, Apeejay Surrendra – Expansion announcements. • Ratnaveer Precision – Targets FY29 consolidated revenue of ₹3,914 Cr. • Hubtown – Ashish Kacholia entity buys 15 lakh shares. • Amagi Media Labs – Old Bridge (Kenneth Andrade) buys in block deal. • HEG Advanced Materials – Promoter buying. 🔴 NEGATIVE • IGI – Blackstone affiliate (p",
-      "has_media": false,
-      "version": "0476dbe76e9991b3",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-27T05:45:56.633420+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155419,
-      "posted_at": "2026-11-27T04:03:15+00:00",
-      "excerpt": "OPTION BUYING VIEW BSE 4000CE CMP 210 Support 180 For 230-250+",
-      "has_media": false,
-      "version": "20f2fc52113b4649",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113225,
-      "posted_at": "2026-11-27T04:02:04+00:00",
-      "excerpt": "BUDGET THEME PLAYING NOW = RAILWAYS / DEFENSE / PSE / PSU",
-      "has_media": false,
-      "version": "3670f0eba611c16d",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113224,
-      "posted_at": "2026-11-27T04:01:47+00:00",
-      "excerpt": "DEFENSE STOCKS NEXT SECTOR TO FOCUS",
-      "has_media": false,
-      "version": "343d697843149d8d",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155418,
-      "posted_at": "2026-11-27T03:58:22+00:00",
-      "excerpt": "OPTION BUYING VIEW SYRMA TECH 1500CE CMP 72-73 Support 60 For 88-97",
-      "has_media": false,
-      "version": "04bcf3eb7186b0e9",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65004,
-      "posted_at": "2026-11-27T03:58:21+00:00",
-      "excerpt": "Keep eyes on Krishna Defense 2.5% up 👀",
-      "has_media": true,
-      "version": "9e3981a1e7f5098d",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65003,
-      "posted_at": "2026-11-27T03:57:52+00:00",
-      "excerpt": "Krishna defence 1170 to 1194 keep eyes on chart",
-      "has_media": false,
-      "version": "b788a491c528d73c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113223,
-      "posted_at": "2026-11-27T03:57:16+00:00",
-      "excerpt": "DEFENSE STOCKS NEXT SECTOR TO FOCUS",
-      "has_media": false,
-      "version": "343d697843149d8d",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155417,
-      "posted_at": "2026-11-27T03:56:29+00:00",
-      "excerpt": "Selling pressure in market",
-      "has_media": false,
-      "version": "a40a35a6278b6e7f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113222,
-      "posted_at": "2026-11-27T03:56:21+00:00",
-      "excerpt": "RAILWAY STOCKS AS MENTIONED IN MORNING ... FOCUS SEEING STRONG BUYING",
-      "has_media": false,
-      "version": "233cace6494ed5f5",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65002,
-      "posted_at": "2026-11-27T03:56:03+00:00",
-      "excerpt": "Defence sector is picking momentum",
-      "has_media": false,
-      "version": "afc7678fb1d019fd",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "motilaloswalofficial",
-      "message_id": 18566,
-      "posted_at": "2026-11-27T03:55:27+00:00",
-      "excerpt": "📊 3 Things That Will Decide the Market Today 🔴 GIFT NIFTY (Gift City Cues) Gift Nifty is flat to marginally lower, indicating a muted opening. Record FII buying of ₹1.28 lakh crore this month may support sentiment, while rising crude near $97/bbl remains a concern. Retail, IT, realty and metal stocks are in focus. 🌍 Macro / Global Cues US markets were closed for Thanksgiving, with futures gaining up to 1% ahead of a shortened session. Asian markets rose up to 1%, while European markets rebounded over 2% on renewed buying in technology, banking and mining stocks. Gold traded near $3,580/oz, while Middle East tensions pushed crude higher; investors will track US trade data and European inflati",
-      "has_media": false,
-      "version": "7d80b8b1b585d04b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65001,
-      "posted_at": "2026-11-27T03:54:49+00:00",
-      "excerpt": "Defence sector is picking momentum",
-      "has_media": false,
-      "version": "afc7678fb1d019fd",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113221,
-      "posted_at": "2026-11-27T03:51:03+00:00",
-      "excerpt": "adani group stocks focus",
-      "has_media": false,
-      "version": "ccbca99f8000792b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65000,
-      "posted_at": "2026-11-27T03:50:03+00:00",
-      "excerpt": "Texmaco secured a Rs. 55.63 crore wagon order.",
-      "has_media": false,
-      "version": "9238dbe62799c595",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44609,
-      "posted_at": "2026-11-27T03:48:28+00:00",
-      "excerpt": "💎 INTERNATIONAL GEMOLOGICAL INSTITUTE (IGI) 📅 27 NOVEMBER 2026 🔻 PROMOTER STAKE SALE Promoter BCP Asia II Topco plans to sell 1.55% stake यानी 67.16 lakh shares through block deals. 📊 SHAREHOLDING IMPACT Promoter holding 76.55% से घटकर 75% या उससे नीचे आने की उम्मीद. यह sale minimum public shareholding norms को पूरा करने के लिए है. 📈 Q2 FY27 RESULTS 🟢 Net Profit - ₹185.8 Cr | +43.14% YoY 🟢 Revenue - ₹398 Cr | +31% YoY 📌 KEY UPDATE Block deal transaction 25 November से 7 trading days के भीतर complete होने की उम्मीद है. Sale वाले दिनों में promoter group IGI shares नहीं खरीदेगा. Source: Economic Times",
-      "has_media": false,
-      "version": "91b4705e63629ae0",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "INTERNATIONAL GEMOLOGICAL INSTITUTE",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-27T05:45:56.633420+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155416,
-      "posted_at": "2026-11-27T03:48:05+00:00",
-      "excerpt": "POSITIONAL VIEW COFORGE 2000CE CMP 77-78 SUPPORT 50 FOR 110+",
-      "has_media": false,
-      "version": "557a06f91d560969",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155415,
-      "posted_at": "2026-11-27T03:47:37+00:00",
-      "excerpt": "SMT Solid SETUP",
-      "has_media": false,
-      "version": "a12011037d95b886",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113220,
-      "posted_at": "2026-11-27T03:47:19+00:00",
-      "excerpt": "adani group stocks focus",
-      "has_media": false,
-      "version": "ccbca99f8000792b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13709,
-      "posted_at": "2026-11-27T03:43:46+00:00",
-      "excerpt": "ORDER WINS RECAP | NOVEMBER 26, 2026 • PATELENG – ₹1,441.04 Cr hydroelectric project. • LCCPROJECT – JV bags ₹728.51 Cr EPC irrigation contract. • JYOTISTRUC – ₹272 Cr transmission line project. • SRM – ₹111.16 Cr NHAI road contract. • WALCHANNAG – ₹18.46 Cr domestic defence launch system order. • WAAREERTL – 120 MWp turnkey EPC order. • EMSLIMITED – ₹25.96 Cr NHAI fee collection and maintenance contract. • TEXRAIL – ₹55.63 Cr wagon order. • ORIRAIL – ₹4.11 Cr ICF order. • ZAGGLE – 5-year expense management contract with Infosys. • OMNI – Development order from BrahMos Aerospace. • PARKHOTELS – 5-star hotel contract in Meghalaya (value undisclosed). • BANSALWIRE – Trial order for Steel Tyre ",
-      "has_media": false,
-      "version": "215c2c958d8bf119",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "PATELENG",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-27T06:50:14.810635+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113219,
-      "posted_at": "2026-11-27T03:43:25+00:00",
-      "excerpt": "will dip get bought out ?",
-      "has_media": false,
-      "version": "9f83584f5568dc4b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64999,
-      "posted_at": "2026-11-27T03:43:16+00:00",
-      "excerpt": "Gift nifty is indicating 100 points gap down opening. Nifty if goes above 26000 & sustains then may try to test ATH 👍 Now DIis also started buying with Fiis so keep eyes on small & midcap stocks it may pick momentum 👀",
-      "has_media": true,
-      "version": "0056a60dc1a4b7df",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155414,
-      "posted_at": "2026-11-27T03:38:34+00:00",
-      "excerpt": "FOCUS On Metal Stocks",
-      "has_media": false,
-      "version": "f0f05f8097c5af8b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155413,
-      "posted_at": "2026-11-27T03:29:22+00:00",
-      "excerpt": "APL Apollo Tubes को क्या तोड़ा है? 20–25% Upside के लिए इसमें Accumulation शुरू करें।",
-      "has_media": true,
-      "version": "d25f832e028e9a1b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155412,
-      "posted_at": "2026-11-27T03:26:52+00:00",
-      "excerpt": "SMT Solid SETUP",
-      "has_media": true,
-      "version": "3ee16fd6c3a3e865",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 64998,
-      "posted_at": "2026-11-27T03:25:35+00:00",
-      "excerpt": "Gift nifty is indicating 100 points gap down opening. Nifty if goes above 26000 & sustains then may try to test ATH 👍 Now DIis also started buying with Fiis so keep eyes on small & midcap stocks it may pick momentum 👀",
-      "has_media": false,
-      "version": "fcda9f695e29322a",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155411,
-      "posted_at": "2026-11-27T03:24:57+00:00",
-      "excerpt": "Silver 5% up Copper 4% up",
-      "has_media": false,
-      "version": "c470c12e55a59092",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13707,
-      "posted_at": "2026-11-27T03:24:52+00:00",
-      "excerpt": "💐 GOOD MORNING 😊 🙏 🌄",
-      "has_media": false,
-      "version": "f064367430620c51",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13708,
-      "posted_at": "2026-11-27T03:24:52+00:00",
-      "excerpt": "SEBI SOCIAL MEDIA MANDATE & MANDATORY DISCLAIMER AS REQUIRED BY SEBI KIND ATTENTION OF ALL MEMBERS Disclaimer from Admins as per SEBI norms: Equity Investment are subject to 100% market risks. Refer your financial consultant advice before Investing. This group/channel is only for Educational and Learning, Knowledge Purposes. Admins have no responsibility for your intended decision & financial losses. Keep calculated & always analyzed your cash position and risk bearing capacity before following msg of our group postings. Stock market investments are VERY RISKY and being part of this group, you agree that you understand the Market risks involved. Profits and Losses are part of Share market. K",
-      "has_media": false,
-      "version": "10b65f956b8430d8",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-27T04:40:05.186308+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-27T06:50:14.810635+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44608,
-      "posted_at": "2026-11-27T03:10:42+00:00",
-      "excerpt": "📊 BULK & BLOCK DEALS 📅 27 NOVEMBER 2026 🔻 SCHAEFFLER INDIA Promoter ने 6.5% stake यानी 1.01 Cr shares ₹3,548.8 Cr में बेचे. Deal price ₹3,493 प्रति share. 🔻 AMAGI MEDIA LABS Norwest Venture Partners ने 2.15% stake ₹262.44 Cr में बेची. Deal price ₹554 प्रति share. 🔻 ALKEM LABORATORIES Promoter Seema Singh ने 0.3% stake ₹182.03 Cr में बेची. 🔻 LG ELECTRONICS INDIA Promoter ने 2% stake ₹2,396.44 Cr में बेची. Holding 85% से घटकर 83%. 🔻 IIFL FINANCE Smallcap World Fund ने 1.31% stake ₹337.04 Cr में बेची. UBS ने 1.01% stake खरीदी. 🟢 RATNAVEER PRECISION ENGINEERING Nomura Singapore ने 7.5 lakh shares ₹30.3 Cr में खरीदे. ━━━━━━━━━━━━━━━━━━ 🏛 LISTING UPDATE 🔹 MAINBOARD - Mahanadi Coalfields 🔹 SME - Wa",
-      "has_media": false,
-      "version": "e2a46937b66a725f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T03:23:17.952851+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44607,
-      "posted_at": "2026-11-27T03:04:21+00:00",
-      "excerpt": "🌍 GLOBAL MARKET UPDATE 📅 27 NOVEMBER 2026 🔴 GIFT NIFTY 25,961 पर trade कर रहा है. करीब 71 points यानी 0.27% की गिरावट से Sensex और Nifty की muted opening के संकेत. 🌏 ASIAN MARKETS 🟢 KOSPI - करीब 2% ऊपर 🟢 Nikkei - 0.7% ऊपर 🔴 CSI 300 - 0.2% नीचे 🇺🇸 US MARKET FUTURES 🟢 S&P 500 Futures - +0.8% 🟢 Nasdaq Futures - +1% 💰 FII DII BUYING FIIs ने ₹5,843 Cr की net buying की. DIIs ने भी ₹5,630 Cr की net buying की. 🛢 CRUDE OIL Brent Crude $96.14 प्रति barrel पर. Geopolitical tensions के बीच इस हफ्ते करीब 3.9% की तेजी. 📌 MARKET TRIGGER Global markets में recovery के संकेत और लगातार FII buying से domestic market को support मिल रहा है. वहीं elevated crude prices एक चिंता का विषय बने हुए हैं. Nifty के लिए 26",
-      "has_media": false,
-      "version": "dbc386cc4db4f348",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T03:23:17.952851+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44606,
-      "posted_at": "2026-11-27T02:59:47+00:00",
-      "excerpt": "📈 STOCKS TO WATCH TODAY 📅 27 NOVEMBER 2026 🔹 INTERNATIONAL GEMOLOGICAL INSTITUTE Blackstone-backed promoter 1.55% stake यानी 67.16 lakh shares block deals के जरिए बेचने की तैयारी में. 🔹 LEMON TREE HOTELS Pali में Keys Select hotel शुरू. Maharashtra portfolio में अब 17 operational hotels और 15 properties pipeline में. 🔹 TATA MOTORS CV ACGL buyback के बाद Tata Motors की holding 48.98% से बढ़कर 50.17% हुई. ACGL अब subsidiary बन गई. 🔹 BRAINBEES SOLUTIONS Swara Baby Products का ₹800 Cr IPO 2 December से खुलेगा. Price band ₹105–111. 🔹 WAAREE RENEWABLE 120 MWp turnkey project के लिए Letter of Award मिला. 🔹 URBAN COMPANY Native Ultra और Ultra Air के साथ AC segment में entry. 🔹 ABS MARINE SERVICES ON",
-      "has_media": false,
-      "version": "d9d71c8a442b6c5a",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-11-27T03:23:17.952851+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-27T03:23:17.952851+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44605,
-      "posted_at": "2026-11-27T02:54:10+00:00",
-      "excerpt": "📊 FII DII CASH ACTIVITY 📅 26 NOVEMBER 2026 🌍 FII CASH MARKET 🟢 Buy: ₹17,880 Cr 🔴 Sell: ₹12,036 Cr ✅ Net Buying: +₹5,843 Cr 🇮🇳 DII CASH MARKET 🟢 Buy: ₹24,353 Cr 🔴 Sell: ₹18,722 Cr ✅ Net Buying: +₹5,631 Cr 📌 MARKET INSIGHT FIIs और DIIs दोनों ने 26 November को cash market में net buying की। दोनों की combined net buying ₹11,474 Cr रही।",
-      "has_media": false,
-      "version": "06496d4340568a55",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-27T03:23:17.952851+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-27T03:23:17.952851+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137496,
-      "posted_at": "2026-11-27T02:44:07+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 6 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "6046d4738542d914",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T03:23:17.952851+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137494,
-      "posted_at": "2026-11-27T02:43:32+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-27T03:23:17.952851+00:00"
     }
   ]
 }
