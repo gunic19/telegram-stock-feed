@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T10:44:20.861575+00:00",
+  "updated_at": "2026-12-08T11:46:36.108041+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-08T04:39:30.801676+00:00",
@@ -9758,10 +9758,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137925,
+      "newest_id": 137926,
       "gap_detected": false,
-      "checked_at": "2026-12-08T10:44:20.861575+00:00",
-      "last_success": "2026-12-08T10:44:20.861575+00:00"
+      "checked_at": "2026-12-08T11:46:36.108041+00:00",
+      "last_success": "2026-12-08T11:46:36.108041+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9769,8 +9769,8 @@
       "pages": 1,
       "newest_id": 18592,
       "gap_detected": false,
-      "checked_at": "2026-12-08T10:44:20.861575+00:00",
-      "last_success": "2026-12-08T10:44:20.861575+00:00"
+      "checked_at": "2026-12-08T11:46:36.108041+00:00",
+      "last_success": "2026-12-08T11:46:36.108041+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9778,8 +9778,8 @@
       "pages": 1,
       "newest_id": 44773,
       "gap_detected": false,
-      "checked_at": "2026-12-08T10:44:20.861575+00:00",
-      "last_success": "2026-12-08T10:44:20.861575+00:00"
+      "checked_at": "2026-12-08T11:46:36.108041+00:00",
+      "last_success": "2026-12-08T11:46:36.108041+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9787,8 +9787,8 @@
       "pages": 1,
       "newest_id": 113654,
       "gap_detected": false,
-      "checked_at": "2026-12-08T10:44:20.861575+00:00",
-      "last_success": "2026-12-08T10:44:20.861575+00:00"
+      "checked_at": "2026-12-08T11:46:36.108041+00:00",
+      "last_success": "2026-12-08T11:46:36.108041+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9796,8 +9796,8 @@
       "pages": 1,
       "newest_id": 155701,
       "gap_detected": false,
-      "checked_at": "2026-12-08T10:44:20.861575+00:00",
-      "last_success": "2026-12-08T10:44:20.861575+00:00"
+      "checked_at": "2026-12-08T11:46:36.108041+00:00",
+      "last_success": "2026-12-08T11:46:36.108041+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9805,8 +9805,8 @@
       "pages": 1,
       "newest_id": 65458,
       "gap_detected": false,
-      "checked_at": "2026-12-08T10:44:20.861575+00:00",
-      "last_success": "2026-12-08T10:44:20.861575+00:00"
+      "checked_at": "2026-12-08T11:46:36.108041+00:00",
+      "last_success": "2026-12-08T11:46:36.108041+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9814,8 +9814,8 @@
       "pages": 1,
       "newest_id": 13865,
       "gap_detected": false,
-      "checked_at": "2026-12-08T10:44:20.861575+00:00",
-      "last_success": "2026-12-08T10:44:20.861575+00:00"
+      "checked_at": "2026-12-08T11:46:36.108041+00:00",
+      "last_success": "2026-12-08T11:46:36.108041+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9823,22 +9823,33 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-08T10:44:20.861575+00:00",
+      "checked_at": "2026-12-08T11:46:36.108041+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-08",
-    "requests_today": 7,
+    "requests_today": 8,
     "cooldown_until": null,
-    "last_success": "2026-12-08T10:44:20.861575+00:00",
-    "last_attempt": "2026-12-08T10:44:20.861575+00:00",
+    "last_success": "2026-12-08T11:46:36.108041+00:00",
+    "last_attempt": "2026-12-08T11:46:36.108041+00:00",
     "last_error": null,
-    "pending": 11,
+    "pending": 3,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 137926,
+      "posted_at": "2026-12-08T11:35:43+00:00",
+      "excerpt": "🚀 BOSCHLTD DEC 55000 CE – TRADE UPDATE On 1st December and 2nd December 2026, we shared the following Call Option positions with our Premium Research Group (Premium Club) members associated with our paid advisory service. 📌 Entry Details 🔹 1st December 2026:…",
+      "has_media": false,
+      "version": "b972502f062f44f0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T11:46:36.108041+00:00"
+    },
     {
       "channel": "GHANSHYAMTECH",
       "message_id": 44773,
@@ -10079,7 +10090,18 @@
       "version": "c3ad051675c53b5e",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T09:42:16.554145+00:00"
+      "observed_at": "2026-12-08T09:42:16.554145+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "BOSCHLTD",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-08T11:46:36.108041+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -10090,7 +10112,18 @@
       "version": "ada5689cb0353b3c",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T09:42:16.554145+00:00"
+      "observed_at": "2026-12-08T09:42:16.554145+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "Jindalsteel",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-08T11:46:36.108041+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10101,7 +10134,18 @@
       "version": "57014eff820b040a",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T09:42:16.554145+00:00"
+      "observed_at": "2026-12-08T09:42:16.554145+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "COFORGE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-08T11:46:36.108041+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -10431,7 +10475,18 @@
       "version": "3c069f58b3dc096e",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T08:18:18.150435+00:00"
+      "observed_at": "2026-12-08T08:18:18.150435+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "INFY",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-08T11:46:36.108041+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10486,7 +10541,18 @@
       "version": "fbe8a208494a8998",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T08:18:18.150435+00:00"
+      "observed_at": "2026-12-08T08:18:18.150435+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "BHEL",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-08T11:46:36.108041+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -10541,7 +10607,18 @@
       "version": "9f36f9edb9d68de5",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-08T08:18:18.150435+00:00"
+      "observed_at": "2026-12-08T08:18:18.150435+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-08T11:46:36.108041+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -10585,7 +10662,18 @@
       "version": "bd9410de66ae9a6b",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T08:18:18.150435+00:00"
+      "observed_at": "2026-12-08T08:18:18.150435+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "DIACAB",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-08T11:46:36.108041+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -10596,7 +10684,18 @@
       "version": "27872837445fe528",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T08:18:18.150435+00:00"
+      "observed_at": "2026-12-08T08:18:18.150435+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "DIACAB",
+        "entry_as_posted": 392.0,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-08T11:46:36.108041+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -31328,28 +31427,6 @@
         "kind": "noise",
         "side": "NONE",
         "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-27T10:35:14.094673+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113258,
-      "posted_at": "2026-11-27T10:30:04+00:00",
-      "excerpt": "Sportking tgt 240/50+ positional right now 186/88",
-      "has_media": false,
-      "version": "74ec77c001e03e2d",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-27T10:35:14.094673+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "Sportking",
         "entry_as_posted": null,
         "first_target": null,
         "stop_loss": null,
