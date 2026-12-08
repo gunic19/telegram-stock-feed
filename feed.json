@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T12:53:03.843556+00:00",
+  "updated_at": "2026-12-08T14:23:22.344633+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-08T04:39:30.801676+00:00",
@@ -9758,10 +9758,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137926,
+      "newest_id": 137931,
       "gap_detected": false,
-      "checked_at": "2026-12-08T12:53:03.843556+00:00",
-      "last_success": "2026-12-08T12:53:03.843556+00:00"
+      "checked_at": "2026-12-08T14:23:22.344633+00:00",
+      "last_success": "2026-12-08T14:23:22.344633+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9769,8 +9769,8 @@
       "pages": 1,
       "newest_id": 18593,
       "gap_detected": false,
-      "checked_at": "2026-12-08T12:53:03.843556+00:00",
-      "last_success": "2026-12-08T12:53:03.843556+00:00"
+      "checked_at": "2026-12-08T14:23:22.344633+00:00",
+      "last_success": "2026-12-08T14:23:22.344633+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9778,17 +9778,17 @@
       "pages": 1,
       "newest_id": 44773,
       "gap_detected": false,
-      "checked_at": "2026-12-08T12:53:03.843556+00:00",
-      "last_success": "2026-12-08T12:53:03.843556+00:00"
+      "checked_at": "2026-12-08T14:23:22.344633+00:00",
+      "last_success": "2026-12-08T14:23:22.344633+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113656,
+      "newest_id": 113659,
       "gap_detected": false,
-      "checked_at": "2026-12-08T12:53:03.843556+00:00",
-      "last_success": "2026-12-08T12:53:03.843556+00:00"
+      "checked_at": "2026-12-08T14:23:22.344633+00:00",
+      "last_success": "2026-12-08T14:23:22.344633+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9796,26 +9796,26 @@
       "pages": 1,
       "newest_id": 155701,
       "gap_detected": false,
-      "checked_at": "2026-12-08T12:53:03.843556+00:00",
-      "last_success": "2026-12-08T12:53:03.843556+00:00"
+      "checked_at": "2026-12-08T14:23:22.344633+00:00",
+      "last_success": "2026-12-08T14:23:22.344633+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65459,
+      "newest_id": 65460,
       "gap_detected": false,
-      "checked_at": "2026-12-08T12:53:03.843556+00:00",
-      "last_success": "2026-12-08T12:53:03.843556+00:00"
+      "checked_at": "2026-12-08T14:23:22.344633+00:00",
+      "last_success": "2026-12-08T14:23:22.344633+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13866,
+      "newest_id": 13867,
       "gap_detected": false,
-      "checked_at": "2026-12-08T12:53:03.843556+00:00",
-      "last_success": "2026-12-08T12:53:03.843556+00:00"
+      "checked_at": "2026-12-08T14:23:22.344633+00:00",
+      "last_success": "2026-12-08T14:23:22.344633+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9823,22 +9823,110 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-08T12:53:03.843556+00:00",
+      "checked_at": "2026-12-08T14:23:22.344633+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-08",
-    "requests_today": 9,
-    "cooldown_until": null,
+    "requests_today": 10,
+    "cooldown_until": "2026-12-08T15:23:22.344633+00:00",
     "last_success": "2026-12-08T12:53:03.843556+00:00",
-    "last_attempt": "2026-12-08T12:53:03.843556+00:00",
-    "last_error": null,
-    "pending": 0,
-    "status": "ok",
-    "message": "AI processed 5/5 shortlisted posts; outputs unverified."
+    "last_attempt": "2026-12-08T14:23:22.344633+00:00",
+    "last_error": "HTTP 503",
+    "pending": 8,
+    "status": "error",
+    "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65460,
+      "posted_at": "2026-12-08T14:16:37+00:00",
+      "excerpt": "🇮🇳 GOLDEN TIME FOR INDIA 🤗 Saudi Arabia: ~$8–10/barrel discount Russia: ~$4–6/barrel discount 🔥 Oil suppliers are competing aggressively for India’s market. Lower crude prices = positive for India’s import bill, inflation & oil marketing companies.",
+      "has_media": false,
+      "version": "7b6fac61786014df",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113659,
+      "posted_at": "2026-12-08T13:58:22+00:00",
+      "excerpt": "Textile Jewellery Sea food Engineering Leather Stocks in focus",
+      "has_media": false,
+      "version": "971af2a75a161665",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113658,
+      "posted_at": "2026-12-08T13:57:57+00:00",
+      "excerpt": "Market new HIGH 💥 🤔 🤐",
+      "has_media": false,
+      "version": "e57d4c0037b648f3",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113657,
+      "posted_at": "2026-12-08T13:57:35+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137931,
+      "posted_at": "2026-12-08T13:55:52+00:00",
+      "excerpt": "🔥 Today's Informative Youtube Video Out ✅ StockPro | Nifty & Bank Nifty: 3 Stock Case Studies, Explained [link]",
+      "has_media": false,
+      "version": "65a089ac763060ea",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137930,
+      "posted_at": "2026-12-08T13:43:04+00:00",
+      "excerpt": "🔥 Today's Informative Youtube Video Out ✅ StockPro | Nifty & Bank Nifty: 3 Stock Case Studies, Explained [link]",
+      "has_media": false,
+      "version": "65a089ac763060ea",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13867,
+      "posted_at": "2026-12-08T13:23:45+00:00",
+      "excerpt": "📊 FII DII ACTIVITY – 08 DEC 2026 🟢 DII NET BUY: ₹14,879.40 Cr 🔴 FII/FPI NET SELL: ₹10,230.39 Cr 🟢 TOTAL NET BUY: ₹4,649.01 Cr",
+      "has_media": false,
+      "version": "2ec66063ca526f1c",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137929,
+      "posted_at": "2026-12-08T13:01:35+00:00",
+      "excerpt": "🔥 FIRST COME, FIRST SERVED – REGISTER NOW TO SECURE YOUR SEAT! IF YOU WANT TO ENROLL FOR PREMIUM RESEARCH SERVICES- CONTACT OUR TEAM NOW ONCE AGAIN OPENING SLOTS FOR DECEMBER MONTH FOR VERY SHORT DURATION AND LIMITED SEATS 📞 Contact StockPro Team: [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "b4b2c05229b77bfb",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
+    },
     {
       "channel": "stockmarketadviser91",
       "message_id": 13866,
@@ -9953,6 +10041,17 @@
       "channel": "STOCKGAINERSS",
       "message_id": 155701,
       "posted_at": "2026-12-08T09:57:03+00:00",
+      "excerpt": "Perfect BTST CP PLUS CMP 4500 Support 4440 For 4550-4600+ Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
+      "has_media": false,
+      "version": "00ae69916d9ab4cf",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155701,
+      "posted_at": "2026-12-08T09:57:03+00:00",
       "excerpt": "Perfect BTST CP PLUS CMP 4500 Support 4440 For 4550-4600+",
       "has_media": false,
       "version": "0ea5a17a970bfd18",
@@ -9981,6 +10080,17 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-08T10:44:20.861575+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155700,
+      "posted_at": "2026-12-08T09:44:49+00:00",
+      "excerpt": "Perfect BTST CP PLUS CMP 4500 Support 4440 For 4550-4600+ Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
+      "has_media": false,
+      "version": "00ae69916d9ab4cf",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
     },
     {
       "channel": "STOCKGAINERSS",
@@ -10102,6 +10212,17 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-08T09:42:16.554145+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155697,
+      "posted_at": "2026-12-08T09:17:59+00:00",
+      "excerpt": "Perfect BTST CP PLUS CMP 4500 Support 4440 For 4550-4600+ Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
+      "has_media": false,
+      "version": "00ae69916d9ab4cf",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
     },
     {
       "channel": "STOCKGAINERSS",
@@ -10756,6 +10877,17 @@
       "channel": "STOCKGAINERSS",
       "message_id": 155688,
       "posted_at": "2026-12-08T06:55:27+00:00",
+      "excerpt": "Again OPTION BUYING VIEW SYRMA TECH 1700CE CMP 58 Support 45 For 70-85 Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
+      "has_media": false,
+      "version": "e22e7e91f42b9b2f",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155688,
+      "posted_at": "2026-12-08T06:55:27+00:00",
       "excerpt": "Again OPTION BUYING VIEW SYRMA TECH 1700CE CMP 58 Support 45 For 70-85",
       "has_media": false,
       "version": "a15794af390984aa",
@@ -10784,6 +10916,17 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-12-08T11:46:36.108041+00:00"
       }
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155686,
+      "posted_at": "2026-12-08T06:49:19+00:00",
+      "excerpt": "MOMENTUM SWING TRADE Breakout Stock DIACAB CMP 392 Support 367 For 450-500+ Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
+      "has_media": false,
+      "version": "7949212fed0408fd",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
     },
     {
       "channel": "STOCKGAINERSS",
@@ -11112,6 +11255,17 @@
       "channel": "STOCKGAINERSS",
       "message_id": 155684,
       "posted_at": "2026-12-08T05:52:21+00:00",
+      "excerpt": "Now SOLAR IND 20000CE CMP 730-740 Support 670 For 850++ Option Buying Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
+      "has_media": false,
+      "version": "70c94c78a63bec26",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155684,
+      "posted_at": "2026-12-08T05:52:21+00:00",
       "excerpt": "Now SOLAR IND 20000CE CMP 730-740 Support 670 For 850++ Option Buying",
       "has_media": false,
       "version": "9cbf28b5eaf05d58",
@@ -11151,6 +11305,17 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-08T06:49:58.505565+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155682,
+      "posted_at": "2026-12-08T05:46:16+00:00",
+      "excerpt": "Equity Pick HEGAM CMP 373 Support 360 For 400+ Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
+      "has_media": false,
+      "version": "1ce7077c9945c113",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-08T14:23:22.344633+00:00"
     },
     {
       "channel": "STOCKGAINERSS",
@@ -31290,193 +31455,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-27T18:09:37.943840+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137540,
-      "posted_at": "2026-11-27T16:01:45+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 3 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "af4ac1bdd6576dba",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T16:05:09.931552+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155455,
-      "posted_at": "2026-11-27T14:40:53+00:00",
-      "excerpt": "Update GOLDM 130000CE 65 to 25 40 points profit 4000/+ per 10 lots 122000PE 110 to 100 +10 points 1000 profit per 10 lots 127000CE 110 to 35 +80 points 8000 profit per 10 lots 4000+1000-8000=13000 profit so Far 10 Lots 130 00++ 🔥 🔥 profit not bad Book Full Profit 🔥",
-      "has_media": false,
-      "version": "f1d96f6c1521a89a",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-27T14:58:40.720997+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "GOLDM",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-27T14:58:40.720997+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155454,
-      "posted_at": "2026-11-27T14:40:52+00:00",
-      "excerpt": "MARKET HOURS CLOSED WE WILL CONTINUE HERE 💪 ⬇️",
-      "has_media": false,
-      "version": "1c4ed6648d609b84",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T14:58:40.720997+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137536,
-      "posted_at": "2026-11-27T14:32:16+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 3 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "af4ac1bdd6576dba",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T14:58:40.720997+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137534,
-      "posted_at": "2026-11-27T14:31:56+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-27T14:58:40.720997+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155453,
-      "posted_at": "2026-11-27T14:30:11+00:00",
-      "excerpt": "MOMENTUM STOCK SWING VIEW SHUKRA PHARMA CMP 74 Support 60 For 90-118",
-      "has_media": false,
-      "version": "9b48ed9f798b2241",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T14:58:40.720997+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65027,
-      "posted_at": "2026-11-27T13:46:26+00:00",
-      "excerpt": "Gold rises over +4% and silver surges +10% as dip buyers continue to rotate into precious metals.",
-      "has_media": false,
-      "version": "51f779f70ec94bdd",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T13:57:02.432211+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137533,
-      "posted_at": "2026-11-27T13:04:53+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 3 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "af4ac1bdd6576dba",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T13:57:02.432211+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13723,
-      "posted_at": "2026-11-27T12:14:54+00:00",
-      "excerpt": "ADANI GROUP – FY27 CAPEX & BORROWING PLANS Adani Group CFO outlined the following plans: - ₹2.2 lakh crore targeted investment in FY27 towards capital expenditure. - Adani Airports: Demerger to be made ready in 2027. - Adani Power: Expected to become a large issuer in the domestic rupee debt market in the coming years. - Adani Ports: Likely to tap the public dollar bond market in FY28, including potential 20-year dollar bonds. - Borrowing Mix: Targeting 80% borrowing from domestic markets and 20% from global markets. - Borrowing Target: ₹1.3–1.4 lakh crore each in FY27 and FY28.",
-      "has_media": false,
-      "version": "6f4ac30ee8a00c99",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-27T12:35:25.099096+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "ADANI GROUP",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-27T12:35:25.099096+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137532,
-      "posted_at": "2026-11-27T12:02:38+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 3 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "af4ac1bdd6576dba",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T12:35:25.099096+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137530,
-      "posted_at": "2026-11-27T12:02:08+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-27T12:35:25.099096+00:00"
-    },
-    {
-      "channel": "motilaloswalofficial",
-      "message_id": 18570,
-      "posted_at": "2026-11-27T10:51:59+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-27T11:31:33.288254+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113266,
-      "posted_at": "2026-11-27T10:34:13+00:00",
-      "excerpt": "1",
-      "has_media": false,
-      "version": "a540c6684a22b535",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-27T10:35:14.094673+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113265,
-      "posted_at": "2026-11-27T10:34:11+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-27T10:35:14.094673+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113263,
-      "posted_at": "2026-11-27T10:34:09+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-27T10:35:14.094673+00:00"
     }
   ]
 }
