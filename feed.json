@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T17:53:01.610363+00:00",
+  "updated_at": "2026-12-09T19:03:46.785702+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-09T04:55:56.774438+00:00",
@@ -9758,10 +9758,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137989,
+      "newest_id": 137990,
       "gap_detected": false,
-      "checked_at": "2026-12-09T17:53:01.610363+00:00",
-      "last_success": "2026-12-09T17:53:01.610363+00:00"
+      "checked_at": "2026-12-09T19:03:46.785702+00:00",
+      "last_success": "2026-12-09T19:03:46.785702+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9769,8 +9769,8 @@
       "pages": 1,
       "newest_id": 18594,
       "gap_detected": false,
-      "checked_at": "2026-12-09T17:53:01.610363+00:00",
-      "last_success": "2026-12-09T17:53:01.610363+00:00"
+      "checked_at": "2026-12-09T19:03:46.785702+00:00",
+      "last_success": "2026-12-09T19:03:46.785702+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9778,8 +9778,8 @@
       "pages": 1,
       "newest_id": 44793,
       "gap_detected": false,
-      "checked_at": "2026-12-09T17:53:01.610363+00:00",
-      "last_success": "2026-12-09T17:53:01.610363+00:00"
+      "checked_at": "2026-12-09T19:03:46.785702+00:00",
+      "last_success": "2026-12-09T19:03:46.785702+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9787,8 +9787,8 @@
       "pages": 1,
       "newest_id": 113703,
       "gap_detected": false,
-      "checked_at": "2026-12-09T17:53:01.610363+00:00",
-      "last_success": "2026-12-09T17:53:01.610363+00:00"
+      "checked_at": "2026-12-09T19:03:46.785702+00:00",
+      "last_success": "2026-12-09T19:03:46.785702+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9796,26 +9796,26 @@
       "pages": 1,
       "newest_id": 155733,
       "gap_detected": false,
-      "checked_at": "2026-12-09T17:53:01.610363+00:00",
-      "last_success": "2026-12-09T17:53:01.610363+00:00"
+      "checked_at": "2026-12-09T19:03:46.785702+00:00",
+      "last_success": "2026-12-09T19:03:46.785702+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65513,
+      "newest_id": 65515,
       "gap_detected": false,
-      "checked_at": "2026-12-09T17:53:01.610363+00:00",
-      "last_success": "2026-12-09T17:53:01.610363+00:00"
+      "checked_at": "2026-12-09T19:03:46.785702+00:00",
+      "last_success": "2026-12-09T19:03:46.785702+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13897,
+      "newest_id": 13898,
       "gap_detected": false,
-      "checked_at": "2026-12-09T17:53:01.610363+00:00",
-      "last_success": "2026-12-09T17:53:01.610363+00:00"
+      "checked_at": "2026-12-09T19:03:46.785702+00:00",
+      "last_success": "2026-12-09T19:03:46.785702+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9823,7 +9823,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-09T17:53:01.610363+00:00",
+      "checked_at": "2026-12-09T19:03:46.785702+00:00",
       "last_success": null
     }
   },
@@ -9835,10 +9835,43 @@
     "last_attempt": "2026-12-09T17:53:01.610363+00:00",
     "last_error": null,
     "pending": 0,
-    "status": "ok",
-    "message": "AI processed 8/8 shortlisted posts; outputs unverified."
+    "status": "idle",
+    "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13898,
+      "posted_at": "2026-12-09T18:10:15+00:00",
+      "excerpt": "📢 PROMOTION DISCLAIMER Kabhi-kabhi main apne Telegram par WhatsApp/Telegram channels ki paid promotional posts share karta hoon. Ye channels mere own nahi hote, sirf Paid promotion hota hai.",
+      "has_media": false,
+      "version": "faa01ad15e6dd1df",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T19:03:46.785702+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65515,
+      "posted_at": "2026-12-09T18:04:12+00:00",
+      "excerpt": "I have shared a short analysis on the India EU FTA(Free Trade Agreement) If i get more than 100 likes then i will share beneficiaries stocks and as well 😊 Don't miss to check & bookmark 🔖 [link]",
+      "has_media": false,
+      "version": "5a7a3c9edd9eca7e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T19:03:46.785702+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137990,
+      "posted_at": "2026-12-09T17:54:57+00:00",
+      "excerpt": "🚀 HUGE RESPONSE TO STOCKPRO PREMIUM RESEARCH GROUP (PREMIUM CLUB)! 🔥 📢 Registrations are now OPEN for a VERY LIMITED TIME! ⚡️ High demand | Limited availability | First Come, First Served! 🔥 Don't miss the opportunity to be part of our Premium Club. Secure your registration before the slots are filled! 📞 CONTACT STOCKPRO TEAM NOW! [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "d317f51fccc8a9e7",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T19:03:46.785702+00:00"
+    },
     {
       "channel": "STOCKGAINERSS",
       "message_id": 155733,
@@ -31583,39 +31616,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-11-30T11:16:25.712705+00:00"
       }
-    },
-    {
-      "channel": "motilaloswalofficial",
-      "message_id": 18574,
-      "posted_at": "2026-11-30T07:33:58+00:00",
-      "excerpt": "Join Now : [link]",
-      "has_media": true,
-      "version": "8221482e22e815a0",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65091,
-      "posted_at": "2026-11-30T07:20:11+00:00",
-      "excerpt": "NIFTY at day high 👀",
-      "has_media": false,
-      "version": "99c2c3d9c064d6ed",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155482,
-      "posted_at": "2026-11-30T07:13:40+00:00",
-      "excerpt": "STEP 1 is to understand your risk appetite. 🐻 Not every trade is a success so imvest the amount in a trade that you can take risk of BE REALISTIC, YOU NEED TO PUT TIME AND EFFORT 🎯 1 Trade or 1 Day main koi successful Nahi banta 🏦 TRADE SAFE | TRADE SMART",
-      "has_media": true,
-      "version": "82d1b1136e8e21f3",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00"
     }
   ]
 }
