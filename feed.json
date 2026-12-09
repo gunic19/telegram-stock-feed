@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T03:15:55.164729+00:00",
+  "updated_at": "2026-12-09T04:55:56.774438+00:00",
   "catalog": {
     "state": "ok",
-    "fetched_at": "2026-12-08T04:39:30.801676+00:00",
+    "fetched_at": "2026-12-09T04:55:56.774438+00:00",
     "source": "NSE EQUITY_L.csv EQ series",
     "stocks": [
       {
@@ -1433,10 +1433,6 @@
       {
         "sym": "BNAGROCHEM",
         "name": "BN Agrochem Limited"
-      },
-      {
-        "sym": "BNALTD",
-        "name": "B & A Limited"
       },
       {
         "sym": "BOHRAIND",
@@ -8463,6 +8459,10 @@
         "name": "SWAN CORP LIMITED"
       },
       {
+        "sym": "SWARA",
+        "name": "Swara Baby Products Limited"
+      },
+      {
         "sym": "SWARAJ",
         "name": "Swaraj Suiting Limited"
       },
@@ -9758,64 +9758,64 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137937,
+      "newest_id": 137946,
       "gap_detected": false,
-      "checked_at": "2026-12-09T03:15:55.164729+00:00",
-      "last_success": "2026-12-09T03:15:55.164729+00:00"
+      "checked_at": "2026-12-09T04:55:56.774438+00:00",
+      "last_success": "2026-12-09T04:55:56.774438+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 18593,
+      "newest_id": 18594,
       "gap_detected": false,
-      "checked_at": "2026-12-09T03:15:55.164729+00:00",
-      "last_success": "2026-12-09T03:15:55.164729+00:00"
+      "checked_at": "2026-12-09T04:55:56.774438+00:00",
+      "last_success": "2026-12-09T04:55:56.774438+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44778,
+      "newest_id": 44779,
       "gap_detected": false,
-      "checked_at": "2026-12-09T03:15:55.164729+00:00",
-      "last_success": "2026-12-09T03:15:55.164729+00:00"
+      "checked_at": "2026-12-09T04:55:56.774438+00:00",
+      "last_success": "2026-12-09T04:55:56.774438+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113662,
+      "newest_id": 113675,
       "gap_detected": false,
-      "checked_at": "2026-12-09T03:15:55.164729+00:00",
-      "last_success": "2026-12-09T03:15:55.164729+00:00"
+      "checked_at": "2026-12-09T04:55:56.774438+00:00",
+      "last_success": "2026-12-09T04:55:56.774438+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155704,
+      "newest_id": 155711,
       "gap_detected": false,
-      "checked_at": "2026-12-09T03:15:55.164729+00:00",
-      "last_success": "2026-12-09T03:15:55.164729+00:00"
+      "checked_at": "2026-12-09T04:55:56.774438+00:00",
+      "last_success": "2026-12-09T04:55:56.774438+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65466,
+      "newest_id": 65478,
       "gap_detected": false,
-      "checked_at": "2026-12-09T03:15:55.164729+00:00",
-      "last_success": "2026-12-09T03:15:55.164729+00:00"
+      "checked_at": "2026-12-09T04:55:56.774438+00:00",
+      "last_success": "2026-12-09T04:55:56.774438+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13872,
+      "newest_id": 13880,
       "gap_detected": false,
-      "checked_at": "2026-12-09T03:15:55.164729+00:00",
-      "last_success": "2026-12-09T03:15:55.164729+00:00"
+      "checked_at": "2026-12-09T04:55:56.774438+00:00",
+      "last_success": "2026-12-09T04:55:56.774438+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9823,22 +9823,597 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-09T03:15:55.164729+00:00",
+      "checked_at": "2026-12-09T04:55:56.774438+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-09",
-    "requests_today": 1,
+    "requests_today": 2,
     "cooldown_until": null,
-    "last_success": "2026-12-09T03:15:55.164729+00:00",
-    "last_attempt": "2026-12-09T03:15:55.164729+00:00",
+    "last_success": "2026-12-09T04:55:56.774438+00:00",
+    "last_attempt": "2026-12-09T04:55:56.774438+00:00",
     "last_error": null,
-    "pending": 2,
+    "pending": 8,
     "status": "ok",
-    "message": "AI processed 6/8 shortlisted posts; outputs unverified."
+    "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65478,
+      "posted_at": "2026-12-09T04:54:56+00:00",
+      "excerpt": "Reason behind aurinopro Rally Cybersecurity",
+      "has_media": false,
+      "version": "9e1c6e37a4fb6419",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113675,
+      "posted_at": "2026-12-09T04:50:04+00:00",
+      "excerpt": "NANDAN denim may hit 🎯 ✔️ UC",
+      "has_media": false,
+      "version": "7c4613842355d313",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13880,
+      "posted_at": "2026-12-09T04:47:20+00:00",
+      "excerpt": "HCL ke jaisa ek or koi Find kre Safe And smooth ❓ 😁",
+      "has_media": false,
+      "version": "0ade3879b493efa0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113674,
+      "posted_at": "2026-12-09T04:46:48+00:00",
+      "excerpt": "Gokex 868 resistance crossed then 876/8 above this 888 last level of resistance Then can see 900+ and above 920/28 moves towards 940/56/965+ possible",
+      "has_media": false,
+      "version": "07477a4190da0996",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137946,
+      "posted_at": "2026-12-09T04:44:59+00:00",
+      "excerpt": "POSITIONAL TRADE IVALUE Looks Good ABOVE 292 SL 275 Targets 305-320-340 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
+      "has_media": false,
+      "version": "66bbda27a187fa12",
+      "category": "watch",
+      "symbol_candidate": "IVALUE",
+      "stop_loss": 275.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "IVALUE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 275.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-09T04:55:56.774438+00:00"
+      }
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137945,
+      "posted_at": "2026-12-09T04:44:27+00:00",
+      "excerpt": "POSITIONAL TRADE IVALUE Looks Good ABOVE 292 SL 275 Targets 305-320-340 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
+      "has_media": false,
+      "version": "66bbda27a187fa12",
+      "category": "watch",
+      "symbol_candidate": "IVALUE",
+      "stop_loss": 275.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "IVALUE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 275.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-09T04:55:56.774438+00:00"
+      }
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137944,
+      "posted_at": "2026-12-09T04:42:41+00:00",
+      "excerpt": "POSITIONAL TRADE IVALUE Looks Good ABOVE 292 SL 275 Targets 305-320-340 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
+      "has_media": false,
+      "version": "66bbda27a187fa12",
+      "category": "watch",
+      "symbol_candidate": "IVALUE",
+      "stop_loss": 275.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "IVALUE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 275.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-09T04:55:56.774438+00:00"
+      }
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44779,
+      "posted_at": "2026-12-09T04:41:59+00:00",
+      "excerpt": "📊 BUZZING STOCKS | 09 DECEMBER 2026 🔴 UPL Shares declined 2%. Company ने February 2026 restructuring plan withdraw किया. New proposal में crop protection business के private equity investors को buy out करके business को privately held रखने की योजना है. 🔴 SML MAHINDRA Shares declined 1% after weak November numbers. NOVEMBER YoY: • Production: -16.5% (1,164 units) • Sales: -1.8% (935 units) • Exports: -36.3% (86 units) 🟢 SKY GOLD & DIAMONDS QIP के जरिए ₹1,701 Cr जुटाए. 2.01 Cr shares ₹846 प्रति share पर allot किए. 🟢 HUDCO Dharavi Redevelopment Project Phase I के लिए ₹5,000 Cr का loan दिया. 🔴 VEDANTA ALUMINIUM BALCO plant में second billet caster commission करने की योजना. Combined billet capacit",
+      "has_media": false,
+      "version": "98731a5f06b78b21",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-09T04:55:56.774438+00:00"
+      }
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13879,
+      "posted_at": "2026-12-09T04:41:51+00:00",
+      "excerpt": "Nahi ruk raha",
+      "has_media": true,
+      "version": "3a7a455113aab4e2",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65476,
+      "posted_at": "2026-12-09T04:39:36+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65475,
+      "posted_at": "2026-12-09T04:39:35+00:00",
+      "excerpt": "Reason behind aurinopro Rally Cybersecurity",
+      "has_media": false,
+      "version": "9e1c6e37a4fb6419",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137943,
+      "posted_at": "2026-12-09T04:33:29+00:00",
+      "excerpt": "❇️ Register for Today's LIVE Market Session with StockPro Chief Mentor Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) [link] ❇️ 𝗗𝗜𝗦𝗖𝗨𝗦𝗦𝗜𝗢𝗡 𝗧𝗢𝗣𝗜𝗖𝗦- ⚜️ Early Morning Stock Market Discussions…",
+      "has_media": false,
+      "version": "e7311ccd38e3cdae",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113673,
+      "posted_at": "2026-12-09T04:24:08+00:00",
+      "excerpt": "NANDAN denim may hit 🎯 ✔️ UC",
+      "has_media": false,
+      "version": "7c4613842355d313",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13878,
+      "posted_at": "2026-12-09T04:21:55+00:00",
+      "excerpt": "MNIL – STRONG MOMENTUM! 💹 Current Price: ₹62.32 🔥 15%+ RETURN IN JUST 5 DAYS! Next level: ₹90+ Stop Loss: ₹60 Duration: Short Term Missed the initial move? Those who haven't entered yet can consider the current levels after assessing the risk. USE RISK MANAGEMENT",
+      "has_media": true,
+      "version": "917e91a1ff409208",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "MNIL",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-09T04:55:56.774438+00:00"
+      }
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137942,
+      "posted_at": "2026-12-09T04:21:19+00:00",
+      "excerpt": "POSITIONAL TRADE IDEA FORGE Looks Good ABOVE 805-810 SL 750 Targets 835-850-975-900 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good…",
+      "has_media": true,
+      "version": "8a5e29c42169f6f2",
+      "category": "watch",
+      "symbol_candidate": "FORGE",
+      "stop_loss": 750.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "FORGE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 750.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-09T04:55:56.774438+00:00"
+      }
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137941,
+      "posted_at": "2026-12-09T04:17:37+00:00",
+      "excerpt": "POSITIONAL TRADE COHANCE Looks Good ABOVE 520 SL 450 Targets 535-550-575-600 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
+      "has_media": true,
+      "version": "0947e979f5238300",
+      "category": "watch",
+      "symbol_candidate": "COHANCE",
+      "stop_loss": 450.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113672,
+      "posted_at": "2026-12-09T04:16:23+00:00",
+      "excerpt": "Jubilant food showing moves .....",
+      "has_media": false,
+      "version": "f65bea98e90d1e3e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113671,
+      "posted_at": "2026-12-09T04:14:57+00:00",
+      "excerpt": "AFTER LONG CONSOLIDATION = BHARTI AIRTEL READY TO FLY",
+      "has_media": false,
+      "version": "7f0c80feda444f33",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65474,
+      "posted_at": "2026-12-09T04:14:44+00:00",
+      "excerpt": "Sasken 1950 can go 2100, 2400++ with support 1800 cybersecurity will be the biggest opportunity due to uncontrolled AI Cyberattack Quickheal cybersecurity also in Focus",
+      "has_media": false,
+      "version": "240091be0f4b031c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13875,
+      "posted_at": "2026-12-09T04:11:37+00:00",
+      "excerpt": "2-4% Ke Piche nahi bhagte thoda rukte hai lekin 25-30% leke niklte hai #SMAWORKSHOP TECH MAHINDRA 735 To 967 - 31.5% Done ✅ Price me thoda confuse ho rahe honge lekin bata du ki mere trade dene ke baad stock 1:1 ka split diya tha",
+      "has_media": true,
+      "version": "ff5cde67572600cb",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113670,
+      "posted_at": "2026-12-09T04:10:32+00:00",
+      "excerpt": "BLOCK DEALS IN MAKING IN ADANI GROUP STOCKS",
+      "has_media": false,
+      "version": "2faaad473304a543",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155711,
+      "posted_at": "2026-12-09T04:10:30+00:00",
+      "excerpt": "ETERNAL 380CE 17 to 20 Complete tgt achieved 7200/+",
+      "has_media": false,
+      "version": "c3b111ad50a89c09",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155710,
+      "posted_at": "2026-12-09T04:10:29+00:00",
+      "excerpt": "INTRA BTST BSE 4100CE 163 to 185 TGT achieved 4500/",
+      "has_media": false,
+      "version": "303ea2a436aa74fd",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137940,
+      "posted_at": "2026-12-09T04:09:41+00:00",
+      "excerpt": "POSITIONAL TRADE AURIONPRO (AURIONPRO) Looks Good ABOVE 637 SL 580 Targets 660-675-685-700-720 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers…",
+      "has_media": true,
+      "version": "cf35b867b06a0856",
+      "category": "watch",
+      "symbol_candidate": "AURIONPRO",
+      "stop_loss": 580.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113669,
+      "posted_at": "2026-12-09T04:09:29+00:00",
+      "excerpt": "POWER SECTOR STOCKS PFC REC POWERGRID COAL INDIA NTPC READY FOR 💥 🚀 🏋️",
+      "has_media": false,
+      "version": "fba94fd3cee10bef",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65473,
+      "posted_at": "2026-12-09T04:08:31+00:00",
+      "excerpt": "Cybersecurity Quick heal 170 15% crossing day high What a breakout 7 Million volume",
+      "has_media": false,
+      "version": "4dadc05d2a2a5f01",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155709,
+      "posted_at": "2026-12-09T04:05:42+00:00",
+      "excerpt": "Blockbuster Breakout DHOOT TRANSMISSION",
+      "has_media": true,
+      "version": "9388a3c9c20ce1b2",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155708,
+      "posted_at": "2026-12-09T04:04:14+00:00",
+      "excerpt": "Breakout Stock",
+      "has_media": false,
+      "version": "7caf5b046a52dcc8",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155707,
+      "posted_at": "2026-12-09T04:04:07+00:00",
+      "excerpt": "ETERNAL DAY HIGH OPTION BUYING VIEW ETERNAL 390CE CMP 11.6 Support 10 For 14-16",
+      "has_media": false,
+      "version": "e67eb94471318e88",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137939,
+      "posted_at": "2026-12-09T04:04:01+00:00",
+      "excerpt": "POSITIONAL TRADE APAR IND Looks Good ABOVE 16200 SL 15900 Targets 100-200-300-400-500  points from entry Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
+      "has_media": false,
+      "version": "a74248b4774929dc",
+      "category": "watch",
+      "symbol_candidate": "IND",
+      "stop_loss": 15900.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113668,
+      "posted_at": "2026-12-09T04:03:04+00:00",
+      "excerpt": "GAIL AND PETRONET = BLAST MODE",
+      "has_media": false,
+      "version": "29cae369a94858e0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113667,
+      "posted_at": "2026-12-09T04:02:49+00:00",
+      "excerpt": "ADANI POWER READY FOR MOVES NOW",
+      "has_media": false,
+      "version": "01553cf381e5b20c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65471,
+      "posted_at": "2026-12-09T03:58:46+00:00",
+      "excerpt": "Apex Frozen & Avanti feed both 3% up",
+      "has_media": false,
+      "version": "ef5c98f5c60898d6",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13874,
+      "posted_at": "2026-12-09T03:56:38+00:00",
+      "excerpt": "Syrma sgs looking good",
+      "has_media": true,
+      "version": "6d15ea1d48a9c1de",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155706,
+      "posted_at": "2026-12-09T03:55:35+00:00",
+      "excerpt": "ETERNAL DAY HIGH OPTION BUYING VIEW ETERNAL 390CE CMP 11.6 Support 10 For 14-16",
+      "has_media": false,
+      "version": "e67eb94471318e88",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113666,
+      "posted_at": "2026-12-09T03:54:40+00:00",
+      "excerpt": "Gail 💥 🚀 🏋️",
+      "has_media": false,
+      "version": "c65330c01848aa45",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65470,
+      "posted_at": "2026-12-09T03:53:29+00:00",
+      "excerpt": "TARIL in focus due to huge brushing shortage across world : CNBC",
+      "has_media": true,
+      "version": "f32f0f7834b3855d",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155705,
+      "posted_at": "2026-12-09T03:51:22+00:00",
+      "excerpt": "ETERNAL DAY HIGH OPTION BUYING VIEW ETERNAL 390CE CMP 11.6 Support 10 For 14-16",
+      "has_media": false,
+      "version": "e67eb94471318e88",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13873,
+      "posted_at": "2026-12-09T03:51:18+00:00",
+      "excerpt": "3 Stock with good setup ✅️ [link] Share kar dena friends ke sath 😁",
+      "has_media": true,
+      "version": "4a7f84ac6afb0933",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113665,
+      "posted_at": "2026-12-09T03:50:24+00:00",
+      "excerpt": "KITEX / SPORTKING / TRIDENT ALL SEEING BUYING",
+      "has_media": false,
+      "version": "3c50ac15fedc1dd3",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113664,
+      "posted_at": "2026-12-09T03:49:41+00:00",
+      "excerpt": "GOKEX / KPR MILLS TOP PICKS",
+      "has_media": false,
+      "version": "d62095e44780fef2",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113663,
+      "posted_at": "2026-12-09T03:49:21+00:00",
+      "excerpt": "TEXTILE STOCKS -= 3 FTA IN MAKING",
+      "has_media": false,
+      "version": "c935e36fb097c330",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65468,
+      "posted_at": "2026-12-09T03:37:41+00:00",
+      "excerpt": "India is facing a dairy supply crunch, with milk production growth slowing to 2.4% in FY26. 🌦️ Weak monsoon + El Niño impact + higher fodder/feed costs + rising branded demand are tightening supply. 🎉 Festival & wedding season demand could further boost…",
+      "has_media": false,
+      "version": "5094ef69888292a6",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65467,
+      "posted_at": "2026-12-09T03:35:39+00:00",
+      "excerpt": "Gift nifty is indicating flat opening today. Nifty may travel in range of 25800- 26000. If sustain above 26000 then good move possible. Fiis & DIis both data was looking interesting because of multiple block deals. Fed rate decision tonight.. 25 bps rate hike expected but commentary will be very important for the global market including all commodities. Selected Small & midcap stocks may perform again today.",
+      "has_media": false,
+      "version": "02807c2d12feeb8c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
+    {
+      "channel": "motilaloswalofficial",
+      "message_id": 18594,
+      "posted_at": "2026-12-09T03:32:18+00:00",
+      "excerpt": "3 Things that decide market Today 📊 Market Update – 9 December 2026 🔴 GIFT NIFTY GIFT Nifty is trading around 26,085, up approximately 150 points (+0.58%), indicating a positive opening for Indian markets. Asian markets are trading mostly lower amid caution ahead of the US Federal Reserve’s policy decision. Brent crude is trading around $90.75 per barrel, after recovering from recent declines. 🌍 Global Cues US markets ended higher on Tuesday. The Dow Jones gained 0.63%, the S&P 500 rose 0.48%, and Nasdaq advanced 0.84%, supported by a recovery in technology stocks. 📈 Options Data & Key Levels Nifty: 25,800 - 26,200 Sensex: 84,200 - 85,000 Bank Nifty: 63,500 - 64,750 Motilal Oswal's Daily Fun",
+      "has_media": false,
+      "version": "b9ae1e14f42b696a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-09T04:55:56.774438+00:00"
+    },
     {
       "channel": "GHANSHYAMTECH",
       "message_id": 44778,
@@ -9948,7 +10523,17 @@
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
       "observed_at": "2026-12-09T03:15:55.164729+00:00",
-      "ai_attempts": 1
+      "ai_attempts": 2,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-09T04:55:56.774438+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10048,7 +10633,17 @@
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
       "observed_at": "2026-12-09T03:15:55.164729+00:00",
-      "ai_attempts": 1
+      "ai_attempts": 2,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-09T04:55:56.774438+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -31094,512 +31689,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-29T15:06:18.793370+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137576,
-      "posted_at": "2026-11-29T14:48:39+00:00",
-      "excerpt": "🚀 THE WEALTH ON AUTOPILOT 2.0 – EXCLUSIVE SESSION (for the 1st time it's open for all earlier this was accessible for StockPro's Course Members only) 💸 A Special Pre-Launch Event for StockPro Members & Their Families! 📅 Tuesday, 1st December 2026 ⏰ 7:00 PM – 8:30 PM 🎟 Only 500 Seats Available 💰 Entry Fee: Just ₹49! Discover an algorithm-based approach to systematic trading, understand how automation works, and explore a new way of analysing market opportunities. The Algo follows a low-frequency approach, placing approximately 4 trades per month, helping keep brokerage costs relatively low; past performance claims of 12–14% over last four weeks should be independently verified and appropriate",
-      "has_media": false,
-      "version": "00e7aa769219f0c4",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T15:06:18.793370+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113293,
-      "posted_at": "2026-11-29T14:40:18+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-29T15:06:18.793370+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113292,
-      "posted_at": "2026-11-29T14:22:07+00:00",
-      "excerpt": "Key Events This Week: 1. November ISM Manufacturing PMI data - Tuesday 2. October JOLTS Job Openings data - Tuesday 3. Jensen Huang Faces Closed-Door Questioning by US House - Tuesday 4. November ADP Nonfarm Employment Change data - Wednesday 5. November ISM Non-Manufacturing PMI data - Thursday 6. Jensen Huang Publicly Testifies Before Senate Banking Committee - Thursday 7. November Jobs Report - Friday A highly eventful week is ahead of us",
-      "has_media": false,
-      "version": "fd03d7cc610b5a45",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T15:06:18.793370+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65046,
-      "posted_at": "2026-11-29T13:53:57+00:00",
-      "excerpt": "Do you want one stock analysis which has the potential to give a good move in the long term ? Stock under 150 rupees 👀",
-      "has_media": false,
-      "version": "354f06252e8f6cf0",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T14:08:10.063745+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137573,
-      "posted_at": "2026-11-29T13:31:19+00:00",
-      "excerpt": "🚨 FINAL CALL – ADMISSIONS CLOSING TODAY! 🎓 MASTER TRADER COURSE | NOVEMBER 2026 BATCH 🔥 Only 3 Seats Remaining! This is your last opportunity to enroll for the November batch WITH DISCOUNTED FEE. 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "1ca50f1c6dfa3e54",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T14:08:10.063745+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137572,
-      "posted_at": "2026-11-29T13:30:59+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-29T14:08:10.063745+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65045,
-      "posted_at": "2026-11-29T12:45:56+00:00",
-      "excerpt": "Do you want one stock analysis which has the potential to give a good move in the long term ? Stock under 150 rupees 👀",
-      "has_media": false,
-      "version": "354f06252e8f6cf0",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T13:00:05.867384+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65043,
-      "posted_at": "2026-11-29T12:44:41+00:00",
-      "excerpt": "Do you want one stock analysis which has the potential to give a good move in the long term ? Stock under 150 rupees 👀",
-      "has_media": false,
-      "version": "354f06252e8f6cf0",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T13:00:05.867384+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65042,
-      "posted_at": "2026-11-29T12:31:10+00:00",
-      "excerpt": "Do you want a textile sector watchlist?",
-      "has_media": false,
-      "version": "e471c2f88ce60e09",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T13:00:05.867384+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65037,
-      "posted_at": "2026-11-29T11:55:23+00:00",
-      "excerpt": "I am going to share the top 5 watchlist stocks for next week on instagram 👀 Stay tuned 😊",
-      "has_media": false,
-      "version": "66fe8814a7b34206",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T13:00:05.867384+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137571,
-      "posted_at": "2026-11-29T11:03:52+00:00",
-      "excerpt": "🚀 THE WEALTH ON AUTOPILOT 2.0 – EXCLUSIVE WORKSHOP 💸 A Special Pre-Launch Event for StockPro Members & Their Families! 📅 Tuesday, 1st December 2026 ⏰ 7:00 PM – 8:30 PM 🎟 Only 500 Seats Available 💰 Entry Fee: Just ₹49! Discover an algorithm-based approach…",
-      "has_media": false,
-      "version": "eeff62c77785cf1a",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T11:52:11.969113+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137570,
-      "posted_at": "2026-11-29T10:54:50+00:00",
-      "excerpt": "🚀 THE WEALTH ON AUTOPILOT 2.0 – EXCLUSIVE WORKSHOP 💸 A Special Pre-Launch Event for StockPro Members & Their Families! 📅 Tuesday, 1st December 2026 ⏰ 7:00 PM – 8:30 PM 🎟 Only 500 Seats Available 💰 Entry Fee: Just ₹49! Discover an algorithm-based approach to systematic trading, understand how automation works, and explore a new way of analysing market opportunities. The Algo follows a low-frequency approach, placing approximately 4 trades per month, helping keep brokerage costs relatively low; past performance claims of 12–14% over last four weeks should be independently verified and appropriately disclosed. 📈 .You can still seek entry to the TUESDAY 'S session. 🔥 Don't miss this exclusive se",
-      "has_media": false,
-      "version": "75c6b61f2a0bec3c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T11:52:11.969113+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137569,
-      "posted_at": "2026-11-29T10:54:49+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-29T11:52:11.969113+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137568,
-      "posted_at": "2026-11-29T09:33:59+00:00",
-      "excerpt": "🚨 FINAL CALL – ADMISSIONS CLOSING TODAY! 🎓 MASTER TRADER COURSE | NOVEMBER 2026 BATCH 🔥 Only 3 Seats Remaining! This is your last opportunity to enroll for the November batch WITH DISCOUNTED FEE. 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "1ca50f1c6dfa3e54",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T09:56:19.141424+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137567,
-      "posted_at": "2026-11-29T08:22:06+00:00",
-      "excerpt": "🚨 FINAL CALL – ADMISSIONS CLOSING TODAY! 🎓 MASTER TRADER COURSE | NOVEMBER 2026 BATCH 🔥 Only 3 Seats Remaining! This is your last opportunity to enroll for the November batch WITH DISCOUNTED FEE. 👉 Fill out the Google Form below to receive complete course details from our team. ⏳ Hurry! Registrations close today! 🔗 [Google Form Link] [link]",
-      "has_media": false,
-      "version": "50092eb7abecd6e8",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T08:54:12.930579+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137566,
-      "posted_at": "2026-11-29T08:22:05+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-29T08:54:12.930579+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137565,
-      "posted_at": "2026-11-29T07:39:18+00:00",
-      "excerpt": "❇️ Reminder ✅ We have just started today's session- Please register and join fast [link]",
-      "has_media": false,
-      "version": "9ee7c0cd9e9d95e6",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T07:59:45.494221+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137563,
-      "posted_at": "2026-11-29T07:25:43+00:00",
-      "excerpt": "❇️ Reminder ✅ Today's session will start in next 5 minutes at sharp 1:00 PM. Please register and join via this link at 1:00 PM Today [link]",
-      "has_media": false,
-      "version": "f13443a5033c107e",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T07:59:45.494221+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137562,
-      "posted_at": "2026-11-29T06:58:18+00:00",
-      "excerpt": "❇️ Register for Today's Grand Learning Session with StockPro Mentors Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) [link] 🔍 𝐓𝐨𝐩𝐢𝐜𝐬 ✅ How to Use AI to Analyse F&O Data and Identify Trading…",
-      "has_media": false,
-      "version": "84931d1994b48f0c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T07:59:45.494221+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65036,
-      "posted_at": "2026-11-29T06:30:33+00:00",
-      "excerpt": "Do you want watchlist stocks for next week ?",
-      "has_media": false,
-      "version": "aac2021c2a1bfcd4",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T06:41:48.634196+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137561,
-      "posted_at": "2026-11-29T06:25:30+00:00",
-      "excerpt": "❇️ Register for Today's Grand Learning Session with StockPro Mentors Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) [link] 🔍 𝐓𝐨𝐩𝐢𝐜𝐬 ✅ How to Use AI to Analyse F&O Data and Identify Trading Opportunities ✅ Live QnA Session: Get your questions answered about the Master Trader Course Timings: 1:00 PM -2:00 PM (Today) 📲 Register now to avoid missing out— Today’s class has limited seats [link]",
-      "has_media": true,
-      "version": "b013629754912da6",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T06:41:48.634196+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44622,
-      "posted_at": "2026-11-29T05:50:06+00:00",
-      "excerpt": "किसी भी Company का Cash Flow Statement कैसे पढ़ें? | Fundamental Analysis for Beginners in Hindi [link]",
-      "has_media": false,
-      "version": "f573523f10e578eb",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T06:41:48.634196+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137560,
-      "posted_at": "2026-11-29T05:38:34+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 3 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "af4ac1bdd6576dba",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T05:43:01.329303+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65034,
-      "posted_at": "2026-11-29T04:02:15+00:00",
-      "excerpt": "When FII was buying 1.5 Lakh cr in Nov (MF DII & Retailer ) was doing opposite action of highest selling Retailer sold ₹30 thousand Cr insurance companies ₹19K Cr Mutual fund sold ₹32K Cr in November.",
-      "has_media": true,
-      "version": "ef9216fe5f78ece9",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T04:40:35.209919+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137559,
-      "posted_at": "2026-11-29T02:57:53+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 3 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "af4ac1bdd6576dba",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T03:30:33.332806+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137558,
-      "posted_at": "2026-11-29T02:57:36+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-29T03:30:33.332806+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113291,
-      "posted_at": "2026-11-29T02:46:53+00:00",
-      "excerpt": "Enjoy your Sunday 😊",
-      "has_media": false,
-      "version": "d3f60ea6e871fdfa",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T03:30:33.332806+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113290,
-      "posted_at": "2026-11-29T02:46:50+00:00",
-      "excerpt": "Suprabhat 🌅 investors 🙏 💐",
-      "has_media": false,
-      "version": "246f7ef470dda864",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-29T03:30:33.332806+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65033,
-      "posted_at": "2026-11-28T17:19:18+00:00",
-      "excerpt": "जो कंपनी IPO लाना चाहती है उनके लिए SEBI, अलग से एक Pre IPO एक्सचेंज लाने पर विचार कर रही है : SEBI Chairman",
-      "has_media": false,
-      "version": "7ef7910fc12bf341",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-28T17:24:39.319545+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65032,
-      "posted_at": "2026-11-28T17:15:33+00:00",
-      "excerpt": "BREAKING: US stock markets will start trading 23 hours a day, 5 days a week, from December 6.",
-      "has_media": false,
-      "version": "ee56dc2a9b7ec2b6",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-28T17:24:39.319545+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137557,
-      "posted_at": "2026-11-28T16:26:07+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 3 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "af4ac1bdd6576dba",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-28T17:24:39.319545+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137556,
-      "posted_at": "2026-11-28T15:33:14+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 3 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "af4ac1bdd6576dba",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-28T16:26:19.664590+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113289,
-      "posted_at": "2026-11-28T14:43:05+00:00",
-      "excerpt": "With the End of NOVEMBER SERIES 2026 Below is the Report Card Total Calls Advised 27 (includes Future / Options / Cash - includes theme stocks) Target Hit 💚 🎯 23 Stop Loss Triggered / loss Booked 💔 😢 4 Gurupurima Theme 1 🎯 🏹 Accuracy Percentage 85%",
-      "has_media": false,
-      "version": "81d7cc4f7305ec0f",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-28T15:24:10.248867+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-28T15:24:10.248867+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137554,
-      "posted_at": "2026-11-28T14:36:27+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 3 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "af4ac1bdd6576dba",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-28T15:24:10.248867+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113288,
-      "posted_at": "2026-11-28T14:35:08+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-28T15:24:10.248867+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65031,
-      "posted_at": "2026-11-28T14:01:08+00:00",
-      "excerpt": "Do you want watchlist stocks for next week ?",
-      "has_media": false,
-      "version": "aac2021c2a1bfcd4",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-28T14:31:59.851280+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65030,
-      "posted_at": "2026-11-28T13:42:14+00:00",
-      "excerpt": "RAILTEL CORPORATION OF INDIA: CO SECURES ORDER WORTH ₹145.75 CRORE FROM NORTHERN RAILWAY FOR IP-MPLS NETWORK AND VOIP COMMUNICATION; PROJECT TO BE COMPLETED IN 12 MONTHS.",
-      "has_media": false,
-      "version": "24c1a89db14d46af",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-28T14:31:59.851280+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137552,
-      "posted_at": "2026-11-28T13:04:54+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 3 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "af4ac1bdd6576dba",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-28T13:41:14.609084+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137551,
-      "posted_at": "2026-11-28T13:04:40+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-11-28T13:41:14.609084+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113287,
-      "posted_at": "2026-11-28T12:39:06+00:00",
-      "excerpt": "It's purely related to stock market 😜",
-      "has_media": true,
-      "version": "b08df0c8e3bf4c09",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-28T13:41:14.609084+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137550,
-      "posted_at": "2026-11-28T11:57:09+00:00",
-      "excerpt": "🔥 Today's Informative Youtube Video Out ✅ StockPro | BUILD YOUR OWN WATCHLIST [link]",
-      "has_media": false,
-      "version": "9bdaa718ceae32ba",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-28T12:26:23.519866+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113286,
-      "posted_at": "2026-11-28T11:30:06+00:00",
-      "excerpt": "IF YOU FOLLOW ABOVE = YOU WILL REALLY MAKE MONEY BAKI AAPKI CHOICE HAI .. I WONT REPEAT IT AGAIN ... BEEN IN MARKETS MORE THAN 35 YEARS ND HAVE SEEN PEOPLE COME & GO ... BUT INVESTORS WHO REMAIN FIRM ARE ENJOYING THE FRUITS OF COMPOUNDING RETURNS",
-      "has_media": false,
-      "version": "98ca5febc60fcaaf",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-28T12:26:23.519866+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113285,
-      "posted_at": "2026-11-28T11:20:11+00:00",
-      "excerpt": "INVESTING IN STOCK MARKET = SOME BASIC PRINCIPLES 🤜 Only Invest Free Money which is not needed for Daily needs or for any other emergency = that money should only be parked in Stock Markets 🤜 Never Remain Completely invested always keep 30% capital on Hand for Contingency 🤜 Do not park all your money in 1 stock or 1 sector 🤜 Those with Limited Capital Avoid doing Intraday , Future , Options , Index trading .. focus only on Cash stocks to build a corpus 🤜 Patience = a stock may take FEW DAYS, WEEK, MONTHS, YEARS TO GIVE good returns = its only Patience of holding will reward you handsomely Eg == Sterlite Technologies , Viyash Scientific , Zydus Life , Gabriel , Syrma Sgs ,Adani port , Adani E",
-      "has_media": false,
-      "version": "79d963893fe901e3",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-28T11:25:12.477902+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137549,
-      "posted_at": "2026-11-28T10:31:03+00:00",
-      "excerpt": "🔰 YESTERDAY WE HAD A WONDERFUL INTRODUCTORY CLASS OF MASTER TRADER COURSE NOVEMBER  2026 BATCH 😎 😎 🔥 Admissions Are Still Open! ✅ Course Highlights * 📚 6–7 Months of LIVE Classes * 🎯 10 Months of Stock Selection Sessions * 📈 10 Months of LIVE Market Sessions (3 times daily) * 🧾 Separate Classes for Equity & Options * 👨‍🏫 7–9 Expert Mentors guiding you throughout * 🤝 Full-Time Support Team available for assistance ⏳ Hurry Up! Last 3 Seats Left 💥 Enroll Before It’s Gone! 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "af4ac1bdd6576dba",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-28T11:25:12.477902+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113284,
-      "posted_at": "2026-11-28T10:21:03+00:00",
-      "excerpt": "INVEST IN EQUITIES = ONLY USE THAT MONEY WHICH IS FREE AND NOT NEEDED FOR EMERGENCY BE IT HEALTH OR DAILY ROUTINE LIFE ye samjna bahut jaruri hai for all new investors ... do not blindly invest in Stocks",
-      "has_media": false,
-      "version": "9b7be10eb9e9ae02",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-28T10:28:19.269125+00:00"
     }
   ]
 }
