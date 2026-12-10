@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T22:52:33.905146+00:00",
+  "updated_at": "2026-12-10T00:09:51.243338+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-09T04:55:56.774438+00:00",
@@ -9760,8 +9760,8 @@
       "pages": 1,
       "newest_id": 137990,
       "gap_detected": false,
-      "checked_at": "2026-12-09T22:52:33.905146+00:00",
-      "last_success": "2026-12-09T22:52:33.905146+00:00"
+      "checked_at": "2026-12-10T00:09:51.243338+00:00",
+      "last_success": "2026-12-10T00:09:51.243338+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9769,8 +9769,8 @@
       "pages": 1,
       "newest_id": 18594,
       "gap_detected": false,
-      "checked_at": "2026-12-09T22:52:33.905146+00:00",
-      "last_success": "2026-12-09T22:52:33.905146+00:00"
+      "checked_at": "2026-12-10T00:09:51.243338+00:00",
+      "last_success": "2026-12-10T00:09:51.243338+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9778,17 +9778,17 @@
       "pages": 1,
       "newest_id": 44793,
       "gap_detected": false,
-      "checked_at": "2026-12-09T22:52:33.905146+00:00",
-      "last_success": "2026-12-09T22:52:33.905146+00:00"
+      "checked_at": "2026-12-10T00:09:51.243338+00:00",
+      "last_success": "2026-12-10T00:09:51.243338+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113703,
+      "newest_id": 113704,
       "gap_detected": false,
-      "checked_at": "2026-12-09T22:52:33.905146+00:00",
-      "last_success": "2026-12-09T22:52:33.905146+00:00"
+      "checked_at": "2026-12-10T00:09:51.243338+00:00",
+      "last_success": "2026-12-10T00:09:51.243338+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9796,8 +9796,8 @@
       "pages": 1,
       "newest_id": 155733,
       "gap_detected": false,
-      "checked_at": "2026-12-09T22:52:33.905146+00:00",
-      "last_success": "2026-12-09T22:52:33.905146+00:00"
+      "checked_at": "2026-12-10T00:09:51.243338+00:00",
+      "last_success": "2026-12-10T00:09:51.243338+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9805,8 +9805,8 @@
       "pages": 1,
       "newest_id": 65515,
       "gap_detected": false,
-      "checked_at": "2026-12-09T22:52:33.905146+00:00",
-      "last_success": "2026-12-09T22:52:33.905146+00:00"
+      "checked_at": "2026-12-10T00:09:51.243338+00:00",
+      "last_success": "2026-12-10T00:09:51.243338+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9814,8 +9814,8 @@
       "pages": 1,
       "newest_id": 13898,
       "gap_detected": false,
-      "checked_at": "2026-12-09T22:52:33.905146+00:00",
-      "last_success": "2026-12-09T22:52:33.905146+00:00"
+      "checked_at": "2026-12-10T00:09:51.243338+00:00",
+      "last_success": "2026-12-10T00:09:51.243338+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9823,13 +9823,13 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-09T22:52:33.905146+00:00",
+      "checked_at": "2026-12-10T00:09:51.243338+00:00",
       "last_success": null
     }
   },
   "ai_status": {
-    "day_utc": "2026-12-09",
-    "requests_today": 9,
+    "day_utc": "2026-12-10",
+    "requests_today": 0,
     "cooldown_until": null,
     "last_success": "2026-12-09T17:53:01.610363+00:00",
     "last_attempt": "2026-12-09T17:53:01.610363+00:00",
@@ -9839,6 +9839,17 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 113704,
+      "posted_at": "2026-12-09T23:51:26+00:00",
+      "excerpt": "Suprabhat 🌅 investors 🙏 💐",
+      "has_media": false,
+      "version": "246f7ef470dda864",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T00:09:51.243338+00:00"
+    },
     {
       "channel": "stockmarketadviser91",
       "message_id": 13898,
@@ -31594,28 +31605,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-30T08:49:39.220844+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155485,
-      "posted_at": "2026-11-30T07:34:41+00:00",
-      "excerpt": "Sobha breakout",
-      "has_media": true,
-      "version": "fef4ac9c0ec09504",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "Sobha",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-30T11:16:25.712705+00:00"
-      }
     }
   ]
 }
