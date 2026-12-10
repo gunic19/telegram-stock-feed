@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T11:21:33.775953+00:00",
+  "updated_at": "2026-12-10T12:59:49.066665+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-10T05:47:32.868880+00:00",
@@ -9730,10 +9730,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138035,
+      "newest_id": 138038,
       "gap_detected": false,
-      "checked_at": "2026-12-10T11:21:33.775953+00:00",
-      "last_success": "2026-12-10T11:21:33.775953+00:00"
+      "checked_at": "2026-12-10T12:59:49.066665+00:00",
+      "last_success": "2026-12-10T12:59:49.066665+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18598,
       "gap_detected": false,
-      "checked_at": "2026-12-10T11:21:33.775953+00:00",
-      "last_success": "2026-12-10T11:21:33.775953+00:00"
+      "checked_at": "2026-12-10T12:59:49.066665+00:00",
+      "last_success": "2026-12-10T12:59:49.066665+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44793,
       "gap_detected": false,
-      "checked_at": "2026-12-10T11:21:33.775953+00:00",
-      "last_success": "2026-12-10T11:21:33.775953+00:00"
+      "checked_at": "2026-12-10T12:59:49.066665+00:00",
+      "last_success": "2026-12-10T12:59:49.066665+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113722,
       "gap_detected": false,
-      "checked_at": "2026-12-10T11:21:33.775953+00:00",
-      "last_success": "2026-12-10T11:21:33.775953+00:00"
+      "checked_at": "2026-12-10T12:59:49.066665+00:00",
+      "last_success": "2026-12-10T12:59:49.066665+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,26 +9768,26 @@
       "pages": 1,
       "newest_id": 155738,
       "gap_detected": false,
-      "checked_at": "2026-12-10T11:21:33.775953+00:00",
-      "last_success": "2026-12-10T11:21:33.775953+00:00"
+      "checked_at": "2026-12-10T12:59:49.066665+00:00",
+      "last_success": "2026-12-10T12:59:49.066665+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65567,
+      "newest_id": 65570,
       "gap_detected": false,
-      "checked_at": "2026-12-10T11:21:33.775953+00:00",
-      "last_success": "2026-12-10T11:21:33.775953+00:00"
+      "checked_at": "2026-12-10T12:59:49.066665+00:00",
+      "last_success": "2026-12-10T12:59:49.066665+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13909,
+      "newest_id": 13910,
       "gap_detected": false,
-      "checked_at": "2026-12-10T11:21:33.775953+00:00",
-      "last_success": "2026-12-10T11:21:33.775953+00:00"
+      "checked_at": "2026-12-10T12:59:49.066665+00:00",
+      "last_success": "2026-12-10T12:59:49.066665+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9795,88 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-10T11:21:33.775953+00:00",
+      "checked_at": "2026-12-10T12:59:49.066665+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-10",
-    "requests_today": 6,
-    "cooldown_until": "2026-12-10T12:21:33.775953+00:00",
+    "requests_today": 7,
+    "cooldown_until": "2026-12-10T13:59:49.066665+00:00",
     "last_success": "2026-12-10T07:25:08.328049+00:00",
-    "last_attempt": "2026-12-10T11:21:33.775953+00:00",
+    "last_attempt": "2026-12-10T12:59:49.066665+00:00",
     "last_error": "HTTP 503",
-    "pending": 16,
+    "pending": 17,
     "status": "error",
     "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13910,
+      "posted_at": "2026-12-10T12:51:22+00:00",
+      "excerpt": "📊 FII DII ACTIVITY – 10 DEC 2026 🟢 DII NET BUY: ₹3,944.39 Cr 🟢 FII/FPI NET BUY: ₹4,985.56 Cr 🟢 TOTAL NET BUY: ₹8,929.95 Cr",
+      "has_media": false,
+      "version": "de62a4b2503e2cd6",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-10T12:59:49.066665+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65570,
+      "posted_at": "2026-12-10T12:22:47+00:00",
+      "excerpt": "🦁 Incredible Story of Survival & Family Bond A lioness in South Africa’s Addo Elephant National Park reportedly lost her eyesight at 12 due to glaucoma. Despite being completely blind, she survived for another 5 years , helped by her daughters. ❤️ Her daughters guided her to food after hunts and protected her in the wild — showing the extraordinary bond and cooperation within a lion pride. 🦁 ❤️",
+      "has_media": true,
+      "version": "5ee265b7235a6905",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T12:59:49.066665+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138038,
+      "posted_at": "2026-12-10T12:01:46+00:00",
+      "excerpt": "🚀 HUGE RESPONSE TO STOCKPRO PREMIUM RESEARCH GROUP (PREMIUM CLUB)! 🔥 📢 Registrations are now OPEN for a VERY LIMITED TIME! ⚡️ High demand | Limited availability | First Come, First Served! 🔥 Don't miss the opportunity to be part of our Premium Club. Secure your registration before the slots are filled! 📞 CONTACT STOCKPRO TEAM NOW! [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "d317f51fccc8a9e7",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T12:59:49.066665+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138036,
+      "posted_at": "2026-12-10T12:01:20+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-10T12:59:49.066665+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65569,
+      "posted_at": "2026-12-10T11:42:28+00:00",
+      "excerpt": "Now Trump is absolutely right 😍 😍 😍",
+      "has_media": true,
+      "version": "cfcec450fc808fe3",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T12:59:49.066665+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65568,
+      "posted_at": "2026-12-10T11:37:48+00:00",
+      "excerpt": "🚨 PROSTARM – BIG STRATEGIC UPDATE 🔋 Prostarm reserves C4V’s LFP cell technology for 2 GWh capacity by paying a $2M (~₹18 Cr) reservation fee. 🟢 Strengthens its BESS & battery-cell capabilities 🟢 Supports future capacity expansion.",
+      "has_media": false,
+      "version": "53317a13096111a6",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T12:59:49.066665+00:00"
+    },
     {
       "channel": "motilaloswalofficial",
       "message_id": 18598,
@@ -31442,83 +31508,6 @@
       "excerpt": "Warm-up before the main exercise 💪",
       "has_media": false,
       "version": "ee8b9d8a6a39a812",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113343,
-      "posted_at": "2026-12-01T03:57:17+00:00",
-      "excerpt": "rec ready for break out",
-      "has_media": false,
-      "version": "dd25118a7b17945e",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "motilaloswalofficial",
-      "message_id": 18577,
-      "posted_at": "2026-12-01T03:57:13+00:00",
-      "excerpt": "📊 3 Things That Will Decide the Market Today – 1st December 2026 🔴 GIFT NIFTY (Gift City Cues) GIFT Nifty is trading around 26,098, down 44 points (-0.17%), indicating a mildly negative opening for Indian markets. Asian markets are trading higher, following positive cues from Wall Street. Brent crude is trading around $90.53 per barrel, remaining elevated despite a relatively stable trend. Investors will continue to monitor crude prices and geopolitical developments. 🌍 Macro / Global Cues US markets ended higher on Monday. The Dow Jones gained 0.10%, the S&P 500 rose 0.65%, and the Nasdaq advanced 1.45%, supported by technology stocks and positive market sentiment. India’s Q2 GDP growth came",
-      "has_media": false,
-      "version": "2beacc2514b4a293",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155505,
-      "posted_at": "2026-12-01T03:56:22+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65132,
-      "posted_at": "2026-12-01T03:52:28+00:00",
-      "excerpt": "Keep eyes on jay bharat maruti Auto sales data Today If maruti post good sales Jay bharat maruti will fire 🔥",
-      "has_media": false,
-      "version": "609fda98045841c8",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155504,
-      "posted_at": "2026-12-01T03:51:15+00:00",
-      "excerpt": "Momentum Swing Setup INDO-MIM CMP 1400 Accumulate Till 1250 SL 1150 For 1800-2200++",
-      "has_media": false,
-      "version": "702fa49455056bbd",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "INDO-MIM",
-        "entry_as_posted": 1400.0,
-        "first_target": null,
-        "stop_loss": 1150.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-01T04:36:42.864502+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155503,
-      "posted_at": "2026-12-01T03:49:51+00:00",
-      "excerpt": "Equity Pick RATNAVEER ENGINEERING CMP 391 Support 385 For 400+",
-      "has_media": false,
-      "version": "f17b47aa3018ff26",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-01T04:36:42.864502+00:00"
