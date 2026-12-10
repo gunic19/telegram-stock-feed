@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T00:09:51.243338+00:00",
+  "updated_at": "2026-12-10T02:12:47.927044+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-09T04:55:56.774438+00:00",
@@ -9758,10 +9758,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 137990,
+      "newest_id": 137991,
       "gap_detected": false,
-      "checked_at": "2026-12-10T00:09:51.243338+00:00",
-      "last_success": "2026-12-10T00:09:51.243338+00:00"
+      "checked_at": "2026-12-10T02:12:47.927044+00:00",
+      "last_success": "2026-12-10T02:12:47.927044+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9769,8 +9769,8 @@
       "pages": 1,
       "newest_id": 18594,
       "gap_detected": false,
-      "checked_at": "2026-12-10T00:09:51.243338+00:00",
-      "last_success": "2026-12-10T00:09:51.243338+00:00"
+      "checked_at": "2026-12-10T02:12:47.927044+00:00",
+      "last_success": "2026-12-10T02:12:47.927044+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9778,17 +9778,17 @@
       "pages": 1,
       "newest_id": 44793,
       "gap_detected": false,
-      "checked_at": "2026-12-10T00:09:51.243338+00:00",
-      "last_success": "2026-12-10T00:09:51.243338+00:00"
+      "checked_at": "2026-12-10T02:12:47.927044+00:00",
+      "last_success": "2026-12-10T02:12:47.927044+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113704,
+      "newest_id": 113706,
       "gap_detected": false,
-      "checked_at": "2026-12-10T00:09:51.243338+00:00",
-      "last_success": "2026-12-10T00:09:51.243338+00:00"
+      "checked_at": "2026-12-10T02:12:47.927044+00:00",
+      "last_success": "2026-12-10T02:12:47.927044+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9796,26 +9796,26 @@
       "pages": 1,
       "newest_id": 155733,
       "gap_detected": false,
-      "checked_at": "2026-12-10T00:09:51.243338+00:00",
-      "last_success": "2026-12-10T00:09:51.243338+00:00"
+      "checked_at": "2026-12-10T02:12:47.927044+00:00",
+      "last_success": "2026-12-10T02:12:47.927044+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65515,
+      "newest_id": 65519,
       "gap_detected": false,
-      "checked_at": "2026-12-10T00:09:51.243338+00:00",
-      "last_success": "2026-12-10T00:09:51.243338+00:00"
+      "checked_at": "2026-12-10T02:12:47.927044+00:00",
+      "last_success": "2026-12-10T02:12:47.927044+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13898,
+      "newest_id": 13900,
       "gap_detected": false,
-      "checked_at": "2026-12-10T00:09:51.243338+00:00",
-      "last_success": "2026-12-10T00:09:51.243338+00:00"
+      "checked_at": "2026-12-10T02:12:47.927044+00:00",
+      "last_success": "2026-12-10T02:12:47.927044+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9823,22 +9823,121 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-10T00:09:51.243338+00:00",
+      "checked_at": "2026-12-10T02:12:47.927044+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-10",
-    "requests_today": 0,
+    "requests_today": 1,
     "cooldown_until": null,
-    "last_success": "2026-12-09T17:53:01.610363+00:00",
-    "last_attempt": "2026-12-09T17:53:01.610363+00:00",
+    "last_success": "2026-12-10T02:12:47.927044+00:00",
+    "last_attempt": "2026-12-10T02:12:47.927044+00:00",
     "last_error": null,
     "pending": 0,
-    "status": "idle",
-    "message": "No text shortlisted for AI."
+    "status": "ok",
+    "message": "AI processed 1/1 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65519,
+      "posted_at": "2026-12-10T02:08:50+00:00",
+      "excerpt": "ॐ नमो भगवते वासुदेवाय नमः 🙏",
+      "has_media": true,
+      "version": "53f258b74dbb2c9e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T02:12:47.927044+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65518,
+      "posted_at": "2026-12-10T01:59:58+00:00",
+      "excerpt": "🚨 FED RATE HIKE 🇺🇸 The US Fed hiked interest rates by 25 bps (0.25%). 📌 Before: 3.75%–4.00% 📌 Now: 4.00%–4.25% 📈 Hike: +25 bps This was the 2nd rate hike of 2026, as Fed Chair Kevin Warsh emphasized that inflation remains too high and the Fed remains committed…",
+      "has_media": true,
+      "version": "dd8083f56dd598f9",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T02:12:47.927044+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 137991,
+      "posted_at": "2026-12-10T01:55:48+00:00",
+      "excerpt": "❇️ Register for Today's LIVE Market Session with StockPro Chief Mentor Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) [link] ❇️ 𝗗𝗜𝗦𝗖𝗨𝗦𝗦𝗜𝗢𝗡 𝗧𝗢𝗣𝗜𝗖𝗦- ⚜️ Early Morning Stock Market Discussions ⚜️ Early Morning Stock Selection Session ⚜️ LIVE QnA Regarding upcoming Master Trader Course? Timings: 10:00 AM -11:00 AM (Today) 📲 Register Now Via This Link [link]",
+      "has_media": true,
+      "version": "a2e04f2a38c1e509",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T02:12:47.927044+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13900,
+      "posted_at": "2026-12-10T01:47:12+00:00",
+      "excerpt": "FED MEDIAN RATE FORECAST (CURRENT) ACTUAL 4.125% (FORECAST 4.125%, PREVIOUS 4.125%) FED MEDIAN RATE FORECAST (LONG RUN) ACTUAL 3.438% (FORECAST 3.375%, PREVIOUS 3.25%) Fed Policymakers see 2.5% GDP growth in 2027 versus 2.4% in September, see longer-run growth at 2.2% vs 2.0% in September",
+      "has_media": false,
+      "version": "28045738d5c3b9ed",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T02:12:47.927044+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13899,
+      "posted_at": "2026-12-10T01:46:20+00:00",
+      "excerpt": "U.S. (DEC) FED INTEREST RATE DECISION ACTUAL: 4.25% VS 4.00% PREVIOUS; EST 44.25%",
+      "has_media": false,
+      "version": "ac9514b13d080f20",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T02:12:47.927044+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65517,
+      "posted_at": "2026-12-10T01:43:11+00:00",
+      "excerpt": "3 biggest Event Happening which can change world mkt 1. Israeli New PM candidate Gadi Eisenkot officially signs the agreement to form government If this happens war will end.. 2. FED RATE MEETING 3. Impeachment voting against Trump to kick out from…",
+      "has_media": false,
+      "version": "635e550f8c4e5642",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T02:12:47.927044+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113706,
+      "posted_at": "2026-12-10T01:21:22+00:00",
+      "excerpt": "🌅 MORNING COMMENTARY 10.12.2026 🌅 ✅ Gift Nifty showing Flat to positive opening.. major event of the year end has been done .. as expected Fed increased the interest rates by 25 bps points ... so now the interest rates stands at 4.25% in US. ✅ Commentary was interesting where the Fed Governor said that chance of increasing 50 bps possible in 2027 which raises a big concern ... cause that shows FED is looking at rise in Inflation going Ahead (in short higher commodities / crude prices) ✅ Increase in interest rates would put pressure on Real Estate / Autos ... so keep that sector on watch list. ✅ Stocks / Sector to look out for Today @@ 🤜 Textile Sector = It may see continue to see buying mome",
+      "has_media": false,
+      "version": "5b6ab383df132816",
+      "category": "watch",
+      "reason": "Watch wording detected; confirm symbol and context.",
+      "observed_at": "2026-12-10T02:12:47.927044+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-10T02:12:47.927044+00:00"
+      }
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113705,
+      "posted_at": "2026-12-10T01:05:30+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-10T02:12:47.927044+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113704,
@@ -31459,149 +31558,6 @@
       "excerpt": "Ready 🚀 🚀",
       "has_media": true,
       "version": "52b4e8948692c8f0",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13735,
-      "posted_at": "2026-11-30T08:01:25+00:00",
-      "excerpt": "🚨 ADANI ENERGY SOLUTIONS – ₹10,258 MWh POWER SALE AGREEMENTS Adani Energy Solutions Limited (AESL), through its wholly owned subsidiary Powerpulse Trading Solutions Limited (PTSL), has signed Power Sale Agreements (PSAs) with various step-down subsidiaries of Adani Green Energy. - Total Contracted Capacity: 10,258 MWh (10.258 GWh) - Power Tariff: ₹4.94/kWh + cost of charging power - Project Type: Battery Energy Storage System (BESS) - Number of Projects: 6 - Agreement Date: November 30, 2026 Key Details: - PTSL will purchase power from Adani Green Energy subsidiaries. - Agreements executed in the ordinary course of business. 📌 Adds long-term power procurement arrangements through AESL's subs",
-      "has_media": false,
-      "version": "a235ee9a0e0718f7",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65092,
-      "posted_at": "2026-11-30T07:59:03+00:00",
-      "excerpt": "Index UP but still selected stocks are moving & profit booking is also coming from the upper level in many stocks.",
-      "has_media": false,
-      "version": "b6d9968b4e62a37e",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-30T10:03:40.810654+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44635,
-      "posted_at": "2026-11-30T07:53:27+00:00",
-      "excerpt": "📊 MCX | MARKET CAP CROSSES ₹1 LAKH CRORE 📅 30 NOVEMBER 2026 🚀 Multi Commodity Exchange (MCX) के shares में करीब 3% की तेजी आई और stock ₹4,029 के fresh 52-week high पर पहुंच गया. 🏆 MARKET MILESTONES 🔹 Market Capitalisation: ₹1 Lakh Crore के पार 🔹 5 Trading Sessions में करीब 15% की तेजी 🔹 1 Year Return: +96% 🔹 5 Year Return: +1,136% 🥇 BULLION PRICES RECOVERY Gold और Silver prices में लगातार दूसरे session में तेजी देखने को मिली. 🔹 Silver Futures (December 2026): ₹1,55,178 per kg | +2% 🔹 Gold Futures (December 2026): ₹1,26,400 per 10 grams Precious Metals में recovery से MCX shares को additional momentum मिला. 📊 Q2 FY27 PERFORMANCE 🟢 Net Profit: ₹454.57 Cr | +130% YoY 🟢 Revenue: ₹799.66 Cr | +11",
-      "has_media": false,
-      "version": "80ffebbefd61b251",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "MCX",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-30T10:03:40.810654+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113327,
-      "posted_at": "2026-11-30T07:41:36+00:00",
-      "excerpt": "settlement reached in tata sons meeting ???? some moves seen across tata group stocks",
-      "has_media": false,
-      "version": "299aecd9280c8c3b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155487,
-      "posted_at": "2026-11-30T07:39:11+00:00",
-      "excerpt": "KOTAK BANK BREAKOUT ONLY ABOVE 522",
-      "has_media": true,
-      "version": "331936c5465f1f98",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "KOTAK BANK",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-30T10:03:40.810654+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113326,
-      "posted_at": "2026-11-30T07:38:14+00:00",
-      "excerpt": "URBAN COMPANY = DIWALI PICK (2025) FOR TARGET 185 HIT TODAY",
-      "has_media": false,
-      "version": "eda995043d1c2b23",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "URBAN COMPANY",
-        "entry_as_posted": null,
-        "first_target": 185.0,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-30T11:16:25.712705+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155486,
-      "posted_at": "2026-11-30T07:36:55+00:00",
-      "excerpt": "NEXT BREAKOUT #Banknifty",
-      "has_media": true,
-      "version": "dec036a85ed1e286",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-11-30T08:49:39.220844+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "Banknifty",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-11-30T11:16:25.712705+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113325,
-      "posted_at": "2026-11-30T07:35:52+00:00",
-      "excerpt": "HAL = HITS FRESH 52 WK HIGHS",
-      "has_media": false,
-      "version": "b80091aba1ed58e4",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-11-30T08:49:39.220844+00:00"
