@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T18:16:46.485487+00:00",
+  "updated_at": "2026-12-10T19:55:00.986285+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-10T05:47:32.868880+00:00",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 138049,
       "gap_detected": false,
-      "checked_at": "2026-12-10T18:16:46.485487+00:00",
-      "last_success": "2026-12-10T18:16:46.485487+00:00"
+      "checked_at": "2026-12-10T19:55:00.986285+00:00",
+      "last_success": "2026-12-10T19:55:00.986285+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18598,
       "gap_detected": false,
-      "checked_at": "2026-12-10T18:16:46.485487+00:00",
-      "last_success": "2026-12-10T18:16:46.485487+00:00"
+      "checked_at": "2026-12-10T19:55:00.986285+00:00",
+      "last_success": "2026-12-10T19:55:00.986285+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44793,
       "gap_detected": false,
-      "checked_at": "2026-12-10T18:16:46.485487+00:00",
-      "last_success": "2026-12-10T18:16:46.485487+00:00"
+      "checked_at": "2026-12-10T19:55:00.986285+00:00",
+      "last_success": "2026-12-10T19:55:00.986285+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113725,
       "gap_detected": false,
-      "checked_at": "2026-12-10T18:16:46.485487+00:00",
-      "last_success": "2026-12-10T18:16:46.485487+00:00"
+      "checked_at": "2026-12-10T19:55:00.986285+00:00",
+      "last_success": "2026-12-10T19:55:00.986285+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,8 +9768,8 @@
       "pages": 1,
       "newest_id": 155739,
       "gap_detected": false,
-      "checked_at": "2026-12-10T18:16:46.485487+00:00",
-      "last_success": "2026-12-10T18:16:46.485487+00:00"
+      "checked_at": "2026-12-10T19:55:00.986285+00:00",
+      "last_success": "2026-12-10T19:55:00.986285+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9777,8 +9777,8 @@
       "pages": 1,
       "newest_id": 65584,
       "gap_detected": false,
-      "checked_at": "2026-12-10T18:16:46.485487+00:00",
-      "last_success": "2026-12-10T18:16:46.485487+00:00"
+      "checked_at": "2026-12-10T19:55:00.986285+00:00",
+      "last_success": "2026-12-10T19:55:00.986285+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13914,
       "gap_detected": false,
-      "checked_at": "2026-12-10T18:16:46.485487+00:00",
-      "last_success": "2026-12-10T18:16:46.485487+00:00"
+      "checked_at": "2026-12-10T19:55:00.986285+00:00",
+      "last_success": "2026-12-10T19:55:00.986285+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,18 +9795,18 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-10T18:16:46.485487+00:00",
+      "checked_at": "2026-12-10T19:55:00.986285+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-10",
-    "requests_today": 10,
+    "requests_today": 11,
     "cooldown_until": null,
-    "last_success": "2026-12-10T18:16:46.485487+00:00",
-    "last_attempt": "2026-12-10T18:16:46.485487+00:00",
+    "last_success": "2026-12-10T19:55:00.986285+00:00",
+    "last_attempt": "2026-12-10T19:55:00.986285+00:00",
     "last_error": null,
-    "pending": 14,
+    "pending": 6,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
@@ -10253,7 +10253,18 @@
       "symbol_candidate": "SUPRIYA",
       "stop_loss": 600.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-10T09:42:40.826293+00:00"
+      "observed_at": "2026-12-10T09:42:40.826293+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "SUPRIYA LIFE SCIENCES",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 600.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-10T19:55:00.986285+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -10286,7 +10297,18 @@
       "version": "756465ad9d1e70ea",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-10T09:42:40.826293+00:00"
+      "observed_at": "2026-12-10T09:42:40.826293+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "spicejet",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-10T19:55:00.986285+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -10308,7 +10330,18 @@
       "version": "67056147ee53328f",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-10T09:42:40.826293+00:00"
+      "observed_at": "2026-12-10T09:42:40.826293+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-10T19:55:00.986285+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -10332,7 +10365,18 @@
       "symbol_candidate": "PIDILITE",
       "stop_loss": 1600.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-10T09:42:40.826293+00:00"
+      "observed_at": "2026-12-10T09:42:40.826293+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "PIDILITE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 1600.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-10T19:55:00.986285+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -10389,7 +10433,18 @@
       "symbol_candidate": "PIDILITE",
       "stop_loss": 1600.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-10T09:42:40.826293+00:00"
+      "observed_at": "2026-12-10T09:42:40.826293+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "PIDILITE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 1600.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-10T19:55:00.986285+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -10587,7 +10642,18 @@
       "version": "da63503176516dbb",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-10T07:25:08.328049+00:00"
+      "observed_at": "2026-12-10T07:25:08.328049+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "AZAD ENGINEERING LTD",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-10T19:55:00.986285+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10598,7 +10664,18 @@
       "version": "a1ee74404f954acc",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-10T07:25:08.328049+00:00"
+      "observed_at": "2026-12-10T07:25:08.328049+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "GLASS WALL SYSTEMS LIMITED",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-10T19:55:00.986285+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -10631,7 +10708,18 @@
       "version": "7949212fed0408fd",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-10T07:25:08.328049+00:00"
+      "observed_at": "2026-12-10T07:25:08.328049+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "DIACAB",
+        "entry_as_posted": 392.0,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-10T19:55:00.986285+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
