@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T14:57:16.018021+00:00",
+  "updated_at": "2026-12-10T16:43:00.587515+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-10T05:47:32.868880+00:00",
@@ -9730,10 +9730,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138045,
+      "newest_id": 138048,
       "gap_detected": false,
-      "checked_at": "2026-12-10T14:57:16.018021+00:00",
-      "last_success": "2026-12-10T14:57:16.018021+00:00"
+      "checked_at": "2026-12-10T16:43:00.587515+00:00",
+      "last_success": "2026-12-10T16:43:00.587515+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18598,
       "gap_detected": false,
-      "checked_at": "2026-12-10T14:57:16.018021+00:00",
-      "last_success": "2026-12-10T14:57:16.018021+00:00"
+      "checked_at": "2026-12-10T16:43:00.587515+00:00",
+      "last_success": "2026-12-10T16:43:00.587515+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,17 +9750,17 @@
       "pages": 1,
       "newest_id": 44793,
       "gap_detected": false,
-      "checked_at": "2026-12-10T14:57:16.018021+00:00",
-      "last_success": "2026-12-10T14:57:16.018021+00:00"
+      "checked_at": "2026-12-10T16:43:00.587515+00:00",
+      "last_success": "2026-12-10T16:43:00.587515+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113722,
+      "newest_id": 113725,
       "gap_detected": false,
-      "checked_at": "2026-12-10T14:57:16.018021+00:00",
-      "last_success": "2026-12-10T14:57:16.018021+00:00"
+      "checked_at": "2026-12-10T16:43:00.587515+00:00",
+      "last_success": "2026-12-10T16:43:00.587515+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,26 +9768,26 @@
       "pages": 1,
       "newest_id": 155738,
       "gap_detected": false,
-      "checked_at": "2026-12-10T14:57:16.018021+00:00",
-      "last_success": "2026-12-10T14:57:16.018021+00:00"
+      "checked_at": "2026-12-10T16:43:00.587515+00:00",
+      "last_success": "2026-12-10T16:43:00.587515+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65576,
+      "newest_id": 65580,
       "gap_detected": false,
-      "checked_at": "2026-12-10T14:57:16.018021+00:00",
-      "last_success": "2026-12-10T14:57:16.018021+00:00"
+      "checked_at": "2026-12-10T16:43:00.587515+00:00",
+      "last_success": "2026-12-10T16:43:00.587515+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13911,
+      "newest_id": 13914,
       "gap_detected": false,
-      "checked_at": "2026-12-10T14:57:16.018021+00:00",
-      "last_success": "2026-12-10T14:57:16.018021+00:00"
+      "checked_at": "2026-12-10T16:43:00.587515+00:00",
+      "last_success": "2026-12-10T16:43:00.587515+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9795,143 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-10T14:57:16.018021+00:00",
+      "checked_at": "2026-12-10T16:43:00.587515+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-10",
-    "requests_today": 8,
-    "cooldown_until": "2026-12-10T15:57:16.018021+00:00",
+    "requests_today": 9,
+    "cooldown_until": "2026-12-10T17:43:00.587515+00:00",
     "last_success": "2026-12-10T07:25:08.328049+00:00",
-    "last_attempt": "2026-12-10T14:57:16.018021+00:00",
+    "last_attempt": "2026-12-10T16:43:00.587515+00:00",
     "last_error": "HTTP 503",
-    "pending": 19,
+    "pending": 21,
     "status": "error",
     "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65580,
+      "posted_at": "2026-12-10T16:30:50+00:00",
+      "excerpt": "Netanyahu will lose power After 10 PM today once Gadi takes oath as new PM. Now he will sit in Opposition like Rahul Gandhi",
+      "has_media": false,
+      "version": "7efd26190111de13",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T16:43:00.587515+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113725,
+      "posted_at": "2026-12-10T16:26:08+00:00",
+      "excerpt": "Tata chemicals and tata investment in Focus tomorrow",
+      "has_media": false,
+      "version": "1fd7badebd51f014",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T16:43:00.587515+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13914,
+      "posted_at": "2026-12-10T16:24:34+00:00",
+      "excerpt": "Ye 4 Stocks hai Jo is Cyber Security Sector me acha kaam karte hai Focus me rakhna Baki Jo bhi kro SL ke sath Risk management ke sath karna",
+      "has_media": true,
+      "version": "0ceb32a165531c86",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-10T16:43:00.587515+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13913,
+      "posted_at": "2026-12-10T16:23:27+00:00",
+      "excerpt": "Cyber Attacks ke case abhi jayada aa rahe hai , India me bhi and USA and other country me bhi",
+      "has_media": true,
+      "version": "8cd01849925ba463",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T16:43:00.587515+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113724,
+      "posted_at": "2026-12-10T16:22:42+00:00",
+      "excerpt": "Enjoying the wedding / music 💒 night",
+      "has_media": true,
+      "version": "9c6cf76e4b36819f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T16:43:00.587515+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113723,
+      "posted_at": "2026-12-10T16:21:56+00:00",
+      "excerpt": "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod: Report [link]",
+      "has_media": false,
+      "version": "445451fcea5f3dcb",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T16:43:00.587515+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65579,
+      "posted_at": "2026-12-10T16:15:31+00:00",
+      "excerpt": "Global mkt deep red + Gold also falling bcoz big event in Israel Israel live: Eisenkot faces confidence vote Next few hours will decide Netanyahu is back or kick out from PM post",
+      "has_media": true,
+      "version": "bdb1e48b70629e36",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T16:43:00.587515+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65577,
+      "posted_at": "2026-12-10T16:10:38+00:00",
+      "excerpt": "Global mkt deep red + Gold also falling bcoz big event in Israel Israel live: Eisenkot faces confidence vote Next few hours will decide Netanyahu is back or kick out from PM post",
+      "has_media": true,
+      "version": "bdb1e48b70629e36",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T16:43:00.587515+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138048,
+      "posted_at": "2026-12-10T15:40:24+00:00",
+      "excerpt": "🚀 HUGE RESPONSE TO STOCKPRO PREMIUM RESEARCH GROUP (PREMIUM CLUB)! 🔥 📢 Registrations are now OPEN for a VERY LIMITED TIME! ⚡️ High demand | Limited availability | First Come, First Served! 🔥 Don't miss the opportunity to be part of our Premium Club. Secure your registration before the slots are filled! 📞 CONTACT STOCKPRO TEAM NOW! [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "d317f51fccc8a9e7",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T16:43:00.587515+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138046,
+      "posted_at": "2026-12-10T15:39:53+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-10T16:43:00.587515+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65576,
+      "posted_at": "2026-12-10T14:49:46+00:00",
+      "excerpt": "If you bought just 100 shares of Dr. Reddy’s Laboratories at ₹8 each in 1992, here’s how your investment would have grown today. Initial Investment: 100 shares × ₹8 = ₹800 Splits & Bonus History: 🎁 1. Jan 1993: 1:1 Bonus → 200 shares 2. May 1994: 2:1 Bonus → 600 shares 3. Oct 2001: 2:1 Split → 1200 shares 4. Aug 2006: 1:1 Bonus → 2400 shares 5. Oct 2024: 5:1 Split → 1,2000 shares Share Price (9 Dec 2026): ₹1,443.20 Total Value: 1,2000 × ₹1,443.20 = ₹1,73,18,400 Assuming a purchase price of ₹8 per share, your ₹800 investment in 1992 would now be worth ₹1.73 cr, excluding dividends. Power of Long-Term Investing! - Forward from telegram",
+      "has_media": false,
+      "version": "cad33174708dd4f4",
+      "category": "news",
+      "reason": "Possible company news; AI/name and original require verification.",
+      "observed_at": "2026-12-10T16:43:00.587515+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65576,
@@ -31377,127 +31498,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-12-01T04:36:42.864502+00:00"
       }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155515,
-      "posted_at": "2026-12-01T04:14:16+00:00",
-      "excerpt": "TO BECOME PART OF THE PRIME COMMUNITY, REACH US @SG005 ✔️",
-      "has_media": false,
-      "version": "13ac3b05549aac25",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155514,
-      "posted_at": "2026-12-01T04:13:10+00:00",
-      "excerpt": "BRAIN IN USE 👏 👏 👏 TOLD YOU! PRIME GROUP HAVE THE SMARTEST TRADERS FROM INDIA 🇮🇳",
-      "has_media": true,
-      "version": "7987b5ed3c14af83",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65136,
-      "posted_at": "2026-12-01T04:12:42+00:00",
-      "excerpt": "Jay bharat maruti 3.5% day high crossing",
-      "has_media": true,
-      "version": "a5d28f268cfeb612",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155512,
-      "posted_at": "2026-12-01T04:12:07+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65135,
-      "posted_at": "2026-12-01T04:11:33+00:00",
-      "excerpt": "Jay bharat maruti 2.5% day high",
-      "has_media": false,
-      "version": "adeb41197241bb65",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113350,
-      "posted_at": "2026-12-01T04:10:33+00:00",
-      "excerpt": "GAIL ABOVE 192.45 CAN SEE MOVES TOWARDS 194 AND ABOVE 194.65 CAN SEE MOVES TOWARDS 198/202+ = POSITIONAL = CASH",
-      "has_media": false,
-      "version": "0c1070f68a40f68d",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155511,
-      "posted_at": "2026-12-01T04:07:24+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113349,
-      "posted_at": "2026-12-01T04:06:11+00:00",
-      "excerpt": "tata sons ipo may come end January to post budget",
-      "has_media": false,
-      "version": "15e1ac7e01fb03b6",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65134,
-      "posted_at": "2026-12-01T04:06:07+00:00",
-      "excerpt": "Kross looking very good on chart did you checked??",
-      "has_media": true,
-      "version": "ef97628eb590297f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65133,
-      "posted_at": "2026-12-01T04:05:11+00:00",
-      "excerpt": "Kross looking very good on chart did you checked??",
-      "has_media": false,
-      "version": "28ea7d3c306c05fb",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113348,
-      "posted_at": "2026-12-01T04:04:32+00:00",
-      "excerpt": "KITEX HEADING UPPER CIRCUIT",
-      "has_media": false,
-      "version": "28d831b47981aba9",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
     }
   ]
 }
