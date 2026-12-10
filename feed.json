@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T09:42:40.826293+00:00",
+  "updated_at": "2026-12-10T11:21:33.775953+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-10T05:47:32.868880+00:00",
@@ -9732,17 +9732,17 @@
       "pages": 1,
       "newest_id": 138035,
       "gap_detected": false,
-      "checked_at": "2026-12-10T09:42:40.826293+00:00",
-      "last_success": "2026-12-10T09:42:40.826293+00:00"
+      "checked_at": "2026-12-10T11:21:33.775953+00:00",
+      "last_success": "2026-12-10T11:21:33.775953+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 18597,
+      "newest_id": 18598,
       "gap_detected": false,
-      "checked_at": "2026-12-10T09:42:40.826293+00:00",
-      "last_success": "2026-12-10T09:42:40.826293+00:00"
+      "checked_at": "2026-12-10T11:21:33.775953+00:00",
+      "last_success": "2026-12-10T11:21:33.775953+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44793,
       "gap_detected": false,
-      "checked_at": "2026-12-10T09:42:40.826293+00:00",
-      "last_success": "2026-12-10T09:42:40.826293+00:00"
+      "checked_at": "2026-12-10T11:21:33.775953+00:00",
+      "last_success": "2026-12-10T11:21:33.775953+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,8 +9759,8 @@
       "pages": 1,
       "newest_id": 113722,
       "gap_detected": false,
-      "checked_at": "2026-12-10T09:42:40.826293+00:00",
-      "last_success": "2026-12-10T09:42:40.826293+00:00"
+      "checked_at": "2026-12-10T11:21:33.775953+00:00",
+      "last_success": "2026-12-10T11:21:33.775953+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9768,17 +9768,17 @@
       "pages": 1,
       "newest_id": 155738,
       "gap_detected": false,
-      "checked_at": "2026-12-10T09:42:40.826293+00:00",
-      "last_success": "2026-12-10T09:42:40.826293+00:00"
+      "checked_at": "2026-12-10T11:21:33.775953+00:00",
+      "last_success": "2026-12-10T11:21:33.775953+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65566,
+      "newest_id": 65567,
       "gap_detected": false,
-      "checked_at": "2026-12-10T09:42:40.826293+00:00",
-      "last_success": "2026-12-10T09:42:40.826293+00:00"
+      "checked_at": "2026-12-10T11:21:33.775953+00:00",
+      "last_success": "2026-12-10T11:21:33.775953+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13909,
       "gap_detected": false,
-      "checked_at": "2026-12-10T09:42:40.826293+00:00",
-      "last_success": "2026-12-10T09:42:40.826293+00:00"
+      "checked_at": "2026-12-10T11:21:33.775953+00:00",
+      "last_success": "2026-12-10T11:21:33.775953+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9795,44 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-10T09:42:40.826293+00:00",
+      "checked_at": "2026-12-10T11:21:33.775953+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-10",
-    "requests_today": 5,
-    "cooldown_until": "2026-12-10T10:42:40.826293+00:00",
+    "requests_today": 6,
+    "cooldown_until": "2026-12-10T12:21:33.775953+00:00",
     "last_success": "2026-12-10T07:25:08.328049+00:00",
-    "last_attempt": "2026-12-10T09:42:40.826293+00:00",
+    "last_attempt": "2026-12-10T11:21:33.775953+00:00",
     "last_error": "HTTP 503",
     "pending": 16,
     "status": "error",
     "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "motilaloswalofficial",
+      "message_id": 18598,
+      "posted_at": "2026-12-10T10:41:39+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-10T11:21:33.775953+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65567,
+      "posted_at": "2026-12-10T09:45:24+00:00",
+      "excerpt": "📉 Nifty is now below 25,800. If it closes below 25,800, it may move towards 25,500 in the coming days. The market is weak due to expectations of 2 more Fed rate hikes in 2027 and Trump’s fresh strike threat against Iran. 📊 The Small Cap Index is showing…",
+      "has_media": false,
+      "version": "d7db056c356f0f30",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-10T11:21:33.775953+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 138035,
@@ -31500,39 +31522,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65130,
-      "posted_at": "2026-12-01T03:49:44+00:00",
-      "excerpt": "Keep eyes on jay bharat maruti Auto sales data Today If maruti post good sales Jay bharat maruti will fire 🔥",
-      "has_media": false,
-      "version": "609fda98045841c8",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44646,
-      "posted_at": "2026-12-01T03:48:56+00:00",
-      "excerpt": "📊 FII SHAREHOLDING UPDATE 📅 1 DECEMBER 2026 🏦 FIIs INCREASE STAKES FIIs ने Nifty 500 की 116 companies में लगातार दो quarters यानी June 2026 और September 2026 में अपनी shareholding बढ़ाई. 🚀 10 STOCKS DELIVER OVER 100% RETURNS 1️⃣ CUPID - 405% 2️⃣ WELSPUN CORP - 185% 3️⃣ HFCL 4️⃣ WELSPUN LIVING 5️⃣ LAURUS LABS 6️⃣ ADITYA INFOTECH 7️⃣ SANSERA ENGINEERING 8️⃣ ALLIED BLENDERS AND DISTILLERS 9️⃣ SYRMA SGS TECHNOLOGY 🔟 GLAND PHARMA 📈 FII HOLDING INCREASE • CUPID: 1.01% → 4.17% → 4.69% • WELSPUN CORP: 11.23% → 14.61% → 23.09% Figures represent March → June → September 2026 quarters. 💰 WHERE FIIs HOLD THE MOST Four companies among these 116 stocks had FII holdings worth over ₹50,000 Cr as of November",
-      "has_media": false,
-      "version": "0ebfa06c2513553f",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-01T04:36:42.864502+00:00"
-      }
     }
   ]
 }
