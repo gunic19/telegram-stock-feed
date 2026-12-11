@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T23:55:06.518415+00:00",
+  "updated_at": "2026-12-11T01:39:45.694739+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-10T05:47:32.868880+00:00",
@@ -9732,8 +9732,8 @@
       "pages": 1,
       "newest_id": 138049,
       "gap_detected": false,
-      "checked_at": "2026-12-10T23:55:06.518415+00:00",
-      "last_success": "2026-12-10T23:55:06.518415+00:00"
+      "checked_at": "2026-12-11T01:39:45.694739+00:00",
+      "last_success": "2026-12-11T01:39:45.694739+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18598,
       "gap_detected": false,
-      "checked_at": "2026-12-10T23:55:06.518415+00:00",
-      "last_success": "2026-12-10T23:55:06.518415+00:00"
+      "checked_at": "2026-12-11T01:39:45.694739+00:00",
+      "last_success": "2026-12-11T01:39:45.694739+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,8 +9750,8 @@
       "pages": 1,
       "newest_id": 44793,
       "gap_detected": false,
-      "checked_at": "2026-12-10T23:55:06.518415+00:00",
-      "last_success": "2026-12-10T23:55:06.518415+00:00"
+      "checked_at": "2026-12-11T01:39:45.694739+00:00",
+      "last_success": "2026-12-11T01:39:45.694739+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9759,26 +9759,26 @@
       "pages": 1,
       "newest_id": 113726,
       "gap_detected": false,
-      "checked_at": "2026-12-10T23:55:06.518415+00:00",
-      "last_success": "2026-12-10T23:55:06.518415+00:00"
+      "checked_at": "2026-12-11T01:39:45.694739+00:00",
+      "last_success": "2026-12-11T01:39:45.694739+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155739,
+      "newest_id": 155740,
       "gap_detected": false,
-      "checked_at": "2026-12-10T23:55:06.518415+00:00",
-      "last_success": "2026-12-10T23:55:06.518415+00:00"
+      "checked_at": "2026-12-11T01:39:45.694739+00:00",
+      "last_success": "2026-12-11T01:39:45.694739+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65584,
+      "newest_id": 65587,
       "gap_detected": false,
-      "checked_at": "2026-12-10T23:55:06.518415+00:00",
-      "last_success": "2026-12-10T23:55:06.518415+00:00"
+      "checked_at": "2026-12-11T01:39:45.694739+00:00",
+      "last_success": "2026-12-11T01:39:45.694739+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9786,8 +9786,8 @@
       "pages": 1,
       "newest_id": 13914,
       "gap_detected": false,
-      "checked_at": "2026-12-10T23:55:06.518415+00:00",
-      "last_success": "2026-12-10T23:55:06.518415+00:00"
+      "checked_at": "2026-12-11T01:39:45.694739+00:00",
+      "last_success": "2026-12-11T01:39:45.694739+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,13 +9795,13 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-10T23:55:06.518415+00:00",
+      "checked_at": "2026-12-11T01:39:45.694739+00:00",
       "last_success": null
     }
   },
   "ai_status": {
-    "day_utc": "2026-12-10",
-    "requests_today": 13,
+    "day_utc": "2026-12-11",
+    "requests_today": 0,
     "cooldown_until": null,
     "last_success": "2026-12-10T22:41:33.933854+00:00",
     "last_attempt": "2026-12-10T22:41:33.933854+00:00",
@@ -9811,6 +9811,39 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155740,
+      "posted_at": "2026-12-11T01:14:47+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-11T01:39:45.694739+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65587,
+      "posted_at": "2026-12-11T00:10:59+00:00",
+      "excerpt": "3 biggest Event Happening which can change world mkt 1. Israeli New PM candidate Gadi Eisenkot officially signs the agreement to form government If this happens war will end.. 2. FED RATE MEETING 3. Impeachment voting against Trump to kick out from…",
+      "has_media": false,
+      "version": "635e550f8c4e5642",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T01:39:45.694739+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65585,
+      "posted_at": "2026-12-11T00:08:30+00:00",
+      "excerpt": "3 biggest Event Happening which can change world mkt 1. Israeli New PM candidate Gadi Eisenkot officially signs the agreement to form government If this happens war will end.. 2. FED RATE MEETING 3. Impeachment voting against Trump to kick out from…",
+      "has_media": false,
+      "version": "635e550f8c4e5642",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T01:39:45.694739+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113726,
@@ -31643,39 +31676,6 @@
       "excerpt": "🍾 LIQUOR STOCKS UNDER PRESSURE 📅 1 DECEMBER 2026 🔴 RADICO KHAITAN Shares में करीब 4% की गिरावट आई और दिन के दौरान गिरावट 5% तक पहुंची. 🔴 UNITED SPIRITS Shares करीब 1.2% नीचे ₹1,456.90 पर trade हुए. 🏛 REASON BEHIND FALL Delhi Government नई liquor excise policy पर विचार कर सकती है. Reported proposals include: • Excise duty में बढ़ोतरी. • Liquor vends के लिए stricter licensing norms. • Hotels और restaurants के लिए enhanced eligibility criteria. • Compliance requirements सख्त करने की योजना. • Existing liquor outlets के network को rationalise करने पर विचार. 📌 KEY UPDATE Delhi Cabinet meeting में नई liquor policy से जुड़े proposals पर चर्चा की संभावना है. अभी ये reported proposals हैं और final pol",
       "has_media": false,
       "version": "af9ce9232bf60ddd",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65139,
-      "posted_at": "2026-12-01T04:32:45+00:00",
-      "excerpt": "Reason of Rally in Apex frozen & Avanti feed UAE / Dubai need more frozen shrimps option",
-      "has_media": false,
-      "version": "7c9ba346fc25ad8a",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137619,
-      "posted_at": "2026-12-01T04:32:10+00:00",
-      "excerpt": "We have just started today's sesison- please register and join fast [link]",
-      "has_media": false,
-      "version": "e51e1a66e6f3486f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65138,
-      "posted_at": "2026-12-01T04:27:57+00:00",
-      "excerpt": "🟢 BHARAT SEATS – POSITIVE news ITAT Delhi has dismissed the Income Tax Department’s appeal related to AY 2014–15. 💰 Tax Demand: NIL ✅ Tax dispute goes in company’s favour",
-      "has_media": false,
-      "version": "6382012fec355b68",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-01T04:36:42.864502+00:00"
