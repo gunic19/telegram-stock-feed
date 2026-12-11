@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T01:39:45.694739+00:00",
+  "updated_at": "2026-12-11T03:22:34.742491+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-10T05:47:32.868880+00:00",
@@ -9730,10 +9730,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138049,
+      "newest_id": 138053,
       "gap_detected": false,
-      "checked_at": "2026-12-11T01:39:45.694739+00:00",
-      "last_success": "2026-12-11T01:39:45.694739+00:00"
+      "checked_at": "2026-12-11T03:22:34.742491+00:00",
+      "last_success": "2026-12-11T03:22:34.742491+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9741,8 +9741,8 @@
       "pages": 1,
       "newest_id": 18598,
       "gap_detected": false,
-      "checked_at": "2026-12-11T01:39:45.694739+00:00",
-      "last_success": "2026-12-11T01:39:45.694739+00:00"
+      "checked_at": "2026-12-11T03:22:34.742491+00:00",
+      "last_success": "2026-12-11T03:22:34.742491+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9750,44 +9750,44 @@
       "pages": 1,
       "newest_id": 44793,
       "gap_detected": false,
-      "checked_at": "2026-12-11T01:39:45.694739+00:00",
-      "last_success": "2026-12-11T01:39:45.694739+00:00"
+      "checked_at": "2026-12-11T03:22:34.742491+00:00",
+      "last_success": "2026-12-11T03:22:34.742491+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113726,
+      "newest_id": 113730,
       "gap_detected": false,
-      "checked_at": "2026-12-11T01:39:45.694739+00:00",
-      "last_success": "2026-12-11T01:39:45.694739+00:00"
+      "checked_at": "2026-12-11T03:22:34.742491+00:00",
+      "last_success": "2026-12-11T03:22:34.742491+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155740,
+      "newest_id": 155741,
       "gap_detected": false,
-      "checked_at": "2026-12-11T01:39:45.694739+00:00",
-      "last_success": "2026-12-11T01:39:45.694739+00:00"
+      "checked_at": "2026-12-11T03:22:34.742491+00:00",
+      "last_success": "2026-12-11T03:22:34.742491+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65587,
+      "newest_id": 65591,
       "gap_detected": false,
-      "checked_at": "2026-12-11T01:39:45.694739+00:00",
-      "last_success": "2026-12-11T01:39:45.694739+00:00"
+      "checked_at": "2026-12-11T03:22:34.742491+00:00",
+      "last_success": "2026-12-11T03:22:34.742491+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13914,
+      "newest_id": 13918,
       "gap_detected": false,
-      "checked_at": "2026-12-11T01:39:45.694739+00:00",
-      "last_success": "2026-12-11T01:39:45.694739+00:00"
+      "checked_at": "2026-12-11T03:22:34.742491+00:00",
+      "last_success": "2026-12-11T03:22:34.742491+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9795,22 +9795,242 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-11T01:39:45.694739+00:00",
+      "checked_at": "2026-12-11T03:22:34.742491+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-11",
-    "requests_today": 0,
+    "requests_today": 1,
     "cooldown_until": null,
-    "last_success": "2026-12-10T22:41:33.933854+00:00",
-    "last_attempt": "2026-12-10T22:41:33.933854+00:00",
+    "last_success": "2026-12-11T03:22:34.742491+00:00",
+    "last_attempt": "2026-12-11T03:22:34.742491+00:00",
     "last_error": null,
     "pending": 0,
-    "status": "idle",
-    "message": "No text shortlisted for AI."
+    "status": "ok",
+    "message": "AI processed 4/4 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 113730,
+      "posted_at": "2026-12-11T03:16:24+00:00",
+      "excerpt": "We have to see if Gold and Silver sustains last time low levels of breaks Below If they break then huge unwinding can be seen",
+      "has_media": false,
+      "version": "36257fce2aef1067",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113729,
+      "posted_at": "2026-12-11T03:12:48+00:00",
+      "excerpt": "Tata Sons IPO = buzz now getting confirmed .. Tata Investment / Tata Chemicals will be focus",
+      "has_media": false,
+      "version": "f383e1dcef03137c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113728,
+      "posted_at": "2026-12-11T03:08:52+00:00",
+      "excerpt": "🌅 Morning Commentary 11.12.2026 🌅 ✅ Markets are bit nervous looking at US markets correction and also US $ strengthening which is putting pressure on Metals .. that is the reason you saw heavy selling in Gold /Silver and Bitcoins also ✅ Our markets are in fatigue mode ... hence stock specific approach becomes important ... ✅ Defense Stocks = HAL /BEL / BDL / Mazgaon dock etc are looking good but do not jump to buy on opening. ✅ Metals = Hindalco / Nalco / Jsw Steel / Vedanta / Jindal Steel / Tata Steel may see correction ✅ Textiles = Dip would be an opportunity , list has been shared aleady ✅ Mid Pharma is giving good opportunity for buying in staggered manner = names has been shared before ",
+      "has_media": false,
+      "version": "9de4bad61a54b272",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-11T03:22:34.742491+00:00"
+      }
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65591,
+      "posted_at": "2026-12-11T03:01:36+00:00",
+      "excerpt": "Top global update: 1. Israel got a new PM ,his speech on IRAN is important. TRUMP called him for fresh attack on IRAN. 🛑 Negative for mkt My view : Arab party of Israel in govt will stop fresh war approval 2. TRUMP can't attack without Parliament approval, new bill passed . positive for mkt 3. Trump got war funding till March 2027 🛑 Negative for mkt 4. US shutdown possible next week : Trump will face problem 5. Massive Cyberattack on American govt Today is Friday: no one wants to take risk on Saturday Sunday for Trump's madness speech or attack plan Avoid trade Today",
+      "has_media": false,
+      "version": "e77a78535fd8b34a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113727,
+      "posted_at": "2026-12-11T03:00:25+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138053,
+      "posted_at": "2026-12-11T02:59:30+00:00",
+      "excerpt": "🚀 HUGE RESPONSE TO STOCKPRO PREMIUM RESEARCH GROUP (PREMIUM CLUB)! 🔥 📢 Registrations are now OPEN for a VERY LIMITED TIME! ⚡️ High demand | Limited availability | First Come, First Served! 🔥 Don't miss the opportunity to be part of our Premium Club. Secure your registration before the slots are filled! 📞 CONTACT STOCKPRO TEAM NOW! [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "d317f51fccc8a9e7",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138051,
+      "posted_at": "2026-12-11T02:58:47+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13918,
+      "posted_at": "2026-12-11T02:57:01+00:00",
+      "excerpt": "🇺🇸 US MARKET – SHARP SELL-OFF • Dow Jones plunged 3.17%, shedding 1,610.24 points to close at 49,124.93. • S&P 500 declined 2.95%, losing 213.93 points to close at 7,044.14. • Nasdaq fell 3.02%, shedding 725.60 points to close at 23,337.79.",
+      "has_media": false,
+      "version": "09ddffd19d6b9a6e",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-11T03:22:34.742491+00:00"
+      }
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13917,
+      "posted_at": "2026-12-11T02:51:08+00:00",
+      "excerpt": "Gold prices decline almost 1%, trading at $3,646.23 an ounce",
+      "has_media": false,
+      "version": "5a3e9904ef1a6832",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13916,
+      "posted_at": "2026-12-11T02:50:41+00:00",
+      "excerpt": "SEBI SOCIAL MEDIA MANDATE & MANDATORY DISCLAIMER AS REQUIRED BY SEBI KIND ATTENTION OF ALL MEMBERS Disclaimer from Admins as per SEBI norms: Equity Investment are subject to 100% market risks. Refer your financial consultant advice before Investing. This group/channel is only for Educational and Learning, Knowledge Purposes. Admins have no responsibility for your intended decision & financial losses. Keep calculated & always analyzed your cash position and risk bearing capacity before following msg of our group postings. Stock market investments are VERY RISKY and being part of this group, you agree that you understand the Market risks involved. Profits and Losses are part of Share market. K",
+      "has_media": false,
+      "version": "10b65f956b8430d8",
+      "category": "news",
+      "reason": "Possible company news; AI/name and original require verification.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-11T03:22:34.742491+00:00"
+      }
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13915,
+      "posted_at": "2026-12-11T02:50:35+00:00",
+      "excerpt": "💐 GOOD MORNING 😊 🙏 🌄",
+      "has_media": false,
+      "version": "f064367430620c51",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65590,
+      "posted_at": "2026-12-11T02:40:34+00:00",
+      "excerpt": "Dow -1230 down 👎 NASDAQ -480 down 👎 all global mkt red Gold also 2.75% down",
+      "has_media": false,
+      "version": "fccbf5b7277e352f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65589,
+      "posted_at": "2026-12-11T02:33:36+00:00",
+      "excerpt": "BRENT crude below $90 🤩 It may come $85 soon",
+      "has_media": true,
+      "version": "713457bf4999a4e1",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155741,
+      "posted_at": "2026-12-11T02:22:58+00:00",
+      "excerpt": "🙏 GOOD MORNING ALL 🌻 🌺 Have A Profitable Day today 🌹 NOTE: POSTS HERE ARE BASED ON MY RESEARCH AND ARE FOR EDUCATIONAL PURPOSES ONLY. We are not liable for any Profit or Loss. PLEASE CONSULT YOUR FINANCIAL ADVISOR BEFORE BUYING OR SELLING. THANKS! ✨ Few useful Abbreviations for new traders: SL: Stop Loss TGT: Target CMP: Current Market PRICE BTST: Buy Today Sell Tomorrow STBT: Sell Today Buy Tomorrow The profit/loss figures mentioned are indicative and based on assumptions. Futures: Single Lot OPTIONS: Single lot Index: 4-5lots",
+      "has_media": false,
+      "version": "c4f956dc1071b58d",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-11T03:22:34.742491+00:00"
+      }
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65588,
+      "posted_at": "2026-12-11T02:20:10+00:00",
+      "excerpt": "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके। शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तुते॥ 🙏 जय माता दी 🙏",
+      "has_media": true,
+      "version": "28f62f0653d634ec",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138050,
+      "posted_at": "2026-12-11T02:12:23+00:00",
+      "excerpt": "❇️ Register for Today's LIVE Market Session with StockPro Chief Mentor Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) [link] ❇️ 𝗗𝗜𝗦𝗖𝗨𝗦𝗦𝗜𝗢𝗡 𝗧𝗢𝗣𝗜𝗖𝗦- ⚜️ Early Morning Stock Market Discussions ⚜️ Early Morning Stock Selection Session ⚜️ LIVE QnA Regarding upcoming Master Trader Course? Timings: 10:00 AM -11:00 AM (Today) 📲 Register Now Via This Link [link]",
+      "has_media": true,
+      "version": "a2e04f2a38c1e509",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T03:22:34.742491+00:00"
+    },
     {
       "channel": "STOCKGAINERSS",
       "message_id": 155740,
@@ -31442,243 +31662,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-01T06:53:42.959482+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65143,
-      "posted_at": "2026-12-01T05:08:27+00:00",
-      "excerpt": "Paras defence 1280 to 1385 again 6% up 😍",
-      "has_media": false,
-      "version": "2edea86a800c40b1",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44649,
-      "posted_at": "2026-12-01T05:06:12+00:00",
-      "excerpt": "✈️ SPICEJET PERFORMANCE UPDATE 📅 OCTOBER 2026 DATA ⚠️ ON-TIME PERFORMANCE SpiceJet की October में on-time performance सिर्फ 19.3% रही. यह प्रमुख domestic airlines में सबसे कम थी. 🔴 FLIGHT DELAYS • 33.78% flights 2 घंटे से ज्यादा delayed. • Cancellation Rate: 18% • Industry Average Cancellation Rate: 0.84% 📉 MARKET SHARE October में domestic aviation market में SpiceJet की हिस्सेदारी सिर्फ 1% रही. January 2026 में यह 3.9% थी. 👥 PASSENGER TRAFFIC • October: 1.39 lakh passengers • January: 5.92 lakh passengers 📊 PASSENGER LOAD FACTOR October में 80.5% रहा. September में यह 78.8% था. 🌍 AIRLINES COMPARISON ON-TIME PERFORMANCE 🟢 IndiGo: 86.5% 🟢 Akasa Air: 85.9% 🟢 Air India Group: 82.3% 🔴 Alliance ",
-      "has_media": false,
-      "version": "524361bc28e73b5c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113357,
-      "posted_at": "2026-12-01T05:05:45+00:00",
-      "excerpt": "day belongs to PSU STOCKS GAIL REC / PFC HAL / BDL RVNL / RAILTEL",
-      "has_media": false,
-      "version": "2a4fbb7aa03d3bbd",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65142,
-      "posted_at": "2026-12-01T05:05:14+00:00",
-      "excerpt": "NIFTY Defence has given breakout 👀 If it sustains then strong move possible in defence stocks till budget 😊",
-      "has_media": true,
-      "version": "5db67a6c54d27fa3",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-01T14:08:03.689250+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137622,
-      "posted_at": "2026-12-01T05:02:41+00:00",
-      "excerpt": "SCALPING TRADE AFCON Looks Good ABOVE 245 SL 220 Targets 250-255-260-265-275 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
-      "has_media": false,
-      "version": "aac8b6638c636003",
-      "category": "watch",
-      "symbol_candidate": "AFCON",
-      "stop_loss": 220.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "AFCON",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 220.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-01T09:43:21.559323+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137621,
-      "posted_at": "2026-12-01T05:01:55+00:00",
-      "excerpt": "SCALPING TRADE AFCON Looks Good ABOVE 245 SL 220 Targets 250-255-260-265-275 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
-      "has_media": false,
-      "version": "aac8b6638c636003",
-      "category": "watch",
-      "symbol_candidate": "AFCON",
-      "stop_loss": 220.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "AFCON",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 220.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-01T09:43:21.559323+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65141,
-      "posted_at": "2026-12-01T04:59:57+00:00",
-      "excerpt": "INDIA GDP QUARTERLY (YOY) (Q2) ACTUAL: 7.9% VS 7.8% PREVIOUS; EST 7.7% India GDP Growth 😍 😍",
-      "has_media": false,
-      "version": "eebde2042888dfd0",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137620,
-      "posted_at": "2026-12-01T04:56:12+00:00",
-      "excerpt": "SCALPING TRADE CUPID Looks Good ABOVE 432 SL 410 Targets 440-445-450 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
-      "has_media": false,
-      "version": "991897dd73927548",
-      "category": "watch",
-      "symbol_candidate": "CUPID",
-      "stop_loss": 410.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "CUPID",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 410.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-01T09:43:21.559323+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113356,
-      "posted_at": "2026-12-01T04:52:35+00:00",
-      "excerpt": "GASIFICATION = BIG PROJECT ON CARDS IN BUDGET",
-      "has_media": false,
-      "version": "4b74ac9c8b3b0db6",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44648,
-      "posted_at": "2026-12-01T04:51:24+00:00",
-      "excerpt": "📌 BUZZING STOCKS 📅 1 DECEMBER 2026 🎨 INDIGO PAINTS Shares में 6% की तेजी. Board 4 December को share buyback proposal पर विचार करेगा. 💊 CORONA REMEDIES Shares करीब 4% गिरे. Block deal में 23 lakh shares का transaction हुआ. 🚆 GATEWAY DISTRIPARKS Shares 2% से ज्यादा बढ़े. Gujarat के New Ankleshwar MMLP में EXIM Rail Operations शुरू करने की तैयारी. 🏦 HDFC BANK Shares 1% से ज्यादा नीचे. Puneet Sharma ने 1 December से CFO का charge संभाला. उन्होंने Srinivasan Vaidyanathan की जगह ली. 🎰 DELTA CORP Shares 6% गिरे. Subsidiary HCEPL का MV Casino Royale business और related assets ₹300 Cr में बेचने की मंजूरी. 🚗 FORCE MOTORS Shares करीब 2% बढ़े. November 2026 sales में 21.44% YoY growth. Total sales: 3,50",
-      "has_media": false,
-      "version": "896a76d858767ab8",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-01T14:08:03.689250+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65140,
-      "posted_at": "2026-12-01T04:50:20+00:00",
-      "excerpt": "Nifty Small cap index little rejected from near resistance zone if it sustains above 19850 level then sharp buying possible 👀",
-      "has_media": true,
-      "version": "45e0c75ea261ab46",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113355,
-      "posted_at": "2026-12-01T04:49:26+00:00",
-      "excerpt": "MONDAY MORNING COMMENTARY",
-      "has_media": true,
-      "version": "9495825d435965bd",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113354,
-      "posted_at": "2026-12-01T04:48:46+00:00",
-      "excerpt": "CONCOR BREAKING OUT",
-      "has_media": false,
-      "version": "7f7899d86e426f6f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113353,
-      "posted_at": "2026-12-01T04:48:35+00:00",
-      "excerpt": "PIZZA = TEJI MEIN = JUBILANT FOOD = MORNING COMMENTARY",
-      "has_media": false,
-      "version": "bfd5d59e64c5498a",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113352,
-      "posted_at": "2026-12-01T04:39:29+00:00",
-      "excerpt": "PIZZA = TEJI MEIN = JUBILANT FOOD = MORNING COMMENTARY",
-      "has_media": false,
-      "version": "bfd5d59e64c5498a",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T06:53:42.959482+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44647,
-      "posted_at": "2026-12-01T04:35:50+00:00",
-      "excerpt": "🍾 LIQUOR STOCKS UNDER PRESSURE 📅 1 DECEMBER 2026 🔴 RADICO KHAITAN Shares में करीब 4% की गिरावट आई और दिन के दौरान गिरावट 5% तक पहुंची. 🔴 UNITED SPIRITS Shares करीब 1.2% नीचे ₹1,456.90 पर trade हुए. 🏛 REASON BEHIND FALL Delhi Government नई liquor excise policy पर विचार कर सकती है. Reported proposals include: • Excise duty में बढ़ोतरी. • Liquor vends के लिए stricter licensing norms. • Hotels और restaurants के लिए enhanced eligibility criteria. • Compliance requirements सख्त करने की योजना. • Existing liquor outlets के network को rationalise करने पर विचार. 📌 KEY UPDATE Delhi Cabinet meeting में नई liquor policy से जुड़े proposals पर चर्चा की संभावना है. अभी ये reported proposals हैं और final pol",
-      "has_media": false,
-      "version": "af9ce9232bf60ddd",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T04:36:42.864502+00:00"
     }
   ]
 }
