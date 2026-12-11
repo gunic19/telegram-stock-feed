@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T12:11:10.034731+00:00",
+  "updated_at": "2026-12-11T14:04:59.550421+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-11T07:01:03.306951+00:00",
@@ -9726,10 +9726,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138103,
+      "newest_id": 138105,
       "gap_detected": false,
-      "checked_at": "2026-12-11T12:11:10.034731+00:00",
-      "last_success": "2026-12-11T12:11:10.034731+00:00"
+      "checked_at": "2026-12-11T14:04:59.550421+00:00",
+      "last_success": "2026-12-11T14:04:59.550421+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,8 +9737,8 @@
       "pages": 1,
       "newest_id": 18601,
       "gap_detected": false,
-      "checked_at": "2026-12-11T12:11:10.034731+00:00",
-      "last_success": "2026-12-11T12:11:10.034731+00:00"
+      "checked_at": "2026-12-11T14:04:59.550421+00:00",
+      "last_success": "2026-12-11T14:04:59.550421+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9746,8 +9746,8 @@
       "pages": 1,
       "newest_id": 44793,
       "gap_detected": false,
-      "checked_at": "2026-12-11T12:11:10.034731+00:00",
-      "last_success": "2026-12-11T12:11:10.034731+00:00"
+      "checked_at": "2026-12-11T14:04:59.550421+00:00",
+      "last_success": "2026-12-11T14:04:59.550421+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9755,8 +9755,8 @@
       "pages": 1,
       "newest_id": 113759,
       "gap_detected": false,
-      "checked_at": "2026-12-11T12:11:10.034731+00:00",
-      "last_success": "2026-12-11T12:11:10.034731+00:00"
+      "checked_at": "2026-12-11T14:04:59.550421+00:00",
+      "last_success": "2026-12-11T14:04:59.550421+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9764,17 +9764,17 @@
       "pages": 1,
       "newest_id": 155755,
       "gap_detected": false,
-      "checked_at": "2026-12-11T12:11:10.034731+00:00",
-      "last_success": "2026-12-11T12:11:10.034731+00:00"
+      "checked_at": "2026-12-11T14:04:59.550421+00:00",
+      "last_success": "2026-12-11T14:04:59.550421+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65619,
+      "newest_id": 65621,
       "gap_detected": false,
-      "checked_at": "2026-12-11T12:11:10.034731+00:00",
-      "last_success": "2026-12-11T12:11:10.034731+00:00"
+      "checked_at": "2026-12-11T14:04:59.550421+00:00",
+      "last_success": "2026-12-11T14:04:59.550421+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 13925,
       "gap_detected": false,
-      "checked_at": "2026-12-11T12:11:10.034731+00:00",
-      "last_success": "2026-12-11T12:11:10.034731+00:00"
+      "checked_at": "2026-12-11T14:04:59.550421+00:00",
+      "last_success": "2026-12-11T14:04:59.550421+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,22 +9791,55 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-11T12:11:10.034731+00:00",
+      "checked_at": "2026-12-11T14:04:59.550421+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-11",
-    "requests_today": 6,
+    "requests_today": 7,
     "cooldown_until": null,
-    "last_success": "2026-12-11T12:11:10.034731+00:00",
-    "last_attempt": "2026-12-11T12:11:10.034731+00:00",
+    "last_success": "2026-12-11T14:04:59.550421+00:00",
+    "last_attempt": "2026-12-11T14:04:59.550421+00:00",
     "last_error": null,
-    "pending": 11,
+    "pending": 4,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65621,
+      "posted_at": "2026-12-11T13:34:35+00:00",
+      "excerpt": "FIIS Net Sell ₹444.45 Cr While DIIS Net Buy ₹1,272.32 Cr In Equities Today (Provisional)",
+      "has_media": true,
+      "version": "690e5eaa4575d603",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-11T14:04:59.550421+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138105,
+      "posted_at": "2026-12-11T13:00:51+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🚀 ADMISSIONS NOW OPEN! Take the next step towards becoming a more confident and disciplined trader. 📚 What You'll Get: ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 Early Registration Gets Priority Enrollment! Seats are limited. Register early to secure your admission. 📞 Contact StockPro Team: [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "38af1f743d0561a0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T14:04:59.550421+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138104,
+      "posted_at": "2026-12-11T13:00:32+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-11T14:04:59.550421+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 138103,
@@ -10033,7 +10066,18 @@
       "symbol_candidate": "MOTOR",
       "stop_loss": 4414.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+      "observed_at": "2026-12-11T10:45:39.748563+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "TVS MOTOR",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 4414.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-11T14:04:59.550421+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10046,7 +10090,18 @@
       "symbol_candidate": "ELECTRICAL",
       "stop_loss": 300.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+      "observed_at": "2026-12-11T10:45:39.748563+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "HPL ELECTRICAL",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 300.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-11T14:04:59.550421+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10059,7 +10114,18 @@
       "symbol_candidate": "ELECTRICAL",
       "stop_loss": 300.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+      "observed_at": "2026-12-11T10:45:39.748563+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "HPL ELECTRICAL",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 300.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-11T14:04:59.550421+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -10248,7 +10314,18 @@
       "version": "1ce7077c9945c113",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-11T08:58:57.871787+00:00"
+      "observed_at": "2026-12-11T08:58:57.871787+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "HEGAM",
+        "entry_as_posted": 373.0,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-11T14:04:59.550421+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -10536,7 +10613,18 @@
       "version": "72d7229cb8b109f9",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-11T07:01:03.306951+00:00"
+      "observed_at": "2026-12-11T07:01:03.306951+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-11T14:04:59.550421+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10558,7 +10646,18 @@
       "version": "533f297f1f296e64",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-11T07:01:03.306951+00:00"
+      "observed_at": "2026-12-11T07:01:03.306951+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "Swiggy",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 190.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-11T14:04:59.550421+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -10685,7 +10784,18 @@
       "version": "88a039963b147673",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-11T07:01:03.306951+00:00"
+      "observed_at": "2026-12-11T07:01:03.306951+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Apollo tyre",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-11T14:04:59.550421+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -10696,7 +10806,18 @@
       "version": "c4a2562438c46c08",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-11T07:01:03.306951+00:00"
+      "observed_at": "2026-12-11T07:01:03.306951+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-11T14:04:59.550421+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -31709,50 +31830,6 @@
       "category": "review",
       "reason": "Media or no readable text; open the original post.",
       "observed_at": "2026-12-01T11:57:07.090763+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13774,
-      "posted_at": "2026-12-01T10:01:40+00:00",
-      "excerpt": "ASHOK LEYLAND LTD – NOVEMBER 2026 SALES UPDATE DOMESTIC SALES - M&HCV Trucks: 9,436 units vs 8,576 units | ↑10% YoY - M&HCV Bus: 876 units vs 1,662 units | ↓47% YoY - LCV: 6,711 units vs 6,253 units | ↑7% YoY - Total Vehicles: 17,023 units vs 16,491 units | ↑3% YoY DOMESTIC + EXPORTS SALES - M&HCV Trucks: 9,946 units vs 8,952 units | ↑11% YoY - M&HCV Bus: 1,737 units vs 2,729 units | ↓36% YoY - LCV: 7,043 units vs 6,591 units | ↑7% YoY - Total Vehicles: 18,726 units vs 18,272 units | ↑2% YoY CUMULATIVE SALES (APR-NOV 2026) - Total Domestic Vehicles: 143,124 units vs 118,364 units | ↑21% YoY - Total Domestic + Exports Vehicles: 154,054 units vs 129,446 units | ↑19% YoY",
-      "has_media": false,
-      "version": "fe21b7f95735017c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T11:57:07.090763+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13773,
-      "posted_at": "2026-12-01T09:48:33+00:00",
-      "excerpt": "Jsw energy Pahle se diya hua hai . But short term ke liye bhi dekh sakte hai 470 ke SL ke sath 530-560 view",
-      "has_media": true,
-      "version": "e2e58a020fd86240",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-01T11:57:07.090763+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "Jsw energy",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-01T18:30:34.861958+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113400,
-      "posted_at": "2026-12-01T09:42:35+00:00",
-      "excerpt": "Har ghar jaal ki tarah har ghar gas ⛽ connection coming up?? Markets buzz",
-      "has_media": false,
-      "version": "7d976f7ac1ff630c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
     }
   ]
 }
