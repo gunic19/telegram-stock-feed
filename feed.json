@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T17:07:53.312855+00:00",
+  "updated_at": "2026-12-11T18:41:01.375454+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-11T07:01:03.306951+00:00",
@@ -9728,8 +9728,8 @@
       "pages": 1,
       "newest_id": 138109,
       "gap_detected": false,
-      "checked_at": "2026-12-11T17:07:53.312855+00:00",
-      "last_success": "2026-12-11T17:07:53.312855+00:00"
+      "checked_at": "2026-12-11T18:41:01.375454+00:00",
+      "last_success": "2026-12-11T18:41:01.375454+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,8 +9737,8 @@
       "pages": 1,
       "newest_id": 18601,
       "gap_detected": false,
-      "checked_at": "2026-12-11T17:07:53.312855+00:00",
-      "last_success": "2026-12-11T17:07:53.312855+00:00"
+      "checked_at": "2026-12-11T18:41:01.375454+00:00",
+      "last_success": "2026-12-11T18:41:01.375454+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9746,8 +9746,8 @@
       "pages": 1,
       "newest_id": 44793,
       "gap_detected": false,
-      "checked_at": "2026-12-11T17:07:53.312855+00:00",
-      "last_success": "2026-12-11T17:07:53.312855+00:00"
+      "checked_at": "2026-12-11T18:41:01.375454+00:00",
+      "last_success": "2026-12-11T18:41:01.375454+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9755,26 +9755,26 @@
       "pages": 1,
       "newest_id": 113759,
       "gap_detected": false,
-      "checked_at": "2026-12-11T17:07:53.312855+00:00",
-      "last_success": "2026-12-11T17:07:53.312855+00:00"
+      "checked_at": "2026-12-11T18:41:01.375454+00:00",
+      "last_success": "2026-12-11T18:41:01.375454+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155756,
+      "newest_id": 155757,
       "gap_detected": false,
-      "checked_at": "2026-12-11T17:07:53.312855+00:00",
-      "last_success": "2026-12-11T17:07:53.312855+00:00"
+      "checked_at": "2026-12-11T18:41:01.375454+00:00",
+      "last_success": "2026-12-11T18:41:01.375454+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65627,
+      "newest_id": 65628,
       "gap_detected": false,
-      "checked_at": "2026-12-11T17:07:53.312855+00:00",
-      "last_success": "2026-12-11T17:07:53.312855+00:00"
+      "checked_at": "2026-12-11T18:41:01.375454+00:00",
+      "last_success": "2026-12-11T18:41:01.375454+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 13925,
       "gap_detected": false,
-      "checked_at": "2026-12-11T17:07:53.312855+00:00",
-      "last_success": "2026-12-11T17:07:53.312855+00:00"
+      "checked_at": "2026-12-11T18:41:01.375454+00:00",
+      "last_success": "2026-12-11T18:41:01.375454+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,7 +9791,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-11T17:07:53.312855+00:00",
+      "checked_at": "2026-12-11T18:41:01.375454+00:00",
       "last_success": null
     }
   },
@@ -9807,6 +9807,28 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65628,
+      "posted_at": "2026-12-11T18:17:50+00:00",
+      "excerpt": "Do you want watchlist stocks for next week ?",
+      "has_media": false,
+      "version": "aac2021c2a1bfcd4",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T18:41:01.375454+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155757,
+      "posted_at": "2026-12-11T17:24:39+00:00",
+      "excerpt": "Stock Gainers (SEBI REGISTERED) ⭐️ Live Analysis of 11th DEC 1. OPTION ANALYSIS PAYTM 1720CE 58 TO 48 ➖ KALYAN 720CE 14 TO made high 19 🔥 2.STOCK FUTURE & EQUITY CASH ANALYSIS HEGAM 360 TO 363 SANSERA ENGINEERING 2940 TO 5400 🔥 Note: Those who are tracking our Live Analysis please read our disclaimer Focus On the Right Analysis FOR PRIME  MEMBERSHIP PING @SG005 ✔️",
+      "has_media": false,
+      "version": "42102826e8880e0c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T18:41:01.375454+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65627,
@@ -31816,28 +31838,6 @@
       "excerpt": "Booked jsw energy 🙏",
       "has_media": false,
       "version": "3d8c9e5e88533012",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T11:57:07.090763+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113404,
-      "posted_at": "2026-12-01T11:33:02+00:00",
-      "excerpt": "Booked union bank 🙏",
-      "has_media": false,
-      "version": "74519855a24e3239",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T11:57:07.090763+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113403,
-      "posted_at": "2026-12-01T11:32:38+00:00",
-      "excerpt": "Booked LIC housing and rvnl 🙏",
-      "has_media": false,
-      "version": "1150345e95b006a9",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-01T11:57:07.090763+00:00"
