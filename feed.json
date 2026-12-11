@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T18:41:01.375454+00:00",
+  "updated_at": "2026-12-11T20:11:33.913188+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-11T07:01:03.306951+00:00",
@@ -9728,8 +9728,8 @@
       "pages": 1,
       "newest_id": 138109,
       "gap_detected": false,
-      "checked_at": "2026-12-11T18:41:01.375454+00:00",
-      "last_success": "2026-12-11T18:41:01.375454+00:00"
+      "checked_at": "2026-12-11T20:11:33.913188+00:00",
+      "last_success": "2026-12-11T20:11:33.913188+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,8 +9737,8 @@
       "pages": 1,
       "newest_id": 18601,
       "gap_detected": false,
-      "checked_at": "2026-12-11T18:41:01.375454+00:00",
-      "last_success": "2026-12-11T18:41:01.375454+00:00"
+      "checked_at": "2026-12-11T20:11:33.913188+00:00",
+      "last_success": "2026-12-11T20:11:33.913188+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9746,8 +9746,8 @@
       "pages": 1,
       "newest_id": 44793,
       "gap_detected": false,
-      "checked_at": "2026-12-11T18:41:01.375454+00:00",
-      "last_success": "2026-12-11T18:41:01.375454+00:00"
+      "checked_at": "2026-12-11T20:11:33.913188+00:00",
+      "last_success": "2026-12-11T20:11:33.913188+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9755,8 +9755,8 @@
       "pages": 1,
       "newest_id": 113759,
       "gap_detected": false,
-      "checked_at": "2026-12-11T18:41:01.375454+00:00",
-      "last_success": "2026-12-11T18:41:01.375454+00:00"
+      "checked_at": "2026-12-11T20:11:33.913188+00:00",
+      "last_success": "2026-12-11T20:11:33.913188+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9764,8 +9764,8 @@
       "pages": 1,
       "newest_id": 155757,
       "gap_detected": false,
-      "checked_at": "2026-12-11T18:41:01.375454+00:00",
-      "last_success": "2026-12-11T18:41:01.375454+00:00"
+      "checked_at": "2026-12-11T20:11:33.913188+00:00",
+      "last_success": "2026-12-11T20:11:33.913188+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9773,8 +9773,8 @@
       "pages": 1,
       "newest_id": 65628,
       "gap_detected": false,
-      "checked_at": "2026-12-11T18:41:01.375454+00:00",
-      "last_success": "2026-12-11T18:41:01.375454+00:00"
+      "checked_at": "2026-12-11T20:11:33.913188+00:00",
+      "last_success": "2026-12-11T20:11:33.913188+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 13925,
       "gap_detected": false,
-      "checked_at": "2026-12-11T18:41:01.375454+00:00",
-      "last_success": "2026-12-11T18:41:01.375454+00:00"
+      "checked_at": "2026-12-11T20:11:33.913188+00:00",
+      "last_success": "2026-12-11T20:11:33.913188+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,7 +9791,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-11T18:41:01.375454+00:00",
+      "checked_at": "2026-12-11T20:11:33.913188+00:00",
       "last_success": null
     }
   },
