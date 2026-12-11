@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T08:58:57.871787+00:00",
+  "updated_at": "2026-12-11T10:45:39.748563+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-11T07:01:03.306951+00:00",
@@ -9726,10 +9726,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138088,
+      "newest_id": 138099,
       "gap_detected": false,
-      "checked_at": "2026-12-11T08:58:57.871787+00:00",
-      "last_success": "2026-12-11T08:58:57.871787+00:00"
+      "checked_at": "2026-12-11T10:45:39.748563+00:00",
+      "last_success": "2026-12-11T10:45:39.748563+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,8 +9737,8 @@
       "pages": 1,
       "newest_id": 18600,
       "gap_detected": false,
-      "checked_at": "2026-12-11T08:58:57.871787+00:00",
-      "last_success": "2026-12-11T08:58:57.871787+00:00"
+      "checked_at": "2026-12-11T10:45:39.748563+00:00",
+      "last_success": "2026-12-11T10:45:39.748563+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9746,35 +9746,35 @@
       "pages": 1,
       "newest_id": 44793,
       "gap_detected": false,
-      "checked_at": "2026-12-11T08:58:57.871787+00:00",
-      "last_success": "2026-12-11T08:58:57.871787+00:00"
+      "checked_at": "2026-12-11T10:45:39.748563+00:00",
+      "last_success": "2026-12-11T10:45:39.748563+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113755,
+      "newest_id": 113757,
       "gap_detected": false,
-      "checked_at": "2026-12-11T08:58:57.871787+00:00",
-      "last_success": "2026-12-11T08:58:57.871787+00:00"
+      "checked_at": "2026-12-11T10:45:39.748563+00:00",
+      "last_success": "2026-12-11T10:45:39.748563+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155752,
+      "newest_id": 155755,
       "gap_detected": false,
-      "checked_at": "2026-12-11T08:58:57.871787+00:00",
-      "last_success": "2026-12-11T08:58:57.871787+00:00"
+      "checked_at": "2026-12-11T10:45:39.748563+00:00",
+      "last_success": "2026-12-11T10:45:39.748563+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65617,
+      "newest_id": 65618,
       "gap_detected": false,
-      "checked_at": "2026-12-11T08:58:57.871787+00:00",
-      "last_success": "2026-12-11T08:58:57.871787+00:00"
+      "checked_at": "2026-12-11T10:45:39.748563+00:00",
+      "last_success": "2026-12-11T10:45:39.748563+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 13924,
       "gap_detected": false,
-      "checked_at": "2026-12-11T08:58:57.871787+00:00",
-      "last_success": "2026-12-11T08:58:57.871787+00:00"
+      "checked_at": "2026-12-11T10:45:39.748563+00:00",
+      "last_success": "2026-12-11T10:45:39.748563+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,22 +9791,221 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-11T08:58:57.871787+00:00",
+      "checked_at": "2026-12-11T10:45:39.748563+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-11",
-    "requests_today": 4,
-    "cooldown_until": null,
+    "requests_today": 5,
+    "cooldown_until": "2026-12-11T11:45:39.748563+00:00",
     "last_success": "2026-12-11T08:58:57.871787+00:00",
-    "last_attempt": "2026-12-11T08:58:57.871787+00:00",
-    "last_error": null,
-    "pending": 10,
-    "status": "ok",
-    "message": "AI processed 8/8 shortlisted posts; outputs unverified."
+    "last_attempt": "2026-12-11T10:45:39.748563+00:00",
+    "last_error": "HTTP 503",
+    "pending": 19,
+    "status": "error",
+    "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155755,
+      "posted_at": "2026-12-11T10:12:56+00:00",
+      "excerpt": "OPTION BUYING VIEW KALYAN 720CE CMP 14+ Support 7 for 21 PURE Positional View",
+      "has_media": false,
+      "version": "bf85c1c7ea372035",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138099,
+      "posted_at": "2026-12-11T10:04:12+00:00",
+      "excerpt": "VERTICAL BLAST IN TVSMOTORS 😎",
+      "has_media": false,
+      "version": "f665c5dc5adbcfed",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155754,
+      "posted_at": "2026-12-11T09:57:55+00:00",
+      "excerpt": "Pidilite Pidilite cash above 1642 support 1620 view 1660 Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
+      "has_media": false,
+      "version": "eb8a5d6281dd96c2",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113757,
+      "posted_at": "2026-12-11T09:53:51+00:00",
+      "excerpt": "above 300 bank of baroda crossing major resistance zone",
+      "has_media": false,
+      "version": "62a09132ed0d421b",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138098,
+      "posted_at": "2026-12-11T09:53:28+00:00",
+      "excerpt": "POSITIONAL TRADE TVS MOTOR Looks Good ABOVE 4454 SL 4414 Targets 29-40-60-80-100-120 points from entry Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross…",
+      "has_media": true,
+      "version": "052026de31a7243c",
+      "category": "watch",
+      "symbol_candidate": "MOTOR",
+      "stop_loss": 4414.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138097,
+      "posted_at": "2026-12-11T09:48:54+00:00",
+      "excerpt": "POSITIONAL TRADE TVS MOTOR Looks Good ABOVE 4454 SL 4414 Targets 29-40-60-80-100-120 points from entry Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross…",
+      "has_media": false,
+      "version": "65754546d2b1503a",
+      "category": "watch",
+      "symbol_candidate": "MOTOR",
+      "stop_loss": 4414.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138096,
+      "posted_at": "2026-12-11T09:46:38+00:00",
+      "excerpt": "POSITIONAL TRADE TVS MOTOR Looks Good ABOVE 4454 SL 4414 Targets 29-40-60-80-100-120 points from entry Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross…",
+      "has_media": false,
+      "version": "65754546d2b1503a",
+      "category": "watch",
+      "symbol_candidate": "MOTOR",
+      "stop_loss": 4414.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138095,
+      "posted_at": "2026-12-11T09:45:43+00:00",
+      "excerpt": "POSITIONAL TRADE TVS MOTOR Looks Good ABOVE 4454 SL 4414 Targets 29-40-60-80-100-120 points from entry Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
+      "has_media": false,
+      "version": "f8de02eebeb4d6c5",
+      "category": "watch",
+      "symbol_candidate": "MOTOR",
+      "stop_loss": 4414.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138094,
+      "posted_at": "2026-12-11T09:38:15+00:00",
+      "excerpt": "POSITIONAL TRADE HPL ELECTRICAL Looks Good ABOVE 327 SL 300 Targets 346-355-365-375 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good…",
+      "has_media": false,
+      "version": "8e3d9c7874db967f",
+      "category": "watch",
+      "symbol_candidate": "ELECTRICAL",
+      "stop_loss": 300.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138093,
+      "posted_at": "2026-12-11T09:34:05+00:00",
+      "excerpt": "POSITIONAL TRADE HPL ELECTRICAL Looks Good ABOVE 327 SL 300 Targets 346-355-365-375 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good…",
+      "has_media": false,
+      "version": "8e3d9c7874db967f",
+      "category": "watch",
+      "symbol_candidate": "ELECTRICAL",
+      "stop_loss": 300.0,
+      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155753,
+      "posted_at": "2026-12-11T09:29:26+00:00",
+      "excerpt": "Axisbank breakout",
+      "has_media": true,
+      "version": "47d51bfccba44dcb",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65618,
+      "posted_at": "2026-12-11T09:06:01+00:00",
+      "excerpt": "Jk tyre 388 , given breakout Apollo tyre 448 also 3% up Tyre jumping bcoz crude can fall after Netanyahu is gone",
+      "has_media": false,
+      "version": "55daddc8eb22e1ca",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138092,
+      "posted_at": "2026-12-11T09:05:20+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🚀 ADMISSIONS NOW OPEN! Take the next step towards becoming a more confident and disciplined trader. 📚 What You'll Get: ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 Early Registration Gets Priority Enrollment! Seats are limited. Register early to secure your admission. 📞 Contact StockPro Team: [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "38af1f743d0561a0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138091,
+      "posted_at": "2026-12-11T09:05:02+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138090,
+      "posted_at": "2026-12-11T09:03:38+00:00",
+      "excerpt": "❇️ BANCO PRODUCTS 🔥 - We shared the research 8th Nov 2026 only that it looks good above 650 Today it made a high of 798, Stock has delivered potential 22.76% upmove in few weeks only 😍 😍 😍 💪 💪 💪 😎 😎 😎 💡 Learn the method to select such powerful stocks well in advance?…",
+      "has_media": false,
+      "version": "7219ae762f73862e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138089,
+      "posted_at": "2026-12-11T09:01:30+00:00",
+      "excerpt": "NIFTY 25600 - Longs - 2.13L (Intraday - 1.59L) Shorts - 63866 (Intraday - 50687) 25650 - Longs - 1.53L (Intraday - 1.29L) Shorts - 71452 (Intraday - 65643) 25700 - Longs - 2.19L (Intraday - 1.34L) Shorts - 1.70L (Intraday - 1.34L) 25750 - Longs - 65387 (Intraday…",
+      "has_media": false,
+      "version": "987f764ea8151eae",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113756,
+      "posted_at": "2026-12-11T09:00:29+00:00",
+      "excerpt": "dicabs .. chalo chalo .... 440 ki aur .. no fresh buying advised",
+      "has_media": false,
+      "version": "35f5db8fa7bae501",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-11T10:45:39.748563+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113755,
@@ -31487,217 +31686,6 @@
       "excerpt": "NIFTY 25800 - Longs - 4.30L (Intraday - 1.91L) Shorts - 86509 (Intraday - 10694) 25850 - Longs - 2.93L (Intraday - 1.41L) Shorts - 84396 (Intraday - 47254) 25900 - Longs - 4.45L (Intraday - 2.92L) Shorts - 2.69L (Intraday - 1.90L) 25950 - Longs - 2.41L (Intraday…",
       "has_media": false,
       "version": "70a474d99556628c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44658,
-      "posted_at": "2026-12-01T09:13:56+00:00",
-      "excerpt": "🚀 DEFENCE STOCKS IN FOCUS 📅 1 DECEMBER 2026 📈 DEFENCE INDEX RALLIES 9.24% Nifty India Defence Index ने पिछले एक सप्ताह में 9.24% की तेजी दर्ज की. Monday को भी index करीब 2% उछलकर 9,645 पर पहुंचा. 🏆 TOP 5 DEFENCE STOCKS 🟢 MTAR TECHNOLOGIES: +25% Monday को shares में 20% की तेजी और Upper Circuit लगा. Price: ₹7,047 🟢 BEML: +19% Weekly high: ₹2,444 Current Price: ₹2,382 🟢 PARAS DEFENCE: +15% Weekly high: ₹1,462 Current Price: ₹1,425 🟢 HAL: +13% Weekly high: ₹5,422 Current Price: ₹5,403 🟢 ZEN TECHNOLOGIES: +12% Weekly high: ₹1,899 Current Price: ₹1,895 🏭 WHY ARE DEFENCE STOCKS RISING? • Q2 FY27 में companies का operational performance मजबूत रहा. • Healthy order execution और stable to improving ma",
-      "has_media": false,
-      "version": "028ba388512e9032",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113397,
-      "posted_at": "2026-12-01T09:13:48+00:00",
-      "excerpt": "both have similar patterns",
-      "has_media": false,
-      "version": "e596950e2c918f04",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113396,
-      "posted_at": "2026-12-01T09:13:42+00:00",
-      "excerpt": "last 5 days",
-      "has_media": true,
-      "version": "7e826d0634e8b9f5",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113395,
-      "posted_at": "2026-12-01T09:13:00+00:00",
-      "excerpt": "last 5 days",
-      "has_media": true,
-      "version": "7e826d0634e8b9f5",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137642,
-      "posted_at": "2026-12-01T09:12:29+00:00",
-      "excerpt": "SCALPING TRADE AFCON Looks Good ABOVE 245 SL 220 Targets 250-255-260-265-275 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
-      "has_media": false,
-      "version": "aac8b6638c636003",
-      "category": "watch",
-      "symbol_candidate": "AFCON",
-      "stop_loss": 220.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "AFCON",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 220.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-01T11:57:07.090763+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113394,
-      "posted_at": "2026-12-01T09:09:31+00:00",
-      "excerpt": "its all manipulated mano tau theek hai nahi tau aapki marji",
-      "has_media": false,
-      "version": "117c62a16a707c6e",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155536,
-      "posted_at": "2026-12-01T09:09:27+00:00",
-      "excerpt": "BTST VIEW HITACHI POWER INDIA 34000CE CMP 1150-1160 Support 220 points",
-      "has_media": false,
-      "version": "0b1768d59fdab880",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113393,
-      "posted_at": "2026-12-01T09:09:19+00:00",
-      "excerpt": "who says tata is not manipulated group = since last couple of days tata chemicals and tata investment was seeing buying ... yesterday tata son's ipo news broke .. today gap up opening both stocks and seeing selling from higher levels",
-      "has_media": false,
-      "version": "8dd9254cc3d810ed",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155535,
-      "posted_at": "2026-12-01T09:08:40+00:00",
-      "excerpt": "HITACHI POWER INDIA BIGGER BREAKOUT LOADING",
-      "has_media": true,
-      "version": "1a156a68585c8d0c",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "HITACHI POWER INDIA",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-01T14:08:03.689250+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113392,
-      "posted_at": "2026-12-01T09:08:15+00:00",
-      "excerpt": "14.45 to 14.55 crucial time",
-      "has_media": false,
-      "version": "479a393a4db6d161",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113391,
-      "posted_at": "2026-12-01T09:06:31+00:00",
-      "excerpt": "rvnl days high",
-      "has_media": false,
-      "version": "36a442d979578686",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113390,
-      "posted_at": "2026-12-01T09:05:38+00:00",
-      "excerpt": "Stock looking stronger at the moment REC PETRONET LNG / GAIL CG POWER PNB HOUSING JSW ENERGY ADANI ENERGY SOLN",
-      "has_media": false,
-      "version": "454aab16624daa61",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113389,
-      "posted_at": "2026-12-01T09:01:21+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113388,
-      "posted_at": "2026-12-01T09:01:15+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113387,
-      "posted_at": "2026-12-01T09:01:07+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113386,
-      "posted_at": "2026-12-01T09:00:59+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-01T09:43:21.559323+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155534,
-      "posted_at": "2026-12-01T09:00:55+00:00",
-      "excerpt": "Reversal NIFTY 25800CE CMP 108-110 Support 75 For 140-180",
-      "has_media": false,
-      "version": "286bb1f5b9665032",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-01T09:43:21.559323+00:00"
