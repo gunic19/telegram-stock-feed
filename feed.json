@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T10:43:19.501157+00:00",
+  "updated_at": "2026-12-12T11:52:41.138281+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-12T09:28:25.080105+00:00",
@@ -9726,10 +9726,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138115,
+      "newest_id": 138116,
       "gap_detected": false,
-      "checked_at": "2026-12-12T10:43:19.501157+00:00",
-      "last_success": "2026-12-12T10:43:19.501157+00:00"
+      "checked_at": "2026-12-12T11:52:41.138281+00:00",
+      "last_success": "2026-12-12T11:52:41.138281+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,8 +9737,8 @@
       "pages": 1,
       "newest_id": 18601,
       "gap_detected": false,
-      "checked_at": "2026-12-12T10:43:19.501157+00:00",
-      "last_success": "2026-12-12T10:43:19.501157+00:00"
+      "checked_at": "2026-12-12T11:52:41.138281+00:00",
+      "last_success": "2026-12-12T11:52:41.138281+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9746,8 +9746,8 @@
       "pages": 1,
       "newest_id": 44794,
       "gap_detected": false,
-      "checked_at": "2026-12-12T10:43:19.501157+00:00",
-      "last_success": "2026-12-12T10:43:19.501157+00:00"
+      "checked_at": "2026-12-12T11:52:41.138281+00:00",
+      "last_success": "2026-12-12T11:52:41.138281+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9755,8 +9755,8 @@
       "pages": 1,
       "newest_id": 113769,
       "gap_detected": false,
-      "checked_at": "2026-12-12T10:43:19.501157+00:00",
-      "last_success": "2026-12-12T10:43:19.501157+00:00"
+      "checked_at": "2026-12-12T11:52:41.138281+00:00",
+      "last_success": "2026-12-12T11:52:41.138281+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9764,8 +9764,8 @@
       "pages": 1,
       "newest_id": 155757,
       "gap_detected": false,
-      "checked_at": "2026-12-12T10:43:19.501157+00:00",
-      "last_success": "2026-12-12T10:43:19.501157+00:00"
+      "checked_at": "2026-12-12T11:52:41.138281+00:00",
+      "last_success": "2026-12-12T11:52:41.138281+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9773,8 +9773,8 @@
       "pages": 1,
       "newest_id": 65633,
       "gap_detected": false,
-      "checked_at": "2026-12-12T10:43:19.501157+00:00",
-      "last_success": "2026-12-12T10:43:19.501157+00:00"
+      "checked_at": "2026-12-12T11:52:41.138281+00:00",
+      "last_success": "2026-12-12T11:52:41.138281+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 13925,
       "gap_detected": false,
-      "checked_at": "2026-12-12T10:43:19.501157+00:00",
-      "last_success": "2026-12-12T10:43:19.501157+00:00"
+      "checked_at": "2026-12-12T11:52:41.138281+00:00",
+      "last_success": "2026-12-12T11:52:41.138281+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,7 +9791,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-12T10:43:19.501157+00:00",
+      "checked_at": "2026-12-12T11:52:41.138281+00:00",
       "last_success": null
     }
   },
@@ -9807,6 +9807,17 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 138116,
+      "posted_at": "2026-12-12T11:32:02+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🚀 ADMISSIONS NOW OPEN! Take the next step towards becoming a more confident and disciplined trader. 📚 What You'll Get: ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 Early Registration Gets Priority Enrollment! Seats are limited. Register early to secure your admission. 📞 Contact StockPro Team: [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "38af1f743d0561a0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-12T11:52:41.138281+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113769,
@@ -31838,17 +31849,6 @@
       "excerpt": "Netanyahu is almost lost JUST IN: Trump says he had a \"very good conversation\" with Israel’s Eizenkot 90% he becomes Israel's next Prime Minister",
       "has_media": false,
       "version": "97e5182de10cfaec",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T18:30:34.861958+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155539,
-      "posted_at": "2026-12-01T16:48:41+00:00",
-      "excerpt": "Stock Gainers (SEBI REGISTERED) ⭐️ Live Analysis of 1st DEC 1. OPTION ANALYSIS MIDCP 14700CE 308 TO 260 ➖ SYRMA TECH 1560CE 90 TO 105 🔥 KOTAK 500CE 28.5 TO 25.60 NIFTY 25800CE 107 TO 180 🔥 POWER INDIA 34000CE 1150 TO made high 1205 🔥 2.STOCK FUTURE & EQUITY CASH ANALYSIS INDO-MIN 1400 TO made high 1455 🔥 RATNAVEER ENGINEERING 391 TO 450 🔥 BBOX 929 TO made high 948 🔥 Note: Those who are tracking our Live Analysis please read our disclaimer Focus On the Right Analysis FOR PRIME  MEMBERSHIP PING @SG005 ✔️",
-      "has_media": false,
-      "version": "7d34221c4719966e",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-01T18:30:34.861958+00:00"
