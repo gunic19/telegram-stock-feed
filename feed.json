@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T15:45:01.104061+00:00",
+  "updated_at": "2026-12-12T16:49:57.022545+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-12T09:28:25.080105+00:00",
@@ -9728,8 +9728,8 @@
       "pages": 1,
       "newest_id": 138123,
       "gap_detected": false,
-      "checked_at": "2026-12-12T15:45:01.104061+00:00",
-      "last_success": "2026-12-12T15:45:01.104061+00:00"
+      "checked_at": "2026-12-12T16:49:57.022545+00:00",
+      "last_success": "2026-12-12T16:49:57.022545+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,8 +9737,8 @@
       "pages": 1,
       "newest_id": 18601,
       "gap_detected": false,
-      "checked_at": "2026-12-12T15:45:01.104061+00:00",
-      "last_success": "2026-12-12T15:45:01.104061+00:00"
+      "checked_at": "2026-12-12T16:49:57.022545+00:00",
+      "last_success": "2026-12-12T16:49:57.022545+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9746,8 +9746,8 @@
       "pages": 1,
       "newest_id": 44794,
       "gap_detected": false,
-      "checked_at": "2026-12-12T15:45:01.104061+00:00",
-      "last_success": "2026-12-12T15:45:01.104061+00:00"
+      "checked_at": "2026-12-12T16:49:57.022545+00:00",
+      "last_success": "2026-12-12T16:49:57.022545+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9755,8 +9755,8 @@
       "pages": 1,
       "newest_id": 113770,
       "gap_detected": false,
-      "checked_at": "2026-12-12T15:45:01.104061+00:00",
-      "last_success": "2026-12-12T15:45:01.104061+00:00"
+      "checked_at": "2026-12-12T16:49:57.022545+00:00",
+      "last_success": "2026-12-12T16:49:57.022545+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9764,17 +9764,17 @@
       "pages": 1,
       "newest_id": 155757,
       "gap_detected": false,
-      "checked_at": "2026-12-12T15:45:01.104061+00:00",
-      "last_success": "2026-12-12T15:45:01.104061+00:00"
+      "checked_at": "2026-12-12T16:49:57.022545+00:00",
+      "last_success": "2026-12-12T16:49:57.022545+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65633,
+      "newest_id": 65634,
       "gap_detected": false,
-      "checked_at": "2026-12-12T15:45:01.104061+00:00",
-      "last_success": "2026-12-12T15:45:01.104061+00:00"
+      "checked_at": "2026-12-12T16:49:57.022545+00:00",
+      "last_success": "2026-12-12T16:49:57.022545+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 13925,
       "gap_detected": false,
-      "checked_at": "2026-12-12T15:45:01.104061+00:00",
-      "last_success": "2026-12-12T15:45:01.104061+00:00"
+      "checked_at": "2026-12-12T16:49:57.022545+00:00",
+      "last_success": "2026-12-12T16:49:57.022545+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,7 +9791,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-12T15:45:01.104061+00:00",
+      "checked_at": "2026-12-12T16:49:57.022545+00:00",
       "last_success": null
     }
   },
@@ -9807,6 +9807,17 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65634,
+      "posted_at": "2026-12-12T16:34:23+00:00",
+      "excerpt": "India US trade deal could be signed next week on PM modi visit 👍 If it happens then Textile, Auto Ancillary & shrimp stocks will be in focus.",
+      "has_media": false,
+      "version": "5e49ad0196a96f4c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-12T16:49:57.022545+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 138122,
@@ -31841,17 +31852,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-02T00:12:50.269832+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65174,
-      "posted_at": "2026-12-01T18:13:32+00:00",
-      "excerpt": "Major central banks fear cyberattacks will shut down the world's payment systems",
-      "has_media": true,
-      "version": "98e8d6213a4e2503",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T18:30:34.861958+00:00"
     }
   ]
 }
