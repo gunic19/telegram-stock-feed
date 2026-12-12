@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T04:36:48.770956+00:00",
+  "updated_at": "2026-12-12T06:09:42.282607+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-11T07:01:03.306951+00:00",
@@ -9726,10 +9726,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138110,
+      "newest_id": 138111,
       "gap_detected": false,
-      "checked_at": "2026-12-12T04:36:48.770956+00:00",
-      "last_success": "2026-12-12T04:36:48.770956+00:00"
+      "checked_at": "2026-12-12T06:09:42.282607+00:00",
+      "last_success": "2026-12-12T06:09:42.282607+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,8 +9737,8 @@
       "pages": 1,
       "newest_id": 18601,
       "gap_detected": false,
-      "checked_at": "2026-12-12T04:36:48.770956+00:00",
-      "last_success": "2026-12-12T04:36:48.770956+00:00"
+      "checked_at": "2026-12-12T06:09:42.282607+00:00",
+      "last_success": "2026-12-12T06:09:42.282607+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9746,17 +9746,17 @@
       "pages": 1,
       "newest_id": 44794,
       "gap_detected": false,
-      "checked_at": "2026-12-12T04:36:48.770956+00:00",
-      "last_success": "2026-12-12T04:36:48.770956+00:00"
+      "checked_at": "2026-12-12T06:09:42.282607+00:00",
+      "last_success": "2026-12-12T06:09:42.282607+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113760,
+      "newest_id": 113763,
       "gap_detected": false,
-      "checked_at": "2026-12-12T04:36:48.770956+00:00",
-      "last_success": "2026-12-12T04:36:48.770956+00:00"
+      "checked_at": "2026-12-12T06:09:42.282607+00:00",
+      "last_success": "2026-12-12T06:09:42.282607+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9764,17 +9764,17 @@
       "pages": 1,
       "newest_id": 155757,
       "gap_detected": false,
-      "checked_at": "2026-12-12T04:36:48.770956+00:00",
-      "last_success": "2026-12-12T04:36:48.770956+00:00"
+      "checked_at": "2026-12-12T06:09:42.282607+00:00",
+      "last_success": "2026-12-12T06:09:42.282607+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65631,
+      "newest_id": 65633,
       "gap_detected": false,
-      "checked_at": "2026-12-12T04:36:48.770956+00:00",
-      "last_success": "2026-12-12T04:36:48.770956+00:00"
+      "checked_at": "2026-12-12T06:09:42.282607+00:00",
+      "last_success": "2026-12-12T06:09:42.282607+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 13925,
       "gap_detected": false,
-      "checked_at": "2026-12-12T04:36:48.770956+00:00",
-      "last_success": "2026-12-12T04:36:48.770956+00:00"
+      "checked_at": "2026-12-12T06:09:42.282607+00:00",
+      "last_success": "2026-12-12T06:09:42.282607+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,7 +9791,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-12T04:36:48.770956+00:00",
+      "checked_at": "2026-12-12T06:09:42.282607+00:00",
       "last_success": null
     }
   },
@@ -9807,6 +9807,72 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65633,
+      "posted_at": "2026-12-12T05:40:03+00:00",
+      "excerpt": "India EU FTA beneficiaries companies list i m going to share one by one sector wise... stay tuned on twitter 👀 .",
+      "has_media": false,
+      "version": "34ad7da59eb5b5a5",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-12T06:09:42.282607+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138111,
+      "posted_at": "2026-12-12T05:33:38+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH 🚀 ADMISSIONS NOW OPEN! Take the next step towards becoming a more confident and disciplined trader. 📚 What You'll Get: ✅ 6–7 Months of LIVE Interactive Classes ✅ 10 Months of Stock Selection Sessions ✅ 10 Months of LIVE Market Sessions (3 Times Daily) ✅ Separate Classes for Equity & Options ✅ Guidance from 7–9 Expert Mentors ✅ Dedicated Full-Time Support Team 🔥 Early Registration Gets Priority Enrollment! Seats are limited. Register early to secure your admission. 📞 Contact StockPro Team: [phone] 📱 WhatsApp: [link]",
+      "has_media": false,
+      "version": "38af1f743d0561a0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-12T06:09:42.282607+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65632,
+      "posted_at": "2026-12-12T05:17:55+00:00",
+      "excerpt": "JUST IN: 🇮🇳 🇨🇦 India and Canada finalize new trade agreement. India and Canada are expected to conclude the Comprehensive Economic Partnership Agreement (CEPA), aimed at reducing trade barriers, improving market access and increasing bilateral trade toward $50 billion by 2030. Top 5 potential beneficiary sectors: 👕 Textiles & Apparel 💊 Pharmaceuticals ⚙️ Engineering & Machinery 🧪 Chemicals 💻 IT & Professional Services",
+      "has_media": true,
+      "version": "b1db54d0aa54d3e5",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-12T06:09:42.282607+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113763,
+      "posted_at": "2026-12-12T05:05:40+00:00",
+      "excerpt": "Next Week Scenario ✅ Crude Correction provides relief to Indian Stock Markets = Stocks / Sector Directly + Indirectly dependent on Crude and its derivatives will be in Focus = Airlines = Indigo Aviation = Paints = Asian Paints, Berger, Indigo , Shalimar etc = Polymers = Astral , Pidilite etc = Chemicals ✅ Major 3 Agreements going to be signed = Canada + India trade deal 🤝 India has 18% duty ... waiver of this 18% proves major boost to industry like Textiles, Leather, Engineering, Chemicals, Pharmaceuticals = Major boost !!! = US + India trade deal 🤝 this will be advantageous again to same sectors mentioned above. = EU + India trade deal 🤝 will be major boost for Textiles and will prove press",
+      "has_media": false,
+      "version": "0d5e117947cd444a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-12T06:09:42.282607+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113762,
+      "posted_at": "2026-12-12T04:53:44+00:00",
+      "excerpt": "Enjoy your weekend with Family & Friends 🙏",
+      "has_media": false,
+      "version": "cc42fbdd84569ab6",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-12T06:09:42.282607+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113761,
+      "posted_at": "2026-12-12T04:53:27+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-12T06:09:42.282607+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65631,
@@ -31775,72 +31841,6 @@
       "category": "review",
       "reason": "Media or no readable text; open the original post.",
       "observed_at": "2026-12-01T16:24:56.208923+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13775,
-      "posted_at": "2026-12-01T15:04:53+00:00",
-      "excerpt": "Fiis & Diis buying is very small today 👀",
-      "has_media": true,
-      "version": "0a1d5ce6cbb310a2",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T16:24:56.208923+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65165,
-      "posted_at": "2026-12-01T14:32:56+00:00",
-      "excerpt": "Fiis & Diis buying is very small today 👀",
-      "has_media": true,
-      "version": "0a1d5ce6cbb310a2",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T16:24:56.208923+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155538,
-      "posted_at": "2026-12-01T14:09:42+00:00",
-      "excerpt": "Again Excellent Day for Option Buyers",
-      "has_media": false,
-      "version": "c9393ab2fc389ef9",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T16:24:56.208923+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155537,
-      "posted_at": "2026-12-01T14:09:30+00:00",
-      "excerpt": "OPTION BUYING GROUP BTST HAL 5200CE 223 to 290 🔥 🔥 🔥 Shriram Fin 900PE 20 to 27 🔥 🔥 INTRADAY Data Pattern 4400CE 280 to 310 🔥 🔥 BHEL 440CE 20.5 to 23 🔥 🔥 Power INDIA 35000CE 760 to 810 🔥 🔥 Marico 940CE 23.5 to 20 ❌ SX 84200CE 720 to 780 🔥 🔥 Nifty 25800CE 188 to 240 🔥 🔥 🔥 25900CE 65 to 40 ❌",
-      "has_media": false,
-      "version": "ab7aa3fbd16ee79c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T16:24:56.208923+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137652,
-      "posted_at": "2026-12-01T13:41:00+00:00",
-      "excerpt": "REMINDER Hi Everyone, Today, we will be hosting another session on “The Future of Wealth Creation.” With Dr Seema Jain 📅 Date: 1st DEC 2026 (TODAY) ⏰ Time: 7:00 PM – 8:00 PM 🔗 GOTO Webinar Registration Link: [link]",
-      "has_media": false,
-      "version": "5df85e0986cae69c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T14:08:03.689250+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65164,
-      "posted_at": "2026-12-01T13:35:19+00:00",
-      "excerpt": "Fiis has increased stake in few small cap & microcap stocks check 👇 [link]",
-      "has_media": false,
-      "version": "f467c96d06e83d67",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T14:08:03.689250+00:00"
     }
   ]
 }
