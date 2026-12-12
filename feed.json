@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T09:28:25.080105+00:00",
+  "updated_at": "2026-12-12T10:43:19.501157+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-12T09:28:25.080105+00:00",
@@ -9728,8 +9728,8 @@
       "pages": 1,
       "newest_id": 138115,
       "gap_detected": false,
-      "checked_at": "2026-12-12T09:28:25.080105+00:00",
-      "last_success": "2026-12-12T09:28:25.080105+00:00"
+      "checked_at": "2026-12-12T10:43:19.501157+00:00",
+      "last_success": "2026-12-12T10:43:19.501157+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,8 +9737,8 @@
       "pages": 1,
       "newest_id": 18601,
       "gap_detected": false,
-      "checked_at": "2026-12-12T09:28:25.080105+00:00",
-      "last_success": "2026-12-12T09:28:25.080105+00:00"
+      "checked_at": "2026-12-12T10:43:19.501157+00:00",
+      "last_success": "2026-12-12T10:43:19.501157+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9746,17 +9746,17 @@
       "pages": 1,
       "newest_id": 44794,
       "gap_detected": false,
-      "checked_at": "2026-12-12T09:28:25.080105+00:00",
-      "last_success": "2026-12-12T09:28:25.080105+00:00"
+      "checked_at": "2026-12-12T10:43:19.501157+00:00",
+      "last_success": "2026-12-12T10:43:19.501157+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113767,
+      "newest_id": 113769,
       "gap_detected": false,
-      "checked_at": "2026-12-12T09:28:25.080105+00:00",
-      "last_success": "2026-12-12T09:28:25.080105+00:00"
+      "checked_at": "2026-12-12T10:43:19.501157+00:00",
+      "last_success": "2026-12-12T10:43:19.501157+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9764,8 +9764,8 @@
       "pages": 1,
       "newest_id": 155757,
       "gap_detected": false,
-      "checked_at": "2026-12-12T09:28:25.080105+00:00",
-      "last_success": "2026-12-12T09:28:25.080105+00:00"
+      "checked_at": "2026-12-12T10:43:19.501157+00:00",
+      "last_success": "2026-12-12T10:43:19.501157+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9773,8 +9773,8 @@
       "pages": 1,
       "newest_id": 65633,
       "gap_detected": false,
-      "checked_at": "2026-12-12T09:28:25.080105+00:00",
-      "last_success": "2026-12-12T09:28:25.080105+00:00"
+      "checked_at": "2026-12-12T10:43:19.501157+00:00",
+      "last_success": "2026-12-12T10:43:19.501157+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 13925,
       "gap_detected": false,
-      "checked_at": "2026-12-12T09:28:25.080105+00:00",
-      "last_success": "2026-12-12T09:28:25.080105+00:00"
+      "checked_at": "2026-12-12T10:43:19.501157+00:00",
+      "last_success": "2026-12-12T10:43:19.501157+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,7 +9791,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-12T09:28:25.080105+00:00",
+      "checked_at": "2026-12-12T10:43:19.501157+00:00",
       "last_success": null
     }
   },
@@ -9803,10 +9803,32 @@
     "last_attempt": "2026-12-12T09:28:25.080105+00:00",
     "last_error": null,
     "pending": 0,
-    "status": "ok",
-    "message": "AI processed 1/1 shortlisted posts; outputs unverified."
+    "status": "idle",
+    "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 113769,
+      "posted_at": "2026-12-12T10:14:32+00:00",
+      "excerpt": "Negative for auto parts and ancillary stocks 🤔",
+      "has_media": false,
+      "version": "320530e43761ba1b",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-12T10:43:19.501157+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113768,
+      "posted_at": "2026-12-12T10:14:09+00:00",
+      "excerpt": "India has proposed eliminating or reducing import tariffs of 10% to 15% on select Canadian automotive components as part of ongoing free-trade agreement (FTA) negotiations, according to reports from Bloomberg .",
+      "has_media": false,
+      "version": "0b12d0b24cd6df73",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-12T10:43:19.501157+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 138115,
@@ -31827,28 +31849,6 @@
       "excerpt": "Stock Gainers (SEBI REGISTERED) ⭐️ Live Analysis of 1st DEC 1. OPTION ANALYSIS MIDCP 14700CE 308 TO 260 ➖ SYRMA TECH 1560CE 90 TO 105 🔥 KOTAK 500CE 28.5 TO 25.60 NIFTY 25800CE 107 TO 180 🔥 POWER INDIA 34000CE 1150 TO made high 1205 🔥 2.STOCK FUTURE & EQUITY CASH ANALYSIS INDO-MIN 1400 TO made high 1455 🔥 RATNAVEER ENGINEERING 391 TO 450 🔥 BBOX 929 TO made high 948 🔥 Note: Those who are tracking our Live Analysis please read our disclaimer Focus On the Right Analysis FOR PRIME  MEMBERSHIP PING @SG005 ✔️",
       "has_media": false,
       "version": "7d34221c4719966e",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T18:30:34.861958+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65170,
-      "posted_at": "2026-12-01T16:39:33+00:00",
-      "excerpt": "Netanyahu is almost lost JUST IN: Trump says he had a \"very good conversation\" with Israel’s Eizenkot 90% he becomes Israel's next Prime Minister",
-      "has_media": false,
-      "version": "97e5182de10cfaec",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T18:30:34.861958+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65169,
-      "posted_at": "2026-12-01T16:30:35+00:00",
-      "excerpt": "Syncom formulation india ltd technical setup 🙏",
-      "has_media": true,
-      "version": "a699b90b465fa975",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-01T18:30:34.861958+00:00"
