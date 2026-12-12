@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T11:52:41.138281+00:00",
+  "updated_at": "2026-12-12T13:20:37.582977+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-12T09:28:25.080105+00:00",
@@ -9726,10 +9726,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138116,
+      "newest_id": 138118,
       "gap_detected": false,
-      "checked_at": "2026-12-12T11:52:41.138281+00:00",
-      "last_success": "2026-12-12T11:52:41.138281+00:00"
+      "checked_at": "2026-12-12T13:20:37.582977+00:00",
+      "last_success": "2026-12-12T13:20:37.582977+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,8 +9737,8 @@
       "pages": 1,
       "newest_id": 18601,
       "gap_detected": false,
-      "checked_at": "2026-12-12T11:52:41.138281+00:00",
-      "last_success": "2026-12-12T11:52:41.138281+00:00"
+      "checked_at": "2026-12-12T13:20:37.582977+00:00",
+      "last_success": "2026-12-12T13:20:37.582977+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9746,17 +9746,17 @@
       "pages": 1,
       "newest_id": 44794,
       "gap_detected": false,
-      "checked_at": "2026-12-12T11:52:41.138281+00:00",
-      "last_success": "2026-12-12T11:52:41.138281+00:00"
+      "checked_at": "2026-12-12T13:20:37.582977+00:00",
+      "last_success": "2026-12-12T13:20:37.582977+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113769,
+      "newest_id": 113770,
       "gap_detected": false,
-      "checked_at": "2026-12-12T11:52:41.138281+00:00",
-      "last_success": "2026-12-12T11:52:41.138281+00:00"
+      "checked_at": "2026-12-12T13:20:37.582977+00:00",
+      "last_success": "2026-12-12T13:20:37.582977+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9764,8 +9764,8 @@
       "pages": 1,
       "newest_id": 155757,
       "gap_detected": false,
-      "checked_at": "2026-12-12T11:52:41.138281+00:00",
-      "last_success": "2026-12-12T11:52:41.138281+00:00"
+      "checked_at": "2026-12-12T13:20:37.582977+00:00",
+      "last_success": "2026-12-12T13:20:37.582977+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9773,8 +9773,8 @@
       "pages": 1,
       "newest_id": 65633,
       "gap_detected": false,
-      "checked_at": "2026-12-12T11:52:41.138281+00:00",
-      "last_success": "2026-12-12T11:52:41.138281+00:00"
+      "checked_at": "2026-12-12T13:20:37.582977+00:00",
+      "last_success": "2026-12-12T13:20:37.582977+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 13925,
       "gap_detected": false,
-      "checked_at": "2026-12-12T11:52:41.138281+00:00",
-      "last_success": "2026-12-12T11:52:41.138281+00:00"
+      "checked_at": "2026-12-12T13:20:37.582977+00:00",
+      "last_success": "2026-12-12T13:20:37.582977+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,7 +9791,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-12T11:52:41.138281+00:00",
+      "checked_at": "2026-12-12T13:20:37.582977+00:00",
       "last_success": null
     }
   },
@@ -9807,6 +9807,39 @@
     "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 113770,
+      "posted_at": "2026-12-12T12:33:44+00:00",
+      "excerpt": "🚨 GOLD IS REPEATING 1979 And nobody is ready for what will happen. 1979: Iran crisis → oil explodes Gold goes from ~$220 → $850 Everyone thought it was the beginning. Then came the part nobody talks about: The Fed lost control. Rates went to 20%. Liquidity got pulled. Gold fell 65% by 1982. 2026: Iran war → oil hits $119 Gold goes from ~$2,600 → $5,586 Today it sits at $3,753. Already -33%. The 1980 top came in January. So did the 2026 top.",
+      "has_media": false,
+      "version": "1de6d599a04ecd56",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-12T13:20:37.582977+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138118,
+      "posted_at": "2026-12-12T12:15:55+00:00",
+      "excerpt": "🔥 Today's Informative Youtube Video Out ✅ StockPro | STUDYING THESE 3 COMPANIES [link]",
+      "has_media": false,
+      "version": "9e3bb351829af345",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-12T13:20:37.582977+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138117,
+      "posted_at": "2026-12-12T12:14:57+00:00",
+      "excerpt": "🔥 Today's Informative Youtube Video Out ✅ StockPro | STUDYING THESE 3 COMPANIES [link]",
+      "has_media": false,
+      "version": "9e3bb351829af345",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-12T13:20:37.582977+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 138116,
@@ -31816,39 +31849,6 @@
       "excerpt": "DOLLAR index is super bullish 😒",
       "has_media": false,
       "version": "c1b701f0c64174d9",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T18:30:34.861958+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137657,
-      "posted_at": "2026-12-01T17:03:04+00:00",
-      "excerpt": "📡 THANK YOU FOR YOUR OVERWHELMING RESPONSES- ADMISSIONS ARE CLOSED FOR NOVEMBER 2026 BATCH OF MASTER TRADER COURSE ⏳ FOR ANY QUERY 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "e678e3bb9723a5da",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T18:30:34.861958+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137656,
-      "posted_at": "2026-12-01T17:02:44+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-01T18:30:34.861958+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65171,
-      "posted_at": "2026-12-01T16:57:43+00:00",
-      "excerpt": "Netanyahu is almost lost JUST IN: Trump says he had a \"very good conversation\" with Israel’s Eizenkot 90% he becomes Israel's next Prime Minister",
-      "has_media": false,
-      "version": "97e5182de10cfaec",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-01T18:30:34.861958+00:00"
