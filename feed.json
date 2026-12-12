@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T06:09:42.282607+00:00",
+  "updated_at": "2026-12-12T08:04:15.894041+00:00",
   "catalog": {
-    "state": "ok",
+    "state": "error",
     "fetched_at": "2026-12-11T07:01:03.306951+00:00",
     "source": "NSE EQUITY_L.csv EQ series",
     "stocks": [
@@ -9718,7 +9718,8 @@
         "sym": "ZYDUSWELL",
         "name": "Zydus Wellness Limited"
       }
-    ]
+    ],
+    "message": "NSE EQ list unavailable; last successful catalog is dated."
   },
   "retention": "At most 30 days / 1600 records. Initial run collects only the latest public preview.",
   "sources": {
@@ -9726,10 +9727,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138111,
+      "newest_id": 138112,
       "gap_detected": false,
-      "checked_at": "2026-12-12T06:09:42.282607+00:00",
-      "last_success": "2026-12-12T06:09:42.282607+00:00"
+      "checked_at": "2026-12-12T08:04:15.894041+00:00",
+      "last_success": "2026-12-12T08:04:15.894041+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,8 +9738,8 @@
       "pages": 1,
       "newest_id": 18601,
       "gap_detected": false,
-      "checked_at": "2026-12-12T06:09:42.282607+00:00",
-      "last_success": "2026-12-12T06:09:42.282607+00:00"
+      "checked_at": "2026-12-12T08:04:15.894041+00:00",
+      "last_success": "2026-12-12T08:04:15.894041+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9746,17 +9747,17 @@
       "pages": 1,
       "newest_id": 44794,
       "gap_detected": false,
-      "checked_at": "2026-12-12T06:09:42.282607+00:00",
-      "last_success": "2026-12-12T06:09:42.282607+00:00"
+      "checked_at": "2026-12-12T08:04:15.894041+00:00",
+      "last_success": "2026-12-12T08:04:15.894041+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113763,
+      "newest_id": 113765,
       "gap_detected": false,
-      "checked_at": "2026-12-12T06:09:42.282607+00:00",
-      "last_success": "2026-12-12T06:09:42.282607+00:00"
+      "checked_at": "2026-12-12T08:04:15.894041+00:00",
+      "last_success": "2026-12-12T08:04:15.894041+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9764,8 +9765,8 @@
       "pages": 1,
       "newest_id": 155757,
       "gap_detected": false,
-      "checked_at": "2026-12-12T06:09:42.282607+00:00",
-      "last_success": "2026-12-12T06:09:42.282607+00:00"
+      "checked_at": "2026-12-12T08:04:15.894041+00:00",
+      "last_success": "2026-12-12T08:04:15.894041+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9773,8 +9774,8 @@
       "pages": 1,
       "newest_id": 65633,
       "gap_detected": false,
-      "checked_at": "2026-12-12T06:09:42.282607+00:00",
-      "last_success": "2026-12-12T06:09:42.282607+00:00"
+      "checked_at": "2026-12-12T08:04:15.894041+00:00",
+      "last_success": "2026-12-12T08:04:15.894041+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9783,8 @@
       "pages": 1,
       "newest_id": 13925,
       "gap_detected": false,
-      "checked_at": "2026-12-12T06:09:42.282607+00:00",
-      "last_success": "2026-12-12T06:09:42.282607+00:00"
+      "checked_at": "2026-12-12T08:04:15.894041+00:00",
+      "last_success": "2026-12-12T08:04:15.894041+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,22 +9792,44 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-12T06:09:42.282607+00:00",
+      "checked_at": "2026-12-12T08:04:15.894041+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-12",
-    "requests_today": 0,
-    "cooldown_until": null,
+    "requests_today": 1,
+    "cooldown_until": "2026-12-12T09:04:15.894041+00:00",
     "last_success": "2026-12-11T15:42:49.842057+00:00",
-    "last_attempt": "2026-12-11T15:42:49.842057+00:00",
-    "last_error": null,
-    "pending": 0,
-    "status": "idle",
-    "message": "No text shortlisted for AI."
+    "last_attempt": "2026-12-12T08:04:15.894041+00:00",
+    "last_error": "HTTP 503",
+    "pending": 1,
+    "status": "error",
+    "message": "Gemini HTTP 503; check API/model access. Rules remain available."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 138112,
+      "posted_at": "2026-12-12T07:33:38+00:00",
+      "excerpt": "Register for Sunday's FREE LIVE Learning Session With Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) 🎓 [link] Topics- How to Identify Potential Breakout Stocks Using Simple Techniques 📈 Live QnA Regarding Master Trader Course Time: 1:00 PM -2:00 PM (Sunday) Date: 13th DEC 2026 📲 Register now to avoid missing out—Sunday’s class has limited seats ⏰ [link]",
+      "has_media": true,
+      "version": "b237ad999364c379",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-12T08:04:15.894041+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113764,
+      "posted_at": "2026-12-12T06:13:58+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-12T08:04:15.894041+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65633,
@@ -31818,28 +31841,6 @@
       "version": "97e5182de10cfaec",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T16:24:56.208923+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137654,
-      "posted_at": "2026-12-01T15:11:00+00:00",
-      "excerpt": "📡 THANK YOU FOR YOUR OVERWHELMING RESPONSES- ADMISSIONS ARE CLOSED FOR NOVEMBER 2026 BATCH OF MASTER TRADER COURSE ⏳ FOR ANY QUERY 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "e678e3bb9723a5da",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-01T16:24:56.208923+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137653,
-      "posted_at": "2026-12-01T15:10:40+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
       "observed_at": "2026-12-01T16:24:56.208923+00:00"
     }
   ]
