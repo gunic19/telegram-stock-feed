@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T06:45:32.192027+00:00",
+  "updated_at": "2026-12-13T08:49:24.410597+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-12T09:28:25.080105+00:00",
@@ -9726,10 +9726,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138124,
+      "newest_id": 138130,
       "gap_detected": false,
-      "checked_at": "2026-12-13T06:45:32.192027+00:00",
-      "last_success": "2026-12-13T06:45:32.192027+00:00"
+      "checked_at": "2026-12-13T08:49:24.410597+00:00",
+      "last_success": "2026-12-13T08:49:24.410597+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,8 +9737,8 @@
       "pages": 1,
       "newest_id": 18601,
       "gap_detected": false,
-      "checked_at": "2026-12-13T06:45:32.192027+00:00",
-      "last_success": "2026-12-13T06:45:32.192027+00:00"
+      "checked_at": "2026-12-13T08:49:24.410597+00:00",
+      "last_success": "2026-12-13T08:49:24.410597+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9746,35 +9746,35 @@
       "pages": 1,
       "newest_id": 44795,
       "gap_detected": false,
-      "checked_at": "2026-12-13T06:45:32.192027+00:00",
-      "last_success": "2026-12-13T06:45:32.192027+00:00"
+      "checked_at": "2026-12-13T08:49:24.410597+00:00",
+      "last_success": "2026-12-13T08:49:24.410597+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113787,
+      "newest_id": 113790,
       "gap_detected": false,
-      "checked_at": "2026-12-13T06:45:32.192027+00:00",
-      "last_success": "2026-12-13T06:45:32.192027+00:00"
+      "checked_at": "2026-12-13T08:49:24.410597+00:00",
+      "last_success": "2026-12-13T08:49:24.410597+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155757,
+      "newest_id": 155758,
       "gap_detected": false,
-      "checked_at": "2026-12-13T06:45:32.192027+00:00",
-      "last_success": "2026-12-13T06:45:32.192027+00:00"
+      "checked_at": "2026-12-13T08:49:24.410597+00:00",
+      "last_success": "2026-12-13T08:49:24.410597+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65635,
+      "newest_id": 65636,
       "gap_detected": false,
-      "checked_at": "2026-12-13T06:45:32.192027+00:00",
-      "last_success": "2026-12-13T06:45:32.192027+00:00"
+      "checked_at": "2026-12-13T08:49:24.410597+00:00",
+      "last_success": "2026-12-13T08:49:24.410597+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 13925,
       "gap_detected": false,
-      "checked_at": "2026-12-13T06:45:32.192027+00:00",
-      "last_success": "2026-12-13T06:45:32.192027+00:00"
+      "checked_at": "2026-12-13T08:49:24.410597+00:00",
+      "last_success": "2026-12-13T08:49:24.410597+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,22 +9791,132 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-13T06:45:32.192027+00:00",
+      "checked_at": "2026-12-13T08:49:24.410597+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-13",
-    "requests_today": 2,
+    "requests_today": 3,
     "cooldown_until": null,
-    "last_success": "2026-12-13T06:45:32.192027+00:00",
-    "last_attempt": "2026-12-13T06:45:32.192027+00:00",
+    "last_success": "2026-12-13T08:49:24.410597+00:00",
+    "last_attempt": "2026-12-13T08:49:24.410597+00:00",
     "last_error": null,
     "pending": 0,
     "status": "ok",
     "message": "AI processed 1/1 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 138130,
+      "posted_at": "2026-12-13T08:13:26+00:00",
+      "excerpt": "🎓 MASTER TRADER COURSE | DECEMBER 2026 BATCH | FILL UP THE FORM TO GET MASTER TRADER COURSE DETAILS [link]",
+      "has_media": false,
+      "version": "b541b09d355147cc",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T08:49:24.410597+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138128,
+      "posted_at": "2026-12-13T08:13:25+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-13T08:49:24.410597+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113790,
+      "posted_at": "2026-12-13T08:04:21+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-13T08:49:24.410597+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113789,
+      "posted_at": "2026-12-13T08:03:53+00:00",
+      "excerpt": "2 Other companies which will felicitate the business.... Should be a Good bet.... Let's see how many of you are able to find out",
+      "has_media": false,
+      "version": "cabe7c7634561c5a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T08:49:24.410597+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113788,
+      "posted_at": "2026-12-13T08:03:09+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-13T08:49:24.410597+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138127,
+      "posted_at": "2026-12-13T07:33:18+00:00",
+      "excerpt": "We have just started today's session plz register and join fast via this link [link]",
+      "has_media": false,
+      "version": "5041945be0582ece",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T08:49:24.410597+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138126,
+      "posted_at": "2026-12-13T07:17:15+00:00",
+      "excerpt": "Reminder Today's session will start in next 45 minutes at sharo 1:00 PM today Please register in advance to join on time [link]",
+      "has_media": false,
+      "version": "53f965dc3ae99106",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T08:49:24.410597+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65636,
+      "posted_at": "2026-12-13T06:58:49+00:00",
+      "excerpt": "Now focus on governor commentry 👀 If RBI governor says this will be terminal rate then market may recover otherwise fall possible.",
+      "has_media": false,
+      "version": "90218c5821a947c1",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T08:49:24.410597+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138125,
+      "posted_at": "2026-12-13T06:47:06+00:00",
+      "excerpt": "Register for Today's FREE LIVE Learning Session With Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) 🎓 [link] Topics- How to Identify Potential Breakout Stocks Using Simple Techniques…",
+      "has_media": false,
+      "version": "57696a7ae25c958d",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-13T08:49:24.410597+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-13T08:49:24.410597+00:00"
+      }
+    },
     {
       "channel": "stockpro_online",
       "message_id": 138124,
@@ -31684,138 +31794,6 @@
       "excerpt": "OPTION BUYING VIEW ATHER ENERGY 1980CE CMP 73-74 Support 60 For 85-95",
       "has_media": false,
       "version": "77bd1073d4081cc7",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65180,
-      "posted_at": "2026-12-02T03:45:58+00:00",
-      "excerpt": "MAN INDUSTRIES: CO. SECURES NEW DOMESTIC AND INTERNATIONAL PIPE ORDERS WORTH ₹1,200 CRORE, ORDER BOOK REACHES ₹4,500 CROR",
-      "has_media": false,
-      "version": "391f12c2894e3a5f",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "MAN INDUSTRIES",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-02T06:58:28.053933+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113416,
-      "posted_at": "2026-12-02T03:42:37+00:00",
-      "excerpt": "interesting session today !!!!",
-      "has_media": false,
-      "version": "371ba6885bf7d507",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13780,
-      "posted_at": "2026-12-02T03:39:40+00:00",
-      "excerpt": "ADANI PORTS AND SPECIAL ECONOMIC ZONE LTD – NOV’26 SALES UPDATE PORT CARGO VOLUME (NOV’26) - Total Cargo Volume: 50 MMT | ↑22% YoY - Liquids: ↑31% YoY - Dry Cargo: ↑28% YoY - Containers: ↑12% YoY YTD NOV’26 PORT CARGO VOLUME - Total YTD Cargo Volume:…",
-      "has_media": false,
-      "version": "4e56eddee5efbc85",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155543,
-      "posted_at": "2026-12-02T03:39:12+00:00",
-      "excerpt": "All opening mild bullish",
-      "has_media": false,
-      "version": "6a811d346f28979c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155542,
-      "posted_at": "2026-12-02T03:39:00+00:00",
-      "excerpt": "Crude Oil 5% up Must Watch List Chennai Petro MRPL Antelopus Selan Energy ATHER ENERGY also",
-      "has_media": false,
-      "version": "16250f9334d30548",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-02T06:58:28.053933+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65179,
-      "posted_at": "2026-12-02T03:37:41+00:00",
-      "excerpt": "MAN INDUSTRIES: CO. SECURES NEW DOMESTIC AND INTERNATIONAL PIPE ORDERS WORTH ₹1,200 CRORE, ORDER BOOK REACHES ₹4,500 CROR",
-      "has_media": true,
-      "version": "8859a561315d536e",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "MAN INDUSTRIES",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-02T09:37:02.426801+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155541,
-      "posted_at": "2026-12-02T03:35:40+00:00",
-      "excerpt": "INVESTMENT PICK APL APOLLO TUBE 1500 to 1740 🔥 🔥 Within 7 days",
-      "has_media": true,
-      "version": "e0d25b7bed190c4e",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65178,
-      "posted_at": "2026-12-02T03:35:14+00:00",
-      "excerpt": "Gift nifty is indicating gap down opening today. Nifty upside hurdle is 26000 & downside support in range of 25550-25600. RBI MPC meeting is going to start today.. outcome will come on 4th Dec. Dollar index now at 22 month high negative for commodities gold & silver. Brent crude 95$ slightly negative for the Indian market. Selected stocks may perform 👍",
-      "has_media": false,
-      "version": "1b96ed6f1078b5e5",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13779,
-      "posted_at": "2026-12-02T03:34:43+00:00",
-      "excerpt": "ADANI PORTS AND SPECIAL ECONOMIC ZONE LTD – NOV’26 SALES UPDATE PORT CARGO VOLUME (NOV’26) - Total Cargo Volume: 50 MMT | ↑22% YoY - Liquids: ↑31% YoY - Dry Cargo: ↑28% YoY - Containers: ↑12% YoY YTD NOV’26 PORT CARGO VOLUME - Total YTD Cargo Volume: 381 MMT | ↑17% YoY - Dry Cargo: ↑19% YoY - Containers: ↑15% YoY - Liquids: ↑15% YoY LOGISTICS RAIL VOLUME - Nov’26 Rail Volume: 55,574 TEUs | ↑9% YoY - YTD Nov’26 Rail Volume: 4,30,990 TEUs | ↓8% YoY",
-      "has_media": false,
-      "version": "d41d7e75dc98652e",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-02T04:49:51.256647+00:00"
