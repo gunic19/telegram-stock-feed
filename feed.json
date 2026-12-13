@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T02:29:59.050448+00:00",
+  "updated_at": "2026-12-13T04:23:14.847459+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-12T09:28:25.080105+00:00",
@@ -9728,8 +9728,8 @@
       "pages": 1,
       "newest_id": 138123,
       "gap_detected": false,
-      "checked_at": "2026-12-13T02:29:59.050448+00:00",
-      "last_success": "2026-12-13T02:29:59.050448+00:00"
+      "checked_at": "2026-12-13T04:23:14.847459+00:00",
+      "last_success": "2026-12-13T04:23:14.847459+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,8 +9737,8 @@
       "pages": 1,
       "newest_id": 18601,
       "gap_detected": false,
-      "checked_at": "2026-12-13T02:29:59.050448+00:00",
-      "last_success": "2026-12-13T02:29:59.050448+00:00"
+      "checked_at": "2026-12-13T04:23:14.847459+00:00",
+      "last_success": "2026-12-13T04:23:14.847459+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9746,17 +9746,17 @@
       "pages": 1,
       "newest_id": 44794,
       "gap_detected": false,
-      "checked_at": "2026-12-13T02:29:59.050448+00:00",
-      "last_success": "2026-12-13T02:29:59.050448+00:00"
+      "checked_at": "2026-12-13T04:23:14.847459+00:00",
+      "last_success": "2026-12-13T04:23:14.847459+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113773,
+      "newest_id": 113781,
       "gap_detected": false,
-      "checked_at": "2026-12-13T02:29:59.050448+00:00",
-      "last_success": "2026-12-13T02:29:59.050448+00:00"
+      "checked_at": "2026-12-13T04:23:14.847459+00:00",
+      "last_success": "2026-12-13T04:23:14.847459+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9764,8 +9764,8 @@
       "pages": 1,
       "newest_id": 155757,
       "gap_detected": false,
-      "checked_at": "2026-12-13T02:29:59.050448+00:00",
-      "last_success": "2026-12-13T02:29:59.050448+00:00"
+      "checked_at": "2026-12-13T04:23:14.847459+00:00",
+      "last_success": "2026-12-13T04:23:14.847459+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9773,8 +9773,8 @@
       "pages": 1,
       "newest_id": 65635,
       "gap_detected": false,
-      "checked_at": "2026-12-13T02:29:59.050448+00:00",
-      "last_success": "2026-12-13T02:29:59.050448+00:00"
+      "checked_at": "2026-12-13T04:23:14.847459+00:00",
+      "last_success": "2026-12-13T04:23:14.847459+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 13925,
       "gap_detected": false,
-      "checked_at": "2026-12-13T02:29:59.050448+00:00",
-      "last_success": "2026-12-13T02:29:59.050448+00:00"
+      "checked_at": "2026-12-13T04:23:14.847459+00:00",
+      "last_success": "2026-12-13T04:23:14.847459+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,7 +9791,7 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-13T02:29:59.050448+00:00",
+      "checked_at": "2026-12-13T04:23:14.847459+00:00",
       "last_success": null
     }
   },
@@ -9803,10 +9803,98 @@
     "last_attempt": "2026-12-13T02:29:59.050448+00:00",
     "last_error": null,
     "pending": 0,
-    "status": "ok",
-    "message": "AI processed 1/1 shortlisted posts; outputs unverified."
+    "status": "idle",
+    "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 113781,
+      "posted_at": "2026-12-13T04:15:51+00:00",
+      "excerpt": "Tariff list is out: WHO BENEFITS AND BY HOW MUCH UNDER THE INDO-CANADA TRADE AGREEMENT + Textiles and apparel: The removal of tariffs of up to 18% will give Indian exporters access to Canada's import market worth $15.89 billion in these products. +Gems and jewellery: Duties of up to 9% will be scrapped, opening up the Canadian market valued at $21.67 billion to Indian exporters + Leather and footwear: Tariffs of up to 20% will be eliminated, providing access to a market worth $4.79 billion + Furniture, toys and sports goods: Tariffs of up to 18% on furniture, handicrafts and sports goods will be removed, giving Indian exporters access to a Canadian market worth $16.63 billion. Duties of up t",
+      "has_media": false,
+      "version": "787ff81a732f7bfa",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T04:23:14.847459+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113780,
+      "posted_at": "2026-12-13T04:00:25+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-13T04:23:14.847459+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113779,
+      "posted_at": "2026-12-13T03:10:00+00:00",
+      "excerpt": "Monday Textile Stocks 🔥 📈 🐂 🐎 GOKEX SP apparels ARVIND Vardhman Nahar Welspun living Indo count Kpr mills Can see good moves",
+      "has_media": false,
+      "version": "6a2add902734fda8",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T04:23:14.847459+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113778,
+      "posted_at": "2026-12-13T03:06:06+00:00",
+      "excerpt": "18.11.2026 told you... None of the Analysts across TV or other telegram channels have given this information... With duty percentage That's the advantage of being in channel Have told this repeatedly to followers in Google meet also",
+      "has_media": true,
+      "version": "0e6a2a31399f2cfa",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T04:23:14.847459+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113777,
+      "posted_at": "2026-12-13T03:03:49+00:00",
+      "excerpt": "Next Week Scenario ✅ Crude Correction provides relief to Indian Stock Markets = Stocks / Sector Directly + Indirectly dependent on Crude and its derivatives will be in Focus = Airlines = Indigo Aviation = Paints = Asian Paints, Berger, Indigo , Shalimar…",
+      "has_media": false,
+      "version": "b148a4926897fdd2",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T04:23:14.847459+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113776,
+      "posted_at": "2026-12-13T03:03:21+00:00",
+      "excerpt": "BIG BLAST 💥 📈 🐂 🐎 OPPORTUNITY FOR TEXTILE IndiaCanadaCepa Key export-oriented sectors stand to gain market openings in #Canada : ​ # Textiles and #Apparel : Tariffs of up to 18% will be eliminated, opening access to Canada’s $15.89 billion import market (against India’s current $0.77 billion exports) for garments, home furnishings, and carpets, supporting MSMEs and women’s employment ​",
+      "has_media": false,
+      "version": "6c13ae982e2ca84f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T04:23:14.847459+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113775,
+      "posted_at": "2026-12-13T02:58:40+00:00",
+      "excerpt": "IndiaCanadaCepa Key export-oriented sectors stand to gain market openings in #Canada : Per sources: ​ #Textiles and #Apparel : Tariffs of up to 18% will be eliminated, opening access to Canada’s $15.89 billion import market (against India’s current $0.77 billion exports) for garments, home furnishings, and carpets, supporting MSMEs and women’s employment ​ #Gems and #Jewellery : Duties of up to 9% will drop to zero across a $21.67 billion Canadian market (where India currently exports $0.49 billion), covering gold, silver, diamond, and lab-grown diamond jewellery ​ #Leather and #Footwear : Duties of up to 20% will end immediately in a $4.79 billion market, aiding India’s manufacturing hubs a",
+      "has_media": false,
+      "version": "3284aec711e05f41",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T04:23:14.847459+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113774,
+      "posted_at": "2026-12-13T02:37:30+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-13T04:23:14.847459+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113773,
@@ -31742,127 +31830,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-12-02T02:43:43.770470+00:00"
       }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65177,
-      "posted_at": "2026-12-02T02:38:29+00:00",
-      "excerpt": "November AUTO month sales update",
-      "has_media": true,
-      "version": "604d5741c155b8bf",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T02:43:43.770470+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113415,
-      "posted_at": "2026-12-02T02:35:55+00:00",
-      "excerpt": "In the US, Thanksgiving online sales reached $8.8 billion, up 5.1% from a year ago, Salesforce says. The company's data points to about $83 billion in global online sales for Black Friday.",
-      "has_media": true,
-      "version": "1afccf52effc944b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T02:43:43.770470+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65176,
-      "posted_at": "2026-12-02T02:29:57+00:00",
-      "excerpt": "🚨 4 BLOCK Deals TODAY 😳 Paytm Seller: Resilient Asset Mgmt Size: $241 mn Shares: 12.7 mn shares Price: Rs 1752.5 (3.5% discount) Lenskart Seller: Softbank Size: $200 mn Shares: 26 mn shares (1.5% eq) Price: Rs 706.65 (3% discount) Meesho Seller: Softbank Size: $152 mn Shares: 55 mn shares (1.2% eq) Price: Rs 255.6 (3.02% discount) Emcure Pharma Seller: Promoter Size: $131.8 mn Shares: 54.3 mn shares (2.9% eq) Price: Rs 2,240 (4.7% discount)",
-      "has_media": false,
-      "version": "09d4388305bbed71",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T02:43:43.770470+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155540,
-      "posted_at": "2026-12-02T02:28:06+00:00",
-      "excerpt": "🙏 GOOD MORNING ALL 🌻 🌺 Have A Profitable Day today 🌹 NOTE: POSTS HERE ARE BASED ON MY RESEARCH AND ARE FOR EDUCATIONAL PURPOSES ONLY. We are not liable for any Profit or Loss. PLEASE CONSULT YOUR FINANCIAL ADVISOR BEFORE BUYING OR SELLING. THANKS! ✨ Few useful Abbreviations for new traders: SL: Stop Loss TGT: Target CMP: Current Market PRICE BTST: Buy Today Sell Tomorrow STBT: Sell Today Buy Tomorrow The profit/loss figures mentioned are indicative and based on assumptions. Futures: Single Lot OPTIONS: Single lot Index: 4-5lots",
-      "has_media": false,
-      "version": "c4f956dc1071b58d",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-02T02:43:43.770470+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-02T02:43:43.770470+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13776,
-      "posted_at": "2026-12-02T02:24:49+00:00",
-      "excerpt": "A man who taught generations of investors to buy businesses, not just stocks — Warren Buffett — has passed away at the age of 96. A true legend of investing. RIP, Warren Buffett. 🙏",
-      "has_media": true,
-      "version": "d5d57d2415038d5e",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-02T02:43:43.770470+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-02T02:43:43.770470+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65175,
-      "posted_at": "2026-12-02T02:13:24+00:00",
-      "excerpt": "A man who taught generations of investors to buy businesses, not just stocks — Warren Buffett — has passed away at the age of 96. A true legend of investing. RIP, Warren Buffett. 🙏",
-      "has_media": true,
-      "version": "d5d57d2415038d5e",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-02T02:43:43.770470+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-02T02:43:43.770470+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137658,
-      "posted_at": "2026-12-02T01:59:03+00:00",
-      "excerpt": "❇️ Register for Today's LIVE Market Session with StockPro Chief Mentor Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) [link] ❇️ 𝗗𝗜𝗦𝗖𝗨𝗦𝗦𝗜𝗢𝗡 𝗧𝗢𝗣𝗜𝗖𝗦- ⚜️ Early Morning Stock Market Discussions ⚜️ Early Morning Stock Selection Session ⚜️ LIVE QnA Regarding upcoming Master Trader Course? Timings: 10:00 AM -11:00 AM (Today) 📲 Register Now Via This Link [link]",
-      "has_media": true,
-      "version": "a2e04f2a38c1e509",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T02:43:43.770470+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113414,
-      "posted_at": "2026-12-02T01:57:33+00:00",
-      "excerpt": "🌅 Morning Commentary 02.12.2026 🌅 ✅ Gift Nifty showing Negative (gap down) opening... and actual opening may vary. ✅ Rising Bond yields and strong US $ is putting pressure on Gold / Silver and Global Currencies . ✅ Rising Crude prices = pushing inflation and chances of rate hike atleast 25 bps hence rate sensitive sectors may see pressure = Autos / Real Estate ✅ Stocks / Sector to Focus on today 🤜 Buying is seen across PSU companies / sector be it defense / power / railways etc 🤜 Adani group = port / energy solutions saw good rebound from lower levels 🤜 Reliance holds the key .. if it breaks 1382/1374 levels in future further selling can be seen 🤜 NBFC = LIC hsg fin looks strong 🤜 Power = RE",
-      "has_media": false,
-      "version": "cca8265aa8252158",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T02:43:43.770470+00:00"
     }
   ]
 }
