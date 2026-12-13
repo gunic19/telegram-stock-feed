@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T04:23:14.847459+00:00",
+  "updated_at": "2026-12-13T06:45:32.192027+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-12T09:28:25.080105+00:00",
@@ -9726,10 +9726,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138123,
+      "newest_id": 138124,
       "gap_detected": false,
-      "checked_at": "2026-12-13T04:23:14.847459+00:00",
-      "last_success": "2026-12-13T04:23:14.847459+00:00"
+      "checked_at": "2026-12-13T06:45:32.192027+00:00",
+      "last_success": "2026-12-13T06:45:32.192027+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,26 +9737,26 @@
       "pages": 1,
       "newest_id": 18601,
       "gap_detected": false,
-      "checked_at": "2026-12-13T04:23:14.847459+00:00",
-      "last_success": "2026-12-13T04:23:14.847459+00:00"
+      "checked_at": "2026-12-13T06:45:32.192027+00:00",
+      "last_success": "2026-12-13T06:45:32.192027+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 44794,
+      "newest_id": 44795,
       "gap_detected": false,
-      "checked_at": "2026-12-13T04:23:14.847459+00:00",
-      "last_success": "2026-12-13T04:23:14.847459+00:00"
+      "checked_at": "2026-12-13T06:45:32.192027+00:00",
+      "last_success": "2026-12-13T06:45:32.192027+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113781,
+      "newest_id": 113787,
       "gap_detected": false,
-      "checked_at": "2026-12-13T04:23:14.847459+00:00",
-      "last_success": "2026-12-13T04:23:14.847459+00:00"
+      "checked_at": "2026-12-13T06:45:32.192027+00:00",
+      "last_success": "2026-12-13T06:45:32.192027+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9764,8 +9764,8 @@
       "pages": 1,
       "newest_id": 155757,
       "gap_detected": false,
-      "checked_at": "2026-12-13T04:23:14.847459+00:00",
-      "last_success": "2026-12-13T04:23:14.847459+00:00"
+      "checked_at": "2026-12-13T06:45:32.192027+00:00",
+      "last_success": "2026-12-13T06:45:32.192027+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9773,8 +9773,8 @@
       "pages": 1,
       "newest_id": 65635,
       "gap_detected": false,
-      "checked_at": "2026-12-13T04:23:14.847459+00:00",
-      "last_success": "2026-12-13T04:23:14.847459+00:00"
+      "checked_at": "2026-12-13T06:45:32.192027+00:00",
+      "last_success": "2026-12-13T06:45:32.192027+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 13925,
       "gap_detected": false,
-      "checked_at": "2026-12-13T04:23:14.847459+00:00",
-      "last_success": "2026-12-13T04:23:14.847459+00:00"
+      "checked_at": "2026-12-13T06:45:32.192027+00:00",
+      "last_success": "2026-12-13T06:45:32.192027+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,22 +9791,121 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-13T04:23:14.847459+00:00",
+      "checked_at": "2026-12-13T06:45:32.192027+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-13",
-    "requests_today": 1,
+    "requests_today": 2,
     "cooldown_until": null,
-    "last_success": "2026-12-13T02:29:59.050448+00:00",
-    "last_attempt": "2026-12-13T02:29:59.050448+00:00",
+    "last_success": "2026-12-13T06:45:32.192027+00:00",
+    "last_attempt": "2026-12-13T06:45:32.192027+00:00",
     "last_error": null,
     "pending": 0,
-    "status": "idle",
-    "message": "No text shortlisted for AI."
+    "status": "ok",
+    "message": "AI processed 1/1 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 138124,
+      "posted_at": "2026-12-13T06:04:04+00:00",
+      "excerpt": "Register for Today's FREE LIVE Learning Session With Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) 🎓 [link] Topics- How to Identify Potential Breakout Stocks Using Simple Techniques 📈 Live QnA Regarding Master Trader Course Time: 1:00 PM -2:00 PM (Today) Date: 13th DEC 2026 📲 Register now to avoid missing out—Sunday’s class has limited seats ⏰ [link]",
+      "has_media": true,
+      "version": "6f2b3e2e2aebb2cc",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-13T06:45:32.192027+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-13T06:45:32.192027+00:00"
+      }
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 44795,
+      "posted_at": "2026-12-13T05:00:00+00:00",
+      "excerpt": "Balance Sheet का यह एक नंबर खोल देता है कंपनी की पूरी पोल! ROCE [link]",
+      "has_media": false,
+      "version": "794a78ce4277e492",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T06:45:32.192027+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113787,
+      "posted_at": "2026-12-13T04:51:46+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-13T06:45:32.192027+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113786,
+      "posted_at": "2026-12-13T04:51:37+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-13T06:45:32.192027+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113785,
+      "posted_at": "2026-12-13T04:51:25+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-13T06:45:32.192027+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113784,
+      "posted_at": "2026-12-13T04:51:14+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-13T06:45:32.192027+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113783,
+      "posted_at": "2026-12-13T04:51:03+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-13T06:45:32.192027+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113782,
+      "posted_at": "2026-12-13T04:50:52+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-13T06:45:32.192027+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113781,
@@ -31720,116 +31819,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-02T04:49:51.256647+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44666,
-      "posted_at": "2026-12-02T03:27:19+00:00",
-      "excerpt": "🚀 2026 IPO MARKET UPDATE 📅 02 DECEMBER 2026 📈 IPO INVESTORS के लिए 2026 काफी अच्छा रहा है. 1 December तक करीब 80% Mainboard IPOs अपने Issue Price से ऊपर trade कर रहे हैं. 🏆 TOP PERFORMING IPOs 🥇 INDO-MIM - 186% Return 🥈 OMNITECH ENGINEERING - 162% 🥉 MILKY MIST DAIRY FOOD - 158% 🔹 SEDEMAC MECHATRONICS - 158% 🔹 ESDS SOFTWARE SOLUTION - 155% 🔹 SHADOWFAX TECHNOLOGIES - 153% इनके अलावा Technocraft Ventures और Advit Jewels सहित कुल 10 IPOs ने 100% से ज्यादा returns दिए हैं. 💰 IPO FUNDRAISING 2026 में अब तक IPOs के जरिए करीब ₹1.67 Lakh Cr जुटाए गए हैं. 📊 IPO ACTIVITY 2026 में November तक कुल 112 IPOs launch हुए. यह पिछले 20 वर्षों में सबसे ज्यादा annual count है. • September - 34 IPOs • October - 1",
-      "has_media": false,
-      "version": "2f8cda2bdad35b8f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44665,
-      "posted_at": "2026-12-02T03:02:25+00:00",
-      "excerpt": "📊 BULK DEALS | SME LISTING | F&O BAN 📅 02 DECEMBER 2026 🔹 BULK & BLOCK DEALS 1️⃣ CORONA REMEDIES Sepia Investments ने 23.11 लाख shares यानी 3.8% stake ₹512.41 Cr में बेचे. Six institutional investors ने ये shares ₹2216.47 प्रति शेयर पर acquire किए. 2️⃣ ZETWERK Kae Capital Fund II ने 1.32 Cr shares यानी 0.78% stake ₹250 Cr में बेचे. Capital Group और Lombard Odier Asset Management ने ₹188.5 प्रति शेयर पर shares acquire किए. 3️⃣ TEMPSENS INSTRUMENTS INDIA Societe Generale ने 4.73 लाख shares यानी 0.56% stake ₹25.8 Cr में acquire किए. Deal price: ₹545.69 प्रति शेयर. 🔹 SME LISTING • Shree Siddhivinayak Greentech Industries 🚫 STOCKS UNDER F&O BAN • APL Apollo Tubes • Manappuram Finance Source: Mone",
-      "has_media": false,
-      "version": "0273f7ee8b79359b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44664,
-      "posted_at": "2026-12-02T02:53:03+00:00",
-      "excerpt": "🌍 GLOBAL & INDIAN MARKET UPDATE 📅 02 DECEMBER 2026 📉 GIFT NIFTY GIFT Nifty 25,867 पर trade कर रहा था यानी 224 points की गिरावट. Nifty 50 के लिए gap-down opening के संकेत. 🌏 ASIAN MARKETS Kospi में 2.09% और Japan के Nikkei 225 में 2.85% की तेजी. AI-linked shares में renewed interest से Asian markets में gains जारी. 🇺🇸 US MARKETS Overnight Dow Jones +0.22% और S&P 500 +0.82% पर बंद हुआ. Nasdaq में 1.31% की बढ़त दर्ज हुई. 🛢 CRUDE OIL Brent Crude $94.94 पर पहुंचा. पिछले session में करीब 5% की तेजी के बाद भी prices में gains जारी रहे. West Asia में tanker attacks से supply concerns बढ़े. 🥇 GOLD & SILVER Gold Futures में 0.56% और Silver Futures में 1.12% की गिरावट. 🏛 IPO UPDATE आज Swara Baby Produc",
-      "has_media": false,
-      "version": "89f4acf185c01839",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44663,
-      "posted_at": "2026-12-02T02:43:53+00:00",
-      "excerpt": "🔔 STOCKS TO FOCUS 📅 02 DECEMBER 2026 🏗 TATA STEEL & APL APOLLO Tata Steel ने Tata Steel Colors को ₹16300 Cr और Tubes Business को ₹11700 Cr तक में बेचने के agreements terminate कर दिए हैं. APL Apollo में Tata Steel अब promoter entity से 16.47% stake acquire करेगी. Additional 6.57% stake ₹2100 प्रति शेयर पर खरीदा जाएगा. 26% का Open Offer ₹2301.40 प्रति शेयर पर unchanged रहेगा. 📱 PAYTM Vijay Shekhar Sharma की Resilient Asset Management कंपनी Paytm में 2% तक stake बेच सकती है. Deal की value ₹2216 Cr और floor price ₹1752.5 प्रति शेयर बताई गई है. 🛍 MEESHO SoftBank Vision Fund की entity Meesho में 1.2% stake बेच सकती है. Deal value ₹1406 Cr और floor price ₹255.6 प्रति शेयर है. 👓 LENSKART SoftBank V",
-      "has_media": false,
-      "version": "2cbd59f189e800ce",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13778,
-      "posted_at": "2026-12-02T02:42:44+00:00",
-      "excerpt": "November AUTO month sales update",
-      "has_media": true,
-      "version": "604d5741c155b8bf",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T02:43:43.770470+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13777,
-      "posted_at": "2026-12-02T02:42:27+00:00",
-      "excerpt": "MAJOR CONTRACT WINS | DECEMBER 01, 2026 • STEAMHOUSE – Secures ₹409.32 Cr GIDC EPC contract. • WELCORP – Associate bags ₹1,140 Cr Saudi Aramco steel pipe contracts. • TITAGARH – Wins ₹82.31 Cr Pune Metro maintenance contract. • GUJENERGY – Signs 10-year LNG supply agreement with QatarEnergy. • BONDADA – Secures ₹7.68 Cr transmission and bay works order. • CESC – Subsidiary Purvah Green Power bags 215 MW renewable power order. • LT – Wins mega order from GRSE for two corvettes. • JHACC – Receives ₹10.11 Cr solar system work order. • CSM – Secures USD 810,000 contract in Malawi. OTHER CORPORATE UPDATE • COMSYN – Promoters convert warrants worth ₹3.05 Cr. RISK ALERT • PATANJALI – Receives produ",
-      "has_media": false,
-      "version": "a04d9d38e89f3279",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-02T02:43:43.770470+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-02T02:43:43.770470+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137659,
-      "posted_at": "2026-12-02T02:42:16+00:00",
-      "excerpt": "📡 THANK YOU FOR YOUR OVERWHELMING RESPONSES- ADMISSIONS ARE CLOSED FOR NOVEMBER 2026 BATCH OF MASTER TRADER COURSE ⏳ FOR ANY QUERY 📞 Contact StockPro-Team Now [phone] 📱 WhatsApp: [link]",
-      "has_media": false,
-      "version": "e678e3bb9723a5da",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T02:43:43.770470+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44662,
-      "posted_at": "2026-12-02T02:38:43+00:00",
-      "excerpt": "📊 FII - DII CASH ACTIVITY 📅 01 DECEMBER 2026 🔹 FII ACTIVITY 🟢 Buy: ₹18,270 Cr 🔴 Sell: ₹17,666 Cr 🟢 Net: +₹604 Cr 🔹 DII ACTIVITY 🟢 Buy: ₹16,117 Cr 🔴 Sell: ₹16,236 Cr 🔴 Net: -₹119 Cr 📌 MARKET FLOW SUMMARY FII ने ₹604 Cr की Net Buying की जबकि DII ने ₹119 Cr की Net Selling की. 💰 Combined Net Inflow: +₹485 Cr",
-      "has_media": false,
-      "version": "5a75cda0476404eb",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-02T02:43:43.770470+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-02T02:43:43.770470+00:00"
-      }
     }
   ]
 }
