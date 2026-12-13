@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T00:43:55.154480+00:00",
+  "updated_at": "2026-12-13T02:29:59.050448+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-12T09:28:25.080105+00:00",
@@ -9728,8 +9728,8 @@
       "pages": 1,
       "newest_id": 138123,
       "gap_detected": false,
-      "checked_at": "2026-12-13T00:43:55.154480+00:00",
-      "last_success": "2026-12-13T00:43:55.154480+00:00"
+      "checked_at": "2026-12-13T02:29:59.050448+00:00",
+      "last_success": "2026-12-13T02:29:59.050448+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,8 +9737,8 @@
       "pages": 1,
       "newest_id": 18601,
       "gap_detected": false,
-      "checked_at": "2026-12-13T00:43:55.154480+00:00",
-      "last_success": "2026-12-13T00:43:55.154480+00:00"
+      "checked_at": "2026-12-13T02:29:59.050448+00:00",
+      "last_success": "2026-12-13T02:29:59.050448+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9746,17 +9746,17 @@
       "pages": 1,
       "newest_id": 44794,
       "gap_detected": false,
-      "checked_at": "2026-12-13T00:43:55.154480+00:00",
-      "last_success": "2026-12-13T00:43:55.154480+00:00"
+      "checked_at": "2026-12-13T02:29:59.050448+00:00",
+      "last_success": "2026-12-13T02:29:59.050448+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113770,
+      "newest_id": 113773,
       "gap_detected": false,
-      "checked_at": "2026-12-13T00:43:55.154480+00:00",
-      "last_success": "2026-12-13T00:43:55.154480+00:00"
+      "checked_at": "2026-12-13T02:29:59.050448+00:00",
+      "last_success": "2026-12-13T02:29:59.050448+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9764,17 +9764,17 @@
       "pages": 1,
       "newest_id": 155757,
       "gap_detected": false,
-      "checked_at": "2026-12-13T00:43:55.154480+00:00",
-      "last_success": "2026-12-13T00:43:55.154480+00:00"
+      "checked_at": "2026-12-13T02:29:59.050448+00:00",
+      "last_success": "2026-12-13T02:29:59.050448+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65634,
+      "newest_id": 65635,
       "gap_detected": false,
-      "checked_at": "2026-12-13T00:43:55.154480+00:00",
-      "last_success": "2026-12-13T00:43:55.154480+00:00"
+      "checked_at": "2026-12-13T02:29:59.050448+00:00",
+      "last_success": "2026-12-13T02:29:59.050448+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9782,8 @@
       "pages": 1,
       "newest_id": 13925,
       "gap_detected": false,
-      "checked_at": "2026-12-13T00:43:55.154480+00:00",
-      "last_success": "2026-12-13T00:43:55.154480+00:00"
+      "checked_at": "2026-12-13T02:29:59.050448+00:00",
+      "last_success": "2026-12-13T02:29:59.050448+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,22 +9791,77 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-13T00:43:55.154480+00:00",
+      "checked_at": "2026-12-13T02:29:59.050448+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-13",
-    "requests_today": 0,
+    "requests_today": 1,
     "cooldown_until": null,
-    "last_success": "2026-12-12T09:28:25.080105+00:00",
-    "last_attempt": "2026-12-12T09:28:25.080105+00:00",
+    "last_success": "2026-12-13T02:29:59.050448+00:00",
+    "last_attempt": "2026-12-13T02:29:59.050448+00:00",
     "last_error": null,
     "pending": 0,
-    "status": "idle",
-    "message": "No text shortlisted for AI."
+    "status": "ok",
+    "message": "AI processed 1/1 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 113773,
+      "posted_at": "2026-12-13T02:10:33+00:00",
+      "excerpt": "India-Canada: Deal done! 1️⃣ Signing and implementation expected in 2027 2️⃣ Pact includes a Canadian commitment to promote over $100 Bn in investment in India over 15 yrs 3️⃣ India can claw back concessions if the investment target is not met within 15 years, (3-year grace period.)",
+      "has_media": false,
+      "version": "78f73f76bbf6e555",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-13T02:29:59.050448+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-13T02:29:59.050448+00:00"
+      }
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113772,
+      "posted_at": "2026-12-13T02:07:22+00:00",
+      "excerpt": "Enjoy your Sunday 😊",
+      "has_media": false,
+      "version": "d3f60ea6e871fdfa",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T02:29:59.050448+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 113771,
+      "posted_at": "2026-12-13T02:07:19+00:00",
+      "excerpt": "Suprabhat 🌅 investors 🙏 💐",
+      "has_media": false,
+      "version": "246f7ef470dda864",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T02:29:59.050448+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65635,
+      "posted_at": "2026-12-13T01:23:02+00:00",
+      "excerpt": "🇮🇳 🇪🇺 INDIA–EU FTA: BIG BOOST FOR MARINE EXPORTS 🦐 India–EU FTA worth around €180 BILLION annually is scheduled to be signed on 16 Dec. 🦐 Marine products: EU tariffs currently up to 26% → 0% on the majority of tariff lines. This could significantly improve the price competitiveness of Indian seafood & shrimp exporters in Europe. 🔥 Marine exports could be one of the key FTA beneficiaries.",
+      "has_media": true,
+      "version": "02370e780cd46db7",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-13T02:29:59.050448+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65634,
@@ -31808,50 +31863,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-02T02:43:43.770470+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113413,
-      "posted_at": "2026-12-02T01:52:02+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-02T02:43:43.770470+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113412,
-      "posted_at": "2026-12-01T23:54:01+00:00",
-      "excerpt": "Goodbye to this long-term legend of long-term value investing 🙏 Om Shanti 🙏",
-      "has_media": false,
-      "version": "3cb651c84dbde05d",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T00:12:50.269832+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113411,
-      "posted_at": "2026-12-01T23:51:14+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-02T00:12:50.269832+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113410,
-      "posted_at": "2026-12-01T23:51:13+00:00",
-      "excerpt": "Suprabhat 🌅 investors 🙏 💐",
-      "has_media": false,
-      "version": "246f7ef470dda864",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T00:12:50.269832+00:00"
     }
   ]
 }
