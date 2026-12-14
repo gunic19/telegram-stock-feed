@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T08:49:24.410597+00:00",
+  "updated_at": "2026-12-14T00:13:47.165129+00:00",
   "catalog": {
     "state": "ok",
-    "fetched_at": "2026-12-12T09:28:25.080105+00:00",
+    "fetched_at": "2026-12-14T00:13:47.165129+00:00",
     "source": "NSE EQUITY_L.csv EQ series",
     "stocks": [
       {
@@ -181,6 +181,10 @@
       {
         "sym": "ACMESOLAR",
         "name": "Acme Solar Holdings Limited"
+      },
+      {
+        "sym": "ACSTECH",
+        "name": "ACS Technologies Limited"
       },
       {
         "sym": "ACUTAAS",
@@ -393,6 +397,10 @@
       {
         "sym": "AKG",
         "name": "Akg Exim Limited"
+      },
+      {
+        "sym": "AKI",
+        "name": "AKI India Limited"
       },
       {
         "sym": "AKSHAR",
@@ -673,6 +681,10 @@
       {
         "sym": "ARHAM",
         "name": "Arham Technologies Limited"
+      },
+      {
+        "sym": "ARIES",
+        "name": "Aries Agro Limited"
       },
       {
         "sym": "ARIHANT",
@@ -1351,6 +1363,10 @@
         "name": "BirlaNu Limited"
       },
       {
+        "sym": "BIRLAPREC",
+        "name": "Birla Precision Technologies Limited"
+      },
+      {
         "sym": "BLACKBUCK",
         "name": "BLACKBUCK LIMITED"
       },
@@ -1389,6 +1405,10 @@
       {
         "sym": "BLSPOLY",
         "name": "BLS Polymers Limited"
+      },
+      {
+        "sym": "BLUECHIP",
+        "name": "Blue Chip India Limited"
       },
       {
         "sym": "BLUECLOUDS",
@@ -1541,6 +1561,10 @@
       {
         "sym": "BUILDPRO",
         "name": "Shankara Buildpro Limited"
+      },
+      {
+        "sym": "BURNPUR",
+        "name": "Burnpur Cement Limited"
       },
       {
         "sym": "BUTTERFLY",
@@ -2003,6 +2027,10 @@
         "name": "Cura Technologies Limited"
       },
       {
+        "sym": "CYBERMEDIA",
+        "name": "Cyber Media (India) Limited"
+      },
+      {
         "sym": "CYBERTECH",
         "name": "Cybertech Systems And Software Limited"
       },
@@ -2253,6 +2281,10 @@
       {
         "sym": "DIGITIDE",
         "name": "Digitide Solutions Limited"
+      },
+      {
+        "sym": "DIGJAMLMTD",
+        "name": "Digjam Limited"
       },
       {
         "sym": "DISAQ",
@@ -2577,10 +2609,6 @@
       {
         "sym": "ENKEIWHEL",
         "name": "Enkei Wheels (India) Limited"
-      },
-      {
-        "sym": "ENNATURE",
-        "name": "Ennature Bio Pharma Limited"
       },
       {
         "sym": "ENRIN",
@@ -3011,6 +3039,10 @@
         "name": "GIC Housing Finance Limited"
       },
       {
+        "sym": "GICL",
+        "name": "Globe International Carriers Limited"
+      },
+      {
         "sym": "GICRE",
         "name": "General Insurance Corporation of India"
       },
@@ -3337,6 +3369,10 @@
       {
         "sym": "GUJTHEM",
         "name": "Gujarat Themis Biosyn Limited"
+      },
+      {
+        "sym": "GUJVICTORY",
+        "name": "Gujarat Victory Forgings Limited"
       },
       {
         "sym": "GULFOILLUB",
@@ -3697,6 +3733,10 @@
       {
         "sym": "IBULLSLTD",
         "name": "Indiabulls Limited"
+      },
+      {
+        "sym": "ICDSLTD",
+        "name": "ICDS Limited"
       },
       {
         "sym": "ICEMAKE",
@@ -4483,16 +4523,16 @@
         "name": "Kanohar Electricals Limited"
       },
       {
+        "sym": "KANORICHEM",
+        "name": "Kanoria Chemicals & Industries Limited"
+      },
+      {
         "sym": "KANPRPLA",
         "name": "Kanpur Plastipack Limited"
       },
       {
         "sym": "KANSAINER",
         "name": "Kansai Nerolac Paints Limited"
-      },
-      {
-        "sym": "KAPSTON",
-        "name": "Kapston Services Limited"
       },
       {
         "sym": "KARAMTARA",
@@ -4871,6 +4911,10 @@
         "name": "Lancer Container Lines Limited"
       },
       {
+        "sym": "LANCORHOL",
+        "name": "Lancor Holdings Limited"
+      },
+      {
         "sym": "LANDMARK",
         "name": "Landmark Cars Limited"
       },
@@ -5195,6 +5239,10 @@
         "name": "Manaksia Limited"
       },
       {
+        "sym": "MANAKSTEEL",
+        "name": "Manaksia Steels Limited"
+      },
+      {
         "sym": "MANALIPETC",
         "name": "Manali Petrochemicals Limited"
       },
@@ -5399,6 +5447,10 @@
         "name": "Mangal Electrical Industries Limited"
       },
       {
+        "sym": "MENNPIS",
+        "name": "Menon Pistons Limited"
+      },
+      {
         "sym": "MENONBE",
         "name": "Menon Bearings Limited"
       },
@@ -5529,6 +5581,10 @@
       {
         "sym": "MODIS",
         "name": "Modis Navnirman Limited"
+      },
+      {
+        "sym": "MODISONLTD",
+        "name": "MODISON LIMITED"
       },
       {
         "sym": "MODTHREAD",
@@ -6165,10 +6221,6 @@
       {
         "sym": "ORBTEXP",
         "name": "Orbit Exports Limited"
-      },
-      {
-        "sym": "ORCHASP",
-        "name": "Orchasp Limited"
       },
       {
         "sym": "ORCHPHARMA",
@@ -6951,6 +7003,10 @@
         "name": "RBL Bank Limited"
       },
       {
+        "sym": "RBZJEWEL",
+        "name": "RBZ Jewellers Limited"
+      },
+      {
         "sym": "RCF",
         "name": "Rashtriya Chemicals and Fertilizers Limited"
       },
@@ -7595,10 +7651,6 @@
         "name": "STL Global Limited"
       },
       {
-        "sym": "SGLRES",
-        "name": "SGL Resources Limited"
-      },
-      {
         "sym": "SGMART",
         "name": "SG Mart Limited"
       },
@@ -8095,6 +8147,10 @@
         "name": "Shankar Lal Rampal Dye-Chem Limited"
       },
       {
+        "sym": "SREEL",
+        "name": "Sreeleathers Limited"
+      },
+      {
         "sym": "SRF",
         "name": "SRF Limited"
       },
@@ -8105,6 +8161,10 @@
       {
         "sym": "SRHHYPOLTD",
         "name": "Sree Rayalaseema Hi-Strength Hypo Limited"
+      },
+      {
+        "sym": "SRIKPRIND",
+        "name": "Sri KPR Industries Limited"
       },
       {
         "sym": "SRIT",
@@ -8507,6 +8567,10 @@
         "name": "Taneja Aerospace & Aviation Limited"
       },
       {
+        "sym": "TANFACIND",
+        "name": "Tanfac Industries Limited"
+      },
+      {
         "sym": "TANLA",
         "name": "Tanla Platforms Limited"
       },
@@ -8827,6 +8891,10 @@
         "name": "Torrent Power Limited"
       },
       {
+        "sym": "TOTAL",
+        "name": "Total Transport Systems Limited"
+      },
+      {
         "sym": "TOUCHWOOD",
         "name": "Touchwood Entertainment Limited"
       },
@@ -9145,6 +9213,10 @@
       {
         "sym": "VAKRANGEE",
         "name": "Vakrangee Limited"
+      },
+      {
+        "sym": "VALIANTLAB",
+        "name": "Valiant Laboratories Limited"
       },
       {
         "sym": "VALIANTORG",
@@ -9726,10 +9798,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138130,
+      "newest_id": 138137,
       "gap_detected": false,
-      "checked_at": "2026-12-13T08:49:24.410597+00:00",
-      "last_success": "2026-12-13T08:49:24.410597+00:00"
+      "checked_at": "2026-12-14T00:13:47.165129+00:00",
+      "last_success": "2026-12-14T00:13:47.165129+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9737,8 +9809,8 @@
       "pages": 1,
       "newest_id": 18601,
       "gap_detected": false,
-      "checked_at": "2026-12-13T08:49:24.410597+00:00",
-      "last_success": "2026-12-13T08:49:24.410597+00:00"
+      "checked_at": "2026-12-14T00:13:47.165129+00:00",
+      "last_success": "2026-12-14T00:13:47.165129+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9746,17 +9818,17 @@
       "pages": 1,
       "newest_id": 44795,
       "gap_detected": false,
-      "checked_at": "2026-12-13T08:49:24.410597+00:00",
-      "last_success": "2026-12-13T08:49:24.410597+00:00"
+      "checked_at": "2026-12-14T00:13:47.165129+00:00",
+      "last_success": "2026-12-14T00:13:47.165129+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 113790,
+      "newest_id": 113791,
       "gap_detected": false,
-      "checked_at": "2026-12-13T08:49:24.410597+00:00",
-      "last_success": "2026-12-13T08:49:24.410597+00:00"
+      "checked_at": "2026-12-14T00:13:47.165129+00:00",
+      "last_success": "2026-12-14T00:13:47.165129+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9764,17 +9836,17 @@
       "pages": 1,
       "newest_id": 155758,
       "gap_detected": false,
-      "checked_at": "2026-12-13T08:49:24.410597+00:00",
-      "last_success": "2026-12-13T08:49:24.410597+00:00"
+      "checked_at": "2026-12-14T00:13:47.165129+00:00",
+      "last_success": "2026-12-14T00:13:47.165129+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65636,
+      "newest_id": 65640,
       "gap_detected": false,
-      "checked_at": "2026-12-13T08:49:24.410597+00:00",
-      "last_success": "2026-12-13T08:49:24.410597+00:00"
+      "checked_at": "2026-12-14T00:13:47.165129+00:00",
+      "last_success": "2026-12-14T00:13:47.165129+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9782,8 +9854,8 @@
       "pages": 1,
       "newest_id": 13925,
       "gap_detected": false,
-      "checked_at": "2026-12-13T08:49:24.410597+00:00",
-      "last_success": "2026-12-13T08:49:24.410597+00:00"
+      "checked_at": "2026-12-14T00:13:47.165129+00:00",
+      "last_success": "2026-12-14T00:13:47.165129+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9791,22 +9863,77 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-13T08:49:24.410597+00:00",
+      "checked_at": "2026-12-14T00:13:47.165129+00:00",
       "last_success": null
     }
   },
   "ai_status": {
-    "day_utc": "2026-12-13",
-    "requests_today": 3,
+    "day_utc": "2026-12-14",
+    "requests_today": 0,
     "cooldown_until": null,
     "last_success": "2026-12-13T08:49:24.410597+00:00",
     "last_attempt": "2026-12-13T08:49:24.410597+00:00",
     "last_error": null,
     "pending": 0,
-    "status": "ok",
-    "message": "AI processed 1/1 shortlisted posts; outputs unverified."
+    "status": "idle",
+    "message": "No text shortlisted for AI."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 113791,
+      "posted_at": "2026-12-14T00:12:26+00:00",
+      "excerpt": "Suprabhat 🌅 investors 🙏 💐",
+      "has_media": false,
+      "version": "246f7ef470dda864",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-14T00:13:47.165129+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65640,
+      "posted_at": "2026-12-13T21:51:26+00:00",
+      "excerpt": "IndiGo: We are currently experiencing intermittent technical issues due to a global Microsoft service outa",
+      "has_media": false,
+      "version": "ca217bfa2c6d2268",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-14T00:13:47.165129+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65639,
+      "posted_at": "2026-12-13T21:25:18+00:00",
+      "excerpt": "Bugs in HDFC Banks sending duplicate alerts, many user blocked Card in Panic, it is due to Cyber infiltration in server",
+      "has_media": true,
+      "version": "ddb1346af84b3781",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-14T00:13:47.165129+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65638,
+      "posted_at": "2026-12-13T21:24:55+00:00",
+      "excerpt": "Bugs in HDFC Banks sending duplicate alerts, many user blocked Card in Panic, it is due to Cyber infiltration in server",
+      "has_media": true,
+      "version": "ddb1346af84b3781",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-14T00:13:47.165129+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65637,
+      "posted_at": "2026-12-13T17:55:52+00:00",
+      "excerpt": "BREAKING: 🇮🇱 Israel’s new PM Gadi Eisenkot has reportedly refused to strike on Iran even after getting backing from the US.",
+      "has_media": false,
+      "version": "8839ff2463fb6ae2",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-14T00:13:47.165129+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 138130,
@@ -31715,85 +31842,6 @@
       "excerpt": "Today moschip 8% up",
       "has_media": false,
       "version": "b9ed26924ee8b84b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137660,
-      "posted_at": "2026-12-02T03:55:42+00:00",
-      "excerpt": "SCALPING TRADE CUPID Looks Good ABOVE 432 SL 410 Targets 440-445-450 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
-      "has_media": false,
-      "version": "991897dd73927548",
-      "category": "watch",
-      "symbol_candidate": "CUPID",
-      "stop_loss": 410.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "CUPID",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 410.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-02T06:58:28.053933+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13782,
-      "posted_at": "2026-12-02T03:51:34+00:00",
-      "excerpt": "MRUGESH TRADING LTD for the day Q2 Business Update 📈 Delivered 300%+ returns in the last 6 months 📊 Q2 FY27 Financial Highlights • Revenue: ₹171.37 Lakhs (+74.42% YoY) • Total Income: ₹219.26 Lakhs (+123.17% YoY) • Net Profit: ₹14.21 Lakhs 💹 Technical Highlights • Fresh 52-Week High: ₹154.90 • Strong Price Action & Momentum Resistance- 275 keep on radar",
-      "has_media": true,
-      "version": "5fd2d9c19a901ffc",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "MRUGESH TRADING LTD",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-02T06:58:28.053933+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13781,
-      "posted_at": "2026-12-02T03:50:53+00:00",
-      "excerpt": "Dhoot transmission nazar rakhna ispe setup hai",
-      "has_media": true,
-      "version": "260eb351d97c2990",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65181,
-      "posted_at": "2026-12-02T03:47:57+00:00",
-      "excerpt": "NIFTY -200 point down due to high crude",
-      "has_media": false,
-      "version": "378052b5fca39063",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-02T04:49:51.256647+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155544,
-      "posted_at": "2026-12-02T03:47:20+00:00",
-      "excerpt": "OPTION BUYING VIEW ATHER ENERGY 1980CE CMP 73-74 Support 60 For 85-95",
-      "has_media": false,
-      "version": "77bd1073d4081cc7",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-02T04:49:51.256647+00:00"
