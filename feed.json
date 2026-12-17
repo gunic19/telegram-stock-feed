@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T16:43:07.815924+00:00",
+  "updated_at": "2026-12-17T20:50:24.765768+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-17T16:43:07.815924+00:00",
@@ -9794,10 +9794,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138390,
+      "newest_id": 138391,
       "gap_detected": false,
-      "checked_at": "2026-12-17T16:43:07.815924+00:00",
-      "last_success": "2026-12-17T16:43:07.815924+00:00"
+      "checked_at": "2026-12-17T20:50:24.765768+00:00",
+      "last_success": "2026-12-17T20:50:24.765768+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9805,8 +9805,8 @@
       "pages": 1,
       "newest_id": 18614,
       "gap_detected": false,
-      "checked_at": "2026-12-17T16:43:07.815924+00:00",
-      "last_success": "2026-12-17T16:43:07.815924+00:00"
+      "checked_at": "2026-12-17T20:50:24.765768+00:00",
+      "last_success": "2026-12-17T20:50:24.765768+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9814,8 +9814,8 @@
       "pages": 1,
       "newest_id": 44881,
       "gap_detected": false,
-      "checked_at": "2026-12-17T16:43:07.815924+00:00",
-      "last_success": "2026-12-17T16:43:07.815924+00:00"
+      "checked_at": "2026-12-17T20:50:24.765768+00:00",
+      "last_success": "2026-12-17T20:50:24.765768+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9823,26 +9823,26 @@
       "pages": 1,
       "newest_id": 113982,
       "gap_detected": false,
-      "checked_at": "2026-12-17T16:43:07.815924+00:00",
-      "last_success": "2026-12-17T16:43:07.815924+00:00"
+      "checked_at": "2026-12-17T20:50:24.765768+00:00",
+      "last_success": "2026-12-17T20:50:24.765768+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155895,
+      "newest_id": 155896,
       "gap_detected": false,
-      "checked_at": "2026-12-17T16:43:07.815924+00:00",
-      "last_success": "2026-12-17T16:43:07.815924+00:00"
+      "checked_at": "2026-12-17T20:50:24.765768+00:00",
+      "last_success": "2026-12-17T20:50:24.765768+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65831,
+      "newest_id": 65835,
       "gap_detected": false,
-      "checked_at": "2026-12-17T16:43:07.815924+00:00",
-      "last_success": "2026-12-17T16:43:07.815924+00:00"
+      "checked_at": "2026-12-17T20:50:24.765768+00:00",
+      "last_success": "2026-12-17T20:50:24.765768+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9850,8 +9850,8 @@
       "pages": 1,
       "newest_id": 13983,
       "gap_detected": false,
-      "checked_at": "2026-12-17T16:43:07.815924+00:00",
-      "last_success": "2026-12-17T16:43:07.815924+00:00"
+      "checked_at": "2026-12-17T20:50:24.765768+00:00",
+      "last_success": "2026-12-17T20:50:24.765768+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9859,22 +9859,55 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-17T16:43:07.815924+00:00",
+      "checked_at": "2026-12-17T20:50:24.765768+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-17",
-    "requests_today": 3,
+    "requests_today": 4,
     "cooldown_until": null,
-    "last_success": "2026-12-17T16:43:07.815924+00:00",
-    "last_attempt": "2026-12-17T16:43:07.815924+00:00",
+    "last_success": "2026-12-17T20:50:24.765768+00:00",
+    "last_attempt": "2026-12-17T20:50:24.765768+00:00",
     "last_error": null,
-    "pending": 169,
+    "pending": 161,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155896,
+      "posted_at": "2026-12-17T17:11:26+00:00",
+      "excerpt": "Stock Gainers (SEBI REGISTERED) ⭐️ Live Analysis of 17th DEC 1. OPTION ANALYSIS PATANJALI 320PE 11 TO 15 🔥 BHEL 440CE 17.5 TO 20 🔥 DATA PATTERN 5000CE 215 TO 250+ 🔥 ABB 7600 PE 275 TO 300 🔥 SENSEX 83300PE 120 TO 120 ➖ KALYAN 720CE 16 TO 15.7 SWIGGY 200PE 5.1 TO 3.87 2.STOCK FUTURE & EQUITY CASH ANALYSIS INTEGRIS 490 TO made high 495 🔥 Note: Those who are tracking our Live Analysis please read our disclaimer Focus On the Right Analysis FOR PRIME  MEMBERSHIP PING @SG005 ✔️",
+      "has_media": false,
+      "version": "08dc383131898455",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-17T20:50:24.765768+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65833,
+      "posted_at": "2026-12-17T17:04:39+00:00",
+      "excerpt": "India cuts fuel export windfall tax: • Diesel: ₹8 → ₹0.50/L • ATF: ₹7.50 → ₹0 ➡️ Lower tax = better refining/export margins Keep eyes on the refinery stocks 👀",
+      "has_media": false,
+      "version": "9eb0197fe5911b37",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-17T20:50:24.765768+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65832,
+      "posted_at": "2026-12-17T16:44:31+00:00",
+      "excerpt": "Global market Boom 💥 💥 Nasdaq 3% up 🔥 🔥 Sharp rebound in Chip and tech stocks after the US and china started to talk about the export of the Advance chip News.",
+      "has_media": false,
+      "version": "530bb6cdb42ab010",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-17T20:50:24.765768+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 113982,
@@ -13773,7 +13806,18 @@
       "symbol_candidate": "PHARMA",
       "stop_loss": 5160.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
+      "observed_at": "2026-12-16T05:16:10.105112+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "TORENT PHARMA",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 5160.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-17T20:50:24.765768+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -15982,7 +16026,18 @@
       "symbol_candidate": "ASTERDM",
       "stop_loss": 750.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-15T11:40:21.789728+00:00"
+      "observed_at": "2026-12-15T11:40:21.789728+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "ASTER DM (ASTERDM)",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 750.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-17T20:50:24.765768+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -16006,7 +16061,18 @@
       "symbol_candidate": "WELSPUNLIV",
       "stop_loss": 280.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-15T11:40:21.789728+00:00"
+      "observed_at": "2026-12-15T11:40:21.789728+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "WELSPUN Living (WELSPUNLIV)",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 280.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-17T20:50:24.765768+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -16019,7 +16085,18 @@
       "symbol_candidate": "WELSPUNLIV",
       "stop_loss": 280.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-15T11:40:21.789728+00:00"
+      "observed_at": "2026-12-15T11:40:21.789728+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "WELSPUN Living (WELSPUNLIV)",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 280.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-17T20:50:24.765768+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -18545,7 +18622,18 @@
       "version": "ed4ba86a1e528aab",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
+      "observed_at": "2026-12-14T14:33:15.432597+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "MEDPLUS",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-17T20:50:24.765768+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -18600,7 +18688,18 @@
       "version": "e97406a2741fedf4",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
+      "observed_at": "2026-12-14T14:33:15.432597+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "WAAREE Energy",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 2350.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-17T20:50:24.765768+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -18611,7 +18710,18 @@
       "version": "df0babcf7ba06208",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
+      "observed_at": "2026-12-14T14:33:15.432597+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "CLSE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-17T20:50:24.765768+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -18633,7 +18743,18 @@
       "version": "6edfcd797d06766a",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
+      "observed_at": "2026-12-14T14:33:15.432597+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "WAAREE Energy",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 2350.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-17T20:50:24.765768+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -30614,39 +30735,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-07T10:00:03.205977+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65381,
-      "posted_at": "2026-12-07T08:47:25+00:00",
-      "excerpt": "Keep eyes on Apex frozen 👀",
-      "has_media": false,
-      "version": "23cf058f9a914191",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-07T08:48:52.424880+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137860,
-      "posted_at": "2026-12-07T08:43:54+00:00",
-      "excerpt": "BLACK BOX LIMITED ✅ 𝟏𝟏/𝟏𝟏/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟖𝟗𝟎 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟗𝟏𝟕.𝟓𝟎 aligning with the technical study discussed 📊 A classic example of how technical levels and price action…",
-      "has_media": false,
-      "version": "ad2472c80e5b6350",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-07T08:48:52.424880+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155660,
-      "posted_at": "2026-12-07T08:41:47+00:00",
-      "excerpt": "BTST OPTION BUYING VIEW LAURUS LAB 2700CE CMP 119 Support 103 For 130-140",
-      "has_media": false,
-      "version": "b5ff32d5a505d398",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-07T08:48:52.424880+00:00"
     }
   ]
 }
