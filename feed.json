@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T11:15:17.514306+00:00",
+  "updated_at": "2026-12-18T16:50:39.181718+00:00",
   "catalog": {
     "state": "ok",
-    "fetched_at": "2026-12-17T16:43:07.815924+00:00",
+    "fetched_at": "2026-12-18T16:50:39.181718+00:00",
     "source": "NSE EQUITY_L.csv EQ series",
     "stocks": [
       {
@@ -881,6 +881,10 @@
       {
         "sym": "ATLASCYCLE",
         "name": "Atlas Cycles (Haryana) Limited"
+      },
+      {
+        "sym": "ATOMBERG",
+        "name": "Atomberg Technologies Limited"
       },
       {
         "sym": "ATUL",
@@ -6775,6 +6779,10 @@
         "name": "Prince Pipes And Fittings Limited"
       },
       {
+        "sym": "PRISMOYO",
+        "name": "Oravel Stays Limited"
+      },
+      {
         "sym": "PRITI",
         "name": "Priti International Limited"
       },
@@ -9793,11 +9801,11 @@
     "stockpro_online": {
       "state": "ok",
       "message": "Latest public preview checked",
-      "pages": 2,
-      "newest_id": 138432,
+      "pages": 1,
+      "newest_id": 138448,
       "gap_detected": false,
-      "checked_at": "2026-12-18T11:15:17.514306+00:00",
-      "last_success": "2026-12-18T11:15:17.514306+00:00"
+      "checked_at": "2026-12-18T16:50:39.181718+00:00",
+      "last_success": "2026-12-18T16:50:39.181718+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9805,8 +9813,8 @@
       "pages": 1,
       "newest_id": 18618,
       "gap_detected": false,
-      "checked_at": "2026-12-18T11:15:17.514306+00:00",
-      "last_success": "2026-12-18T11:15:17.514306+00:00"
+      "checked_at": "2026-12-18T16:50:39.181718+00:00",
+      "last_success": "2026-12-18T16:50:39.181718+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9814,44 +9822,44 @@
       "pages": 1,
       "newest_id": 44903,
       "gap_detected": false,
-      "checked_at": "2026-12-18T11:15:17.514306+00:00",
-      "last_success": "2026-12-18T11:15:17.514306+00:00"
+      "checked_at": "2026-12-18T16:50:39.181718+00:00",
+      "last_success": "2026-12-18T16:50:39.181718+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
-      "pages": 2,
-      "newest_id": 114033,
+      "pages": 1,
+      "newest_id": 114034,
       "gap_detected": false,
-      "checked_at": "2026-12-18T11:15:17.514306+00:00",
-      "last_success": "2026-12-18T11:15:17.514306+00:00"
+      "checked_at": "2026-12-18T16:50:39.181718+00:00",
+      "last_success": "2026-12-18T16:50:39.181718+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
-      "pages": 2,
-      "newest_id": 155924,
+      "pages": 1,
+      "newest_id": 155928,
       "gap_detected": false,
-      "checked_at": "2026-12-18T11:15:17.514306+00:00",
-      "last_success": "2026-12-18T11:15:17.514306+00:00"
+      "checked_at": "2026-12-18T16:50:39.181718+00:00",
+      "last_success": "2026-12-18T16:50:39.181718+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65846,
+      "newest_id": 65849,
       "gap_detected": false,
-      "checked_at": "2026-12-18T11:15:17.514306+00:00",
-      "last_success": "2026-12-18T11:15:17.514306+00:00"
+      "checked_at": "2026-12-18T16:50:39.181718+00:00",
+      "last_success": "2026-12-18T16:50:39.181718+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 13994,
+      "newest_id": 13995,
       "gap_detected": false,
-      "checked_at": "2026-12-18T11:15:17.514306+00:00",
-      "last_success": "2026-12-18T11:15:17.514306+00:00"
+      "checked_at": "2026-12-18T16:50:39.181718+00:00",
+      "last_success": "2026-12-18T16:50:39.181718+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9859,22 +9867,110 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-18T11:15:17.514306+00:00",
+      "checked_at": "2026-12-18T16:50:39.181718+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-18",
-    "requests_today": 2,
+    "requests_today": 3,
     "cooldown_until": null,
-    "last_success": "2026-12-18T11:15:17.514306+00:00",
-    "last_attempt": "2026-12-18T11:15:17.514306+00:00",
+    "last_success": "2026-12-18T16:50:39.181718+00:00",
+    "last_attempt": "2026-12-18T16:50:39.181718+00:00",
     "last_error": null,
-    "pending": 187,
+    "pending": 181,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155928,
+      "posted_at": "2026-12-18T16:37:49+00:00",
+      "excerpt": "MEDANTA URBAN COMPANY",
+      "has_media": false,
+      "version": "258e6b5eccc7ff03",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-18T16:50:39.181718+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138445,
+      "posted_at": "2026-12-18T15:48:30+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-18T16:50:39.181718+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65849,
+      "posted_at": "2026-12-18T15:41:45+00:00",
+      "excerpt": "🔥 India Semiconductor Sector – Big Update 🇮🇳 India launches Semicon 2.0 Design Pillar. • Target: 40% of the global chip-design workforce by 2032. • 2 Japanese semiconductor-material companies entering India • Focus on chip design, materials & manufacturing • Startups/MSMEs to get funding support Semiconductor stocks may boom once confidence back in small & midcap stocks 👀",
+      "has_media": true,
+      "version": "c4923f8c098cff31",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-18T16:50:39.181718+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65848,
+      "posted_at": "2026-12-18T15:28:54+00:00",
+      "excerpt": "Now the whole world is suffering from Cyber attacks due to uncontrolled AI uses.",
+      "has_media": false,
+      "version": "44ac0edac5d40867",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-18T16:50:39.181718+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65847,
+      "posted_at": "2026-12-18T14:44:04+00:00",
+      "excerpt": "Fiis bought & DIis sold",
+      "has_media": true,
+      "version": "5c7bf1b45ba88d78",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-18T16:50:39.181718+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114034,
+      "posted_at": "2026-12-18T13:35:35+00:00",
+      "excerpt": "PREMIUM CHANNEL \" Registration opens from 1st December till 20th December'2026 only. The Moment Fees is paid your subscription starts immediately . (eg .. if it opens from 1st December.. and you pay ,, your subscription starts immediately ... actual subscription will be valid from 1st January 2027 onwards (so almost 31 days free) SUBSCRIPTION IS 1 YR / 3 YR / 5 YR ...NO IN BETWEEN MONTLY, QUARTERLY ETC If you miss December then next window will be August  2027 After that  subscription will open only on 1st August 2027 not before that 🙏 IMPORTANT = CLOSES ON SUNDAY",
+      "has_media": false,
+      "version": "50a13e860938b4ce",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-18T16:50:39.181718+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155925,
+      "posted_at": "2026-12-18T13:34:25+00:00",
+      "excerpt": "MOMENTUM AND SWING SETUP TRADES INDO-MIM 1400 to 1630 🔥 SEDEMAC 3300 to 3650 🔥 MTAR 7088 to 7475 🔥 NSE 2350 to 2730 🔥 BLS POLYMERS 315 to 335 Greaves Cotton 360 to 385 🔥 Sai LIFE 1800 to 2150 🔥 CENTUM 4700 to 5250 🔥 🔥 AVALON TECH 1782 to 2200 🔥 CFF 1300 to 1325 New Addition Nil",
+      "has_media": false,
+      "version": "7d73619a89b5091a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-18T16:50:39.181718+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 13995,
+      "posted_at": "2026-12-18T13:09:43+00:00",
+      "excerpt": "📊 FII DII ACTIVITY – 18 DEC 2026 🔴 DII NET SELL: ₹150.79 Cr 🟢 FII/FPI NET BUY: ₹4,126.17 Cr 🟢 TOTAL NET BUY: ₹3,975.38 Cr",
+      "has_media": false,
+      "version": "5dee269778949265",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-18T16:50:39.181718+00:00"
+    },
     {
       "channel": "motilaloswalofficial",
       "message_id": 18618,
@@ -12196,7 +12292,18 @@
       "symbol_candidate": "INTERNATIONAL",
       "stop_loss": 240.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "BLS INTERNATIONAL",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 240.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-18T16:50:39.181718+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -12253,7 +12360,18 @@
       "symbol_candidate": "INTERNATIONAL",
       "stop_loss": 240.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "BLS INTERNATIONAL",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 240.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-18T16:50:39.181718+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -12277,7 +12395,18 @@
       "symbol_candidate": "INTERNATIONAL",
       "stop_loss": 240.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "BLS INTERNATIONAL",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 240.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-18T16:50:39.181718+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -12290,7 +12419,18 @@
       "symbol_candidate": "ENERGY",
       "stop_loss": 2060.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "ATHER ENERGY",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 2060.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-18T16:50:39.181718+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -16874,7 +17014,18 @@
       "version": "1ca343ac22b4e68f",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-15T11:40:21.789728+00:00"
+      "observed_at": "2026-12-15T11:40:21.789728+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-18T16:50:39.181718+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -16918,7 +17069,18 @@
       "version": "b56becbd1ebafb73",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-15T11:40:21.789728+00:00"
+      "observed_at": "2026-12-15T11:40:21.789728+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "APOLLO HOSPITALS ENTERPRISE LIMITED",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-18T16:50:39.181718+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -16940,7 +17102,18 @@
       "version": "213424cb2309a0b1",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-15T11:40:21.789728+00:00"
+      "observed_at": "2026-12-15T11:40:21.789728+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-18T16:50:39.181718+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -16973,7 +17146,18 @@
       "version": "5429e4eeba6d2290",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-15T11:40:21.789728+00:00"
+      "observed_at": "2026-12-15T11:40:21.789728+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "DLF",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-18T16:50:39.181718+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -30653,116 +30837,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-08T05:45:38.347495+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137896,
-      "posted_at": "2026-12-08T05:27:12+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-08T05:45:38.347495+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65427,
-      "posted_at": "2026-12-08T05:26:40+00:00",
-      "excerpt": "Hscl can pick up momentum",
-      "has_media": false,
-      "version": "168be4f838d4320d",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T05:45:38.347495+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65426,
-      "posted_at": "2026-12-08T05:26:08+00:00",
-      "excerpt": "Indo borax technical setup is good CMP 405 Keep eyes 👀",
-      "has_media": false,
-      "version": "0a84b6bbd4f6de24",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T05:45:38.347495+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113644,
-      "posted_at": "2026-12-08T05:22:19+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-08T05:45:38.347495+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65425,
-      "posted_at": "2026-12-08T05:17:06+00:00",
-      "excerpt": "Indo borax technical setup is good CMP 405 Keep eyes 👀",
-      "has_media": false,
-      "version": "0a84b6bbd4f6de24",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T05:45:38.347495+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137895,
-      "posted_at": "2026-12-08T05:12:38+00:00",
-      "excerpt": "SCALPING TRADE HDFC Life Looks Good ABOVE 590 SL 582 Targets 4-6-8-10-12-15  points from entry Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers…",
-      "has_media": false,
-      "version": "cc0d211a8b4f6939",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T05:45:38.347495+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "HDFC Life",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 582.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-08T09:42:16.554145+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44761,
-      "posted_at": "2026-12-08T05:11:43+00:00",
-      "excerpt": "🔴 BEL SHARES UNDER PRESSURE 📅 08 DECEMBER 2026 🔻 STOCK FALLS 3% Bharat Electronics (BEL) के shares में 3.3% की गिरावट आई. Stock ₹406.70 पर trade कर रहा था और Nifty का Top Loser बना. 🔹 REASON BEHIND FALL ₹15,000 Cr के AMCA (Advanced Medium Combat Aircraft) Fifth Generation Fighter Jet Project में L&T और BEL के consortium को हार का सामना करना पड़ा. 🔹 WINNING CONSORTIUM Bharat Forge + BEML + Data Patterns इस consortium को India के Fifth Generation Fighter Aircraft के 5 prototypes develop करने का project मिला है. 🔹 OTHER STOCK MOVEMENT • L&T: Shares लगभग Flat रहे. • Dynamatic Technologies: Shares 1% से अधिक गिरे. • Bharat Forge: Winning Consortium का हिस्सा. • BEML: Winning Consortium का हिस्सा.",
-      "has_media": false,
-      "version": "838a881068e88299",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T05:45:38.347495+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137894,
-      "posted_at": "2026-12-08T05:11:12+00:00",
-      "excerpt": "SCALPING TRADE HDFC Life Looks Good ABOVE 590 SL 582 Targets 4-6-8-10-12-15  points from entry Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
-      "has_media": false,
-      "version": "dcd211e05907f54f",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T05:45:38.347495+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "HDFC Life",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 582.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-08T09:42:16.554145+00:00"
-      }
     }
   ]
 }
