@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T05:41:23.956120+00:00",
+  "updated_at": "2026-12-19T11:04:27.997215+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-18T16:50:39.181718+00:00",
@@ -9802,10 +9802,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138449,
+      "newest_id": 138461,
       "gap_detected": false,
-      "checked_at": "2026-12-19T05:41:23.956120+00:00",
-      "last_success": "2026-12-19T05:41:23.956120+00:00"
+      "checked_at": "2026-12-19T11:04:27.997215+00:00",
+      "last_success": "2026-12-19T11:04:27.997215+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9813,8 +9813,8 @@
       "pages": 1,
       "newest_id": 18618,
       "gap_detected": false,
-      "checked_at": "2026-12-19T05:41:23.956120+00:00",
-      "last_success": "2026-12-19T05:41:23.956120+00:00"
+      "checked_at": "2026-12-19T11:04:27.997215+00:00",
+      "last_success": "2026-12-19T11:04:27.997215+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9822,17 +9822,17 @@
       "pages": 1,
       "newest_id": 44904,
       "gap_detected": false,
-      "checked_at": "2026-12-19T05:41:23.956120+00:00",
-      "last_success": "2026-12-19T05:41:23.956120+00:00"
+      "checked_at": "2026-12-19T11:04:27.997215+00:00",
+      "last_success": "2026-12-19T11:04:27.997215+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 114035,
+      "newest_id": 114040,
       "gap_detected": false,
-      "checked_at": "2026-12-19T05:41:23.956120+00:00",
-      "last_success": "2026-12-19T05:41:23.956120+00:00"
+      "checked_at": "2026-12-19T11:04:27.997215+00:00",
+      "last_success": "2026-12-19T11:04:27.997215+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9840,17 +9840,17 @@
       "pages": 1,
       "newest_id": 155929,
       "gap_detected": false,
-      "checked_at": "2026-12-19T05:41:23.956120+00:00",
-      "last_success": "2026-12-19T05:41:23.956120+00:00"
+      "checked_at": "2026-12-19T11:04:27.997215+00:00",
+      "last_success": "2026-12-19T11:04:27.997215+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65850,
+      "newest_id": 65851,
       "gap_detected": false,
-      "checked_at": "2026-12-19T05:41:23.956120+00:00",
-      "last_success": "2026-12-19T05:41:23.956120+00:00"
+      "checked_at": "2026-12-19T11:04:27.997215+00:00",
+      "last_success": "2026-12-19T11:04:27.997215+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9858,8 +9858,8 @@
       "pages": 1,
       "newest_id": 13995,
       "gap_detected": false,
-      "checked_at": "2026-12-19T05:41:23.956120+00:00",
-      "last_success": "2026-12-19T05:41:23.956120+00:00"
+      "checked_at": "2026-12-19T11:04:27.997215+00:00",
+      "last_success": "2026-12-19T11:04:27.997215+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9867,22 +9867,143 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-19T05:41:23.956120+00:00",
+      "checked_at": "2026-12-19T11:04:27.997215+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-19",
-    "requests_today": 2,
+    "requests_today": 3,
     "cooldown_until": null,
-    "last_success": "2026-12-19T05:41:23.956120+00:00",
-    "last_attempt": "2026-12-19T05:41:23.956120+00:00",
+    "last_success": "2026-12-19T11:04:27.997215+00:00",
+    "last_attempt": "2026-12-19T11:04:27.997215+00:00",
     "last_error": null,
-    "pending": 158,
+    "pending": 151,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 114040,
+      "posted_at": "2026-12-19T10:41:32+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-19T11:04:27.997215+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138461,
+      "posted_at": "2026-12-19T09:50:28+00:00",
+      "excerpt": "🔥 Today's Informative Youtube Video Out ✅ StockPro | WHAT DO PRICE & VOLUME REVEAL? [link]",
+      "has_media": false,
+      "version": "562e117e7cd30f8a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-19T11:04:27.997215+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138460,
+      "posted_at": "2026-12-19T09:49:55+00:00",
+      "excerpt": "🔥 Today's Informative Youtube Video Out ✅ StockPro | WHAT DO PRICE & VOLUME REVEAL? [link]",
+      "has_media": false,
+      "version": "562e117e7cd30f8a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-19T11:04:27.997215+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138459,
+      "posted_at": "2026-12-19T09:49:45+00:00",
+      "excerpt": "🔥 Today's Informative Youtube Video Out ✅ StockPro | WHAT DO PRICE & VOLUME REVEAL? [link]",
+      "has_media": false,
+      "version": "562e117e7cd30f8a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-19T11:04:27.997215+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138458,
+      "posted_at": "2026-12-19T09:27:56+00:00",
+      "excerpt": "Register for Sunday's FREE LIVE Learning Session With Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) 🎓 [link] Topics- How to Identify Potential Breakout Stocks Using Simple Techniques 📈 How to Identify Institutional Footprints in Stocks 🕵️ Live QnA Regarding Master Trader Course 💬 Time: 1:00 PM -2:00 PM (Sunday) Date: 20th DEC 2026 📲 Register now to avoid missing out—Sunday’s class has limited seats ⏰ [link]",
+      "has_media": true,
+      "version": "aea04ced1f49d3a4",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-19T11:04:27.997215+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138454,
+      "posted_at": "2026-12-19T08:59:36+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-19T11:04:27.997215+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114039,
+      "posted_at": "2026-12-19T07:22:40+00:00",
+      "excerpt": "💫 Some of the Engineering Companies which enjoys Monopoly in their respective products 🔥 HAL = Defense player , Fighter jets manufacturing 🔥 BHEL = Heavy Electricals / power generation engineering , Nuclear turbines, boilers etc 🔥 Praj industries = Bio Energy, Ethanol Plant system , brewery set ups and specialized water/zero discharge equipments 🔥 Apl Apollo = Structural Steel tubes 🔥 Solar Industries = Industrial Explosives / defense munitions that shows up as Indian monoply/moat screens 🔥 Elgi Equipments = Air Compressor with global and domestic footing",
+      "has_media": false,
+      "version": "c2211d8ebdec737f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-19T11:04:27.997215+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114038,
+      "posted_at": "2026-12-19T06:59:23+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-19T11:04:27.997215+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114037,
+      "posted_at": "2026-12-19T06:33:22+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-19T11:04:27.997215+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114036,
+      "posted_at": "2026-12-19T06:24:03+00:00",
+      "excerpt": "#StockinNews I ELGI EQUIPMENTS US Arm Remits SAR 100,000 To Saudi Arm ELGI Equipments Arabia Company",
+      "has_media": false,
+      "version": "7c65b0fac5feb3f2",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-19T11:04:27.997215+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65851,
+      "posted_at": "2026-12-19T06:22:08+00:00",
+      "excerpt": "Governments can do anything to protect their kursi (power) 😐 ₹60,325 Cr 😳 💰 for UP’s KAMAL Yojana, almost equal to India’s expected STT collection of ~₹63,670 Cr this year. And still, investors & traders are paying Higher STT + High capital gains tax. 😐 Why not reduce these taxes 📉 and make the stock market more attractive for investors? Hard-earned taxpayers’ money should be used wisely, not just for election-time benefits. Up has around 3 crore demat accounts so the government should have to think about reducing tax 😁 😁",
+      "has_media": false,
+      "version": "618cde258107e9c9",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-19T11:04:27.997215+00:00"
+    },
     {
       "channel": "GHANSHYAMTECH",
       "message_id": 44904,
@@ -13820,7 +13941,18 @@
       "symbol_candidate": "IND",
       "stop_loss": 3787.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "KEI IND",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 3787.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-19T11:04:27.997215+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -13833,7 +13965,18 @@
       "symbol_candidate": "WAKEFIT",
       "stop_loss": 150.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "WAKEFIT INNOVATION",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 150.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-19T11:04:27.997215+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -13846,7 +13989,18 @@
       "symbol_candidate": "WAKEFIT",
       "stop_loss": 150.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "WAKEFIT INNOVATION",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 150.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-19T11:04:27.997215+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -13892,7 +14046,18 @@
       "symbol_candidate": "BALAJI",
       "stop_loss": 67.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "JAI BALAJI",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 67.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-19T11:04:27.997215+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -17965,7 +18130,18 @@
       "version": "1bc4cdefd6e4f12f",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-15T11:40:21.789728+00:00"
+      "observed_at": "2026-12-15T11:40:21.789728+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-19T11:04:27.997215+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -17987,7 +18163,18 @@
       "version": "6f87669ae87042f4",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-15T11:40:21.789728+00:00"
+      "observed_at": "2026-12-15T11:40:21.789728+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "LT food",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-19T11:04:27.997215+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -18009,7 +18196,18 @@
       "version": "c2552224e2a1f16d",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-15T11:40:21.789728+00:00"
+      "observed_at": "2026-12-15T11:40:21.789728+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "OYO",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-19T11:04:27.997215+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -18053,7 +18251,18 @@
       "version": "1773c5a148a1ef37",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-15T11:40:21.789728+00:00"
+      "observed_at": "2026-12-15T11:40:21.789728+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Mvgjl",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-19T11:04:27.997215+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -30945,162 +31154,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-08T06:49:58.505565+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113645,
-      "posted_at": "2026-12-08T06:05:07+00:00",
-      "excerpt": "hdfclife blasted",
-      "has_media": false,
-      "version": "d7986523f39019a8",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T06:49:58.505565+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65432,
-      "posted_at": "2026-12-08T05:59:14+00:00",
-      "excerpt": "Quick heal 13% again blast Today 😂",
-      "has_media": false,
-      "version": "37f103e7bcec561a",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T06:49:58.505565+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137898,
-      "posted_at": "2026-12-08T05:54:46+00:00",
-      "excerpt": "POSITIONAL TRADE COHANCE Looks Good ABOVE 520 SL 450 Targets 535-550-575-600 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
-      "has_media": false,
-      "version": "a7b2695d8fa7ba9b",
-      "category": "watch",
-      "symbol_candidate": "COHANCE",
-      "stop_loss": 450.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-08T06:49:58.505565+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "COHANCE",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 450.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-08T08:18:18.150435+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155684,
-      "posted_at": "2026-12-08T05:52:21+00:00",
-      "excerpt": "Now SOLAR IND 20000CE CMP 730-740 Support 670 For 850++ Option Buying Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "70c94c78a63bec26",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T14:23:22.344633+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "SOLAR IND",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-08T19:03:13.401934+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155684,
-      "posted_at": "2026-12-08T05:52:21+00:00",
-      "excerpt": "Now SOLAR IND 20000CE CMP 730-740 Support 670 For 850++ Option Buying",
-      "has_media": false,
-      "version": "9cbf28b5eaf05d58",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T06:49:58.505565+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65431,
-      "posted_at": "2026-12-08T05:51:16+00:00",
-      "excerpt": "ROLEX RINGS technical setup is good let's see 👀",
-      "has_media": false,
-      "version": "be205468fe5e005d",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T06:49:58.505565+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44764,
-      "posted_at": "2026-12-08T05:51:03+00:00",
-      "excerpt": "📊 GUJARAT VICTORY FORGINGS IPO 📅 08 DECEMBER 2026 🚀 IPO SUBSCRIPTION: 77% Gujarat Victory Forgings IPO को दूसरे दिन 10:30 AM तक कुल 77% Subscription मिला. 🔹 CATEGORY-WISE SUBSCRIPTION • NII: 1.18 Times • QIB: 72% • Retail: 63% 🔹 IPO DETAILS • Issue Size: ₹281.20 Cr • Price Band: ₹142 – ₹152 • Total Shares Offered: 1.85 Cr • Fresh Issue: 65 Lakh Shares • Offer For Sale: 1.20 Cr Shares 🔹 IPO TIMELINE • Issue Opening: 07 December 2026 • Closing Date: 09 December 2026 • Proposed Listing: BSE and NSE 🔹 ANCHOR BOOK Company ने 4 December को Anchor Investors से ₹84.36 Cr जुटाए. 6 Investors को कुल 55.5 Lakh Shares Allot किए गए. 🔹 FUND UTILISATION • ₹32.90 Cr – Vadodara Unit III में Copper Cathode Man",
-      "has_media": false,
-      "version": "f2d8c89c167d68e1",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T06:49:58.505565+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65430,
-      "posted_at": "2026-12-08T05:47:56+00:00",
-      "excerpt": "Indo borax technical setup is good CMP 405 Keep eyes 👀",
-      "has_media": false,
-      "version": "0a84b6bbd4f6de24",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T06:49:58.505565+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155682,
-      "posted_at": "2026-12-08T05:46:16+00:00",
-      "excerpt": "Equity Pick HEGAM CMP 373 Support 360 For 400+ Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "1ce7077c9945c113",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T14:23:22.344633+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "HEGAM",
-        "entry_as_posted": 373.0,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-08T19:03:13.401934+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155682,
-      "posted_at": "2026-12-08T05:46:16+00:00",
-      "excerpt": "Equity Pick HEGAM CMP 373 Support 360 For 400+",
-      "has_media": false,
-      "version": "5268e89af152ed5c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T06:49:58.505565+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44763,
-      "posted_at": "2026-12-08T05:36:49+00:00",
-      "excerpt": "🚀 TRAVELSTACK TECH IPO UPDATE 📅 08 DECEMBER 2026 🔹 IPO SUBSCRIPTION: 28% Travelstack Tech IPO को अंतिम दिन 10:40 AM तक कुल 28% Subscription मिला. 🔹 CATEGORY-WISE SUBSCRIPTION • QIB: 39% • Retail: 30% 🔹 IPO DETAILS • Issue Size: ₹662.65 Cr • Price Band: ₹166 – ₹175 • Fresh Issue: ₹200 Cr • Offer For Sale: ₹462.65 Cr • Total Shares Offered: 2.64 Cr OFS Shares 🔹 FUND UTILISATION • ₹108 Cr – Long-term Working Capital Requirements • ₹36 Cr – Debt Repayment • Remaining Amount – General Corporate Purposes 🔹 ANCHOR INVESTOR UPDATE Company ने 3 December को Anchor Book के जरिए ₹298.19 Cr जुटाए. • Shares Allotted: 1.70 Cr • Allotment Price: ₹175 • HDFC Mutual Fund: ₹75 Cr • Aditya Birla Sun Life AMC: ₹",
-      "has_media": false,
-      "version": "c350b59c91617973",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T05:45:38.347495+00:00"
     }
   ]
 }
