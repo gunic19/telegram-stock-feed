@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T13:12:53.633097+00:00",
+  "updated_at": "2026-12-20T17:51:05.231923+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-19T19:27:01.961071+00:00",
@@ -9802,10 +9802,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138485,
+      "newest_id": 138488,
       "gap_detected": false,
-      "checked_at": "2026-12-20T13:12:53.633097+00:00",
-      "last_success": "2026-12-20T13:12:53.633097+00:00"
+      "checked_at": "2026-12-20T17:51:05.231923+00:00",
+      "last_success": "2026-12-20T17:51:05.231923+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9813,8 +9813,8 @@
       "pages": 1,
       "newest_id": 18618,
       "gap_detected": false,
-      "checked_at": "2026-12-20T13:12:53.633097+00:00",
-      "last_success": "2026-12-20T13:12:53.633097+00:00"
+      "checked_at": "2026-12-20T17:51:05.231923+00:00",
+      "last_success": "2026-12-20T17:51:05.231923+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9822,17 +9822,17 @@
       "pages": 1,
       "newest_id": 44905,
       "gap_detected": false,
-      "checked_at": "2026-12-20T13:12:53.633097+00:00",
-      "last_success": "2026-12-20T13:12:53.633097+00:00"
+      "checked_at": "2026-12-20T17:51:05.231923+00:00",
+      "last_success": "2026-12-20T17:51:05.231923+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 114050,
+      "newest_id": 114053,
       "gap_detected": false,
-      "checked_at": "2026-12-20T13:12:53.633097+00:00",
-      "last_success": "2026-12-20T13:12:53.633097+00:00"
+      "checked_at": "2026-12-20T17:51:05.231923+00:00",
+      "last_success": "2026-12-20T17:51:05.231923+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9840,17 +9840,17 @@
       "pages": 1,
       "newest_id": 155930,
       "gap_detected": false,
-      "checked_at": "2026-12-20T13:12:53.633097+00:00",
-      "last_success": "2026-12-20T13:12:53.633097+00:00"
+      "checked_at": "2026-12-20T17:51:05.231923+00:00",
+      "last_success": "2026-12-20T17:51:05.231923+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65855,
+      "newest_id": 65856,
       "gap_detected": false,
-      "checked_at": "2026-12-20T13:12:53.633097+00:00",
-      "last_success": "2026-12-20T13:12:53.633097+00:00"
+      "checked_at": "2026-12-20T17:51:05.231923+00:00",
+      "last_success": "2026-12-20T17:51:05.231923+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9858,8 +9858,8 @@
       "pages": 1,
       "newest_id": 13995,
       "gap_detected": false,
-      "checked_at": "2026-12-20T13:12:53.633097+00:00",
-      "last_success": "2026-12-20T13:12:53.633097+00:00"
+      "checked_at": "2026-12-20T17:51:05.231923+00:00",
+      "last_success": "2026-12-20T17:51:05.231923+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9867,22 +9867,55 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-20T13:12:53.633097+00:00",
+      "checked_at": "2026-12-20T17:51:05.231923+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-20",
-    "requests_today": 3,
+    "requests_today": 4,
     "cooldown_until": null,
-    "last_success": "2026-12-20T13:12:53.633097+00:00",
-    "last_attempt": "2026-12-20T13:12:53.633097+00:00",
+    "last_success": "2026-12-20T17:51:05.231923+00:00",
+    "last_attempt": "2026-12-20T17:51:05.231923+00:00",
     "last_error": null,
-    "pending": 105,
+    "pending": 97,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 114053,
+      "posted_at": "2026-12-20T16:41:39+00:00",
+      "excerpt": "BREAKING: Israel has carried out a targeted assassination inside Iran, killing a senior Iranian satellite scientist and his driver in a large-scale car bombing near Tehran, per Tasnim and initial reports. The killed scientist was Dr. Hossein Shahrabi Farahani, director of Iran's national satellite program. Israel's assessment is that Iran's space program is a cover for ICBM testing. Iran has vowed revenge and struck back either covertly or through direct military action after past assassinations of its scientists.",
+      "has_media": false,
+      "version": "ca527a11a08c8260",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-20T17:51:05.231923+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114052,
+      "posted_at": "2026-12-20T16:34:36+00:00",
+      "excerpt": "Riots spread in Bangladesh.... textile stocks in Focus tomorrow",
+      "has_media": false,
+      "version": "ed50d31ab19ce6b3",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-20T17:51:05.231923+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65856,
+      "posted_at": "2026-12-20T15:23:23+00:00",
+      "excerpt": "🚨 INDIAN BANKING SYSTEM FACES LIQUIDITY CRUNCH • Advance tax payments have pulled significant money out of banks. • Bank liquidity deficit has hit a 21-month high. • Overnight call rate rose to 6.08%, above RBI’s 6% repo rate. • RBI injected around ₹2 lakh…",
+      "has_media": false,
+      "version": "39ca5124b2f98901",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-20T17:51:05.231923+00:00"
+    },
     {
       "channel": "STOCKGAINERSS",
       "message_id": 155930,
@@ -15315,7 +15348,18 @@
       "version": "d91947f2fff83067",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-16T16:07:58.313044+00:00"
+      "observed_at": "2026-12-16T16:07:58.313044+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T17:51:05.231923+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -15524,7 +15568,18 @@
       "version": "fcd37e2873852468",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-16T16:07:58.313044+00:00"
+      "observed_at": "2026-12-16T16:07:58.313044+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "Swiggy",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 190.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T17:51:05.231923+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -15689,7 +15744,18 @@
       "version": "d5da4f88aafe9cbf",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-16T16:07:58.313044+00:00"
+      "observed_at": "2026-12-16T16:07:58.313044+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "AJAX Engineering Ltd",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T17:51:05.231923+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -15755,7 +15821,18 @@
       "version": "39072fe42f0721a7",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-16T16:07:58.313044+00:00"
+      "observed_at": "2026-12-16T16:07:58.313044+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "sensex",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T17:51:05.231923+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -15766,7 +15843,18 @@
       "version": "39072fe42f0721a7",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-16T16:07:58.313044+00:00"
+      "observed_at": "2026-12-16T16:07:58.313044+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "sensex",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T17:51:05.231923+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -15777,7 +15865,18 @@
       "version": "39072fe42f0721a7",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-16T16:07:58.313044+00:00"
+      "observed_at": "2026-12-16T16:07:58.313044+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "sensex",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T17:51:05.231923+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -17521,7 +17620,18 @@
       "version": "23e83320bcd53c45",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
+      "observed_at": "2026-12-16T05:16:10.105112+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "Pace Digitek Ltd",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T17:51:05.231923+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -17532,7 +17642,18 @@
       "version": "efd1b34c5cd380c0",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
+      "observed_at": "2026-12-16T05:16:10.105112+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T17:51:05.231923+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -31526,61 +31647,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-08T08:18:18.150435+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155688,
-      "posted_at": "2026-12-08T06:55:27+00:00",
-      "excerpt": "Again OPTION BUYING VIEW SYRMA TECH 1700CE CMP 58 Support 45 For 70-85 Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "e22e7e91f42b9b2f",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T14:23:22.344633+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "SYRMA TECH",
-        "entry_as_posted": 58.0,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-08T19:03:13.401934+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155688,
-      "posted_at": "2026-12-08T06:55:27+00:00",
-      "excerpt": "Again OPTION BUYING VIEW SYRMA TECH 1700CE CMP 58 Support 45 For 70-85",
-      "has_media": false,
-      "version": "a15794af390984aa",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T08:18:18.150435+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155687,
-      "posted_at": "2026-12-08T06:49:52+00:00",
-      "excerpt": "DIACAB DIAMOND POWER SOLID BREAKOUT LOADING",
-      "has_media": true,
-      "version": "bd9410de66ae9a6b",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T08:18:18.150435+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "DIACAB",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-08T11:46:36.108041+00:00"
-      }
     }
   ]
 }
