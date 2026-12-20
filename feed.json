@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T07:03:04.663194+00:00",
+  "updated_at": "2026-12-20T13:12:53.633097+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-19T19:27:01.961071+00:00",
@@ -9802,10 +9802,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138473,
+      "newest_id": 138485,
       "gap_detected": false,
-      "checked_at": "2026-12-20T07:03:04.663194+00:00",
-      "last_success": "2026-12-20T07:03:04.663194+00:00"
+      "checked_at": "2026-12-20T13:12:53.633097+00:00",
+      "last_success": "2026-12-20T13:12:53.633097+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9813,8 +9813,8 @@
       "pages": 1,
       "newest_id": 18618,
       "gap_detected": false,
-      "checked_at": "2026-12-20T07:03:04.663194+00:00",
-      "last_success": "2026-12-20T07:03:04.663194+00:00"
+      "checked_at": "2026-12-20T13:12:53.633097+00:00",
+      "last_success": "2026-12-20T13:12:53.633097+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9822,26 +9822,26 @@
       "pages": 1,
       "newest_id": 44905,
       "gap_detected": false,
-      "checked_at": "2026-12-20T07:03:04.663194+00:00",
-      "last_success": "2026-12-20T07:03:04.663194+00:00"
+      "checked_at": "2026-12-20T13:12:53.633097+00:00",
+      "last_success": "2026-12-20T13:12:53.633097+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 114044,
+      "newest_id": 114050,
       "gap_detected": false,
-      "checked_at": "2026-12-20T07:03:04.663194+00:00",
-      "last_success": "2026-12-20T07:03:04.663194+00:00"
+      "checked_at": "2026-12-20T13:12:53.633097+00:00",
+      "last_success": "2026-12-20T13:12:53.633097+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155929,
+      "newest_id": 155930,
       "gap_detected": false,
-      "checked_at": "2026-12-20T07:03:04.663194+00:00",
-      "last_success": "2026-12-20T07:03:04.663194+00:00"
+      "checked_at": "2026-12-20T13:12:53.633097+00:00",
+      "last_success": "2026-12-20T13:12:53.633097+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9849,8 +9849,8 @@
       "pages": 1,
       "newest_id": 65855,
       "gap_detected": false,
-      "checked_at": "2026-12-20T07:03:04.663194+00:00",
-      "last_success": "2026-12-20T07:03:04.663194+00:00"
+      "checked_at": "2026-12-20T13:12:53.633097+00:00",
+      "last_success": "2026-12-20T13:12:53.633097+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9858,8 +9858,8 @@
       "pages": 1,
       "newest_id": 13995,
       "gap_detected": false,
-      "checked_at": "2026-12-20T07:03:04.663194+00:00",
-      "last_success": "2026-12-20T07:03:04.663194+00:00"
+      "checked_at": "2026-12-20T13:12:53.633097+00:00",
+      "last_success": "2026-12-20T13:12:53.633097+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9867,22 +9867,99 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-20T07:03:04.663194+00:00",
+      "checked_at": "2026-12-20T13:12:53.633097+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-20",
-    "requests_today": 2,
+    "requests_today": 3,
     "cooldown_until": null,
-    "last_success": "2026-12-20T07:03:04.663194+00:00",
-    "last_attempt": "2026-12-20T07:03:04.663194+00:00",
+    "last_success": "2026-12-20T13:12:53.633097+00:00",
+    "last_attempt": "2026-12-20T13:12:53.633097+00:00",
     "last_error": null,
-    "pending": 113,
+    "pending": 105,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155930,
+      "posted_at": "2026-12-20T11:57:25+00:00",
+      "excerpt": "GET YOUR PRIME GROUP ACCSS PING @SG005 ✔️",
+      "has_media": false,
+      "version": "797c0a1ff2b4168f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-20T13:12:53.633097+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114049,
+      "posted_at": "2026-12-20T09:35:56+00:00",
+      "excerpt": "🚨 BIG BREAKING 🇮🇳 : India Achieves Major Breakthrough in Indigenous Jet Engine Technology as MIDHANI Successfully Manufactures Critical Nickel-Based Superalloys",
+      "has_media": false,
+      "version": "c638056aa22e104a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-20T13:12:53.633097+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114048,
+      "posted_at": "2026-12-20T09:33:19+00:00",
+      "excerpt": "No confirmed news ☝️",
+      "has_media": false,
+      "version": "9148730b29ad0464",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-20T13:12:53.633097+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114047,
+      "posted_at": "2026-12-20T09:33:11+00:00",
+      "excerpt": "BIGG BREAKING: DAWOOD IBRAHIM REPORTEDLY KILLED BY UNKNOWN GUNMEN IN PAKISTAN 🇵🇰 Heavy gunfire reportedly erupted targeting Dawood Ibrahim's car on Shahrah-e-Firdousi in Karachi's Clifton area! According to claims, Dawood got out of the car and tried to flee, but two unidentified gunmen chased him and shot him four times. His driver was reportedly killed on the spot, while Dawood allegedly died at the hospital. Dawood Ibrahim, accused in the 1993 Mumbai Bomb Blasts, has been one of India's most wanted fugitives for decades. However, the entire incident and Dawood Ibrahim's reported death remain officially unconfirmed.",
+      "has_media": false,
+      "version": "e52c8a4a2bcd2704",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-20T13:12:53.633097+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138481,
+      "posted_at": "2026-12-20T09:23:24+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-20T13:12:53.633097+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114046,
+      "posted_at": "2026-12-20T07:55:32+00:00",
+      "excerpt": "energy storage next big theme ...",
+      "has_media": false,
+      "version": "27e58d58108f043e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-20T13:12:53.633097+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114045,
+      "posted_at": "2026-12-20T07:51:48+00:00",
+      "excerpt": "Across X you will now find people, Analysts, telegram account runners discussing and sharing details for ENERGY STORAGE as the next Big theme 🙏 📈 ☺️",
+      "has_media": false,
+      "version": "27282ebf4be9c2cd",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-20T13:12:53.633097+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65855,
@@ -17092,7 +17169,18 @@
       "version": "69f6139ef9ce34fe",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
+      "observed_at": "2026-12-16T05:16:10.105112+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "HDFC Bank",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T13:12:53.633097+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -17103,7 +17191,18 @@
       "version": "5138036f9208cd5d",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
+      "observed_at": "2026-12-16T05:16:10.105112+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T13:12:53.633097+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -17125,7 +17224,18 @@
       "version": "80954731bbe519a3",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
+      "observed_at": "2026-12-16T05:16:10.105112+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "HDFC Bank",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T13:12:53.633097+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -17169,7 +17279,18 @@
       "version": "45c1d9e622b6faa8",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
+      "observed_at": "2026-12-16T05:16:10.105112+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T13:12:53.633097+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -17257,7 +17378,18 @@
       "version": "5fd5296f462528b2",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
+      "observed_at": "2026-12-16T05:16:10.105112+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T13:12:53.633097+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -17290,7 +17422,18 @@
       "version": "c00b891e627d3200",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
+      "observed_at": "2026-12-16T05:16:10.105112+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Nifty",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T13:12:53.633097+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -17301,7 +17444,18 @@
       "version": "0c99c3fca77d55e6",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
+      "observed_at": "2026-12-16T05:16:10.105112+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "Saatvik Green Energy Ltd",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T13:12:53.633097+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -17345,7 +17499,18 @@
       "version": "e36ba039fd494a20",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
+      "observed_at": "2026-12-16T05:16:10.105112+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-20T13:12:53.633097+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -31415,149 +31580,6 @@
         "stop_loss": null,
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-12-08T11:46:36.108041+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155686,
-      "posted_at": "2026-12-08T06:49:19+00:00",
-      "excerpt": "MOMENTUM SWING TRADE Breakout Stock DIACAB CMP 392 Support 367 For 450-500+ Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "7949212fed0408fd",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T14:23:22.344633+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "DIACAB",
-        "entry_as_posted": 392.0,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-08T19:03:13.401934+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155686,
-      "posted_at": "2026-12-08T06:49:19+00:00",
-      "excerpt": "MOMENTUM SWING TRADE Breakout Stock DIACAB CMP 392 Support 367 For 450-500+",
-      "has_media": false,
-      "version": "27872837445fe528",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-08T08:18:18.150435+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "DIACAB",
-        "entry_as_posted": 392.0,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-08T11:46:36.108041+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155685,
-      "posted_at": "2026-12-08T06:48:47+00:00",
-      "excerpt": "Momentum Swing Trade",
-      "has_media": false,
-      "version": "bfad11986ce3b90f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T06:49:58.505565+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137906,
-      "posted_at": "2026-12-08T06:43:01+00:00",
-      "excerpt": "LTM LIMITED ✅ 𝟐𝟏/𝟏𝟎/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟒𝟒𝟐𝟎 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟒𝟓𝟖𝟕.𝟑 aligning with the technical study discussed 📊 A classic example of how technical levels and price action can provide insights for learning purposes only 🎥 Watch the full analysis: [link] 📌 This is not investment advice. Please consult a SEBI-registered advisor before making decisions",
-      "has_media": false,
-      "version": "1771e07a5dae66e3",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-08T06:49:58.505565+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "LTM LIMITED",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-08T09:42:16.554145+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137905,
-      "posted_at": "2026-12-08T06:42:21+00:00",
-      "excerpt": "BLS POLYMERS LIMITED ✅ 𝟏𝟕/𝟏𝟏/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟐𝟕𝟗 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟑𝟏𝟕 aligning with the technical study discussed 📊 A classic example of how technical levels and price action can provide insights for learning purposes only 🎥 Watch the full analysis: [link] 📌 This is not investment advice. Please consult a SEBI-registered advisor before making decisions",
-      "has_media": false,
-      "version": "25310210fe95042a",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-08T06:49:58.505565+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "BLS POLYMERS LIMITED",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-08T09:42:16.554145+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137904,
-      "posted_at": "2026-12-08T06:41:52+00:00",
-      "excerpt": "SANSERA ENGINEERING LIMITED ✅ 𝟎𝟒/𝟏𝟏/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟒𝟒𝟕𝟐 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟓𝟐𝟖𝟔.𝟓 aligning with the technical study discussed 📊 A classic example of how technical levels and price action can provide insights for learning purposes only 🎥 Watch the full analysis: [link] 📌 This is not investment advice. Please consult a SEBI-registered advisor before making decisions",
-      "has_media": false,
-      "version": "ed6c8b7e0e71fd48",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-08T06:49:58.505565+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "SANSERA ENGINEERING LIMITED",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-08T09:42:16.554145+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137903,
-      "posted_at": "2026-12-08T06:41:27+00:00",
-      "excerpt": "SRF LIMITED ✅ 𝟎𝟐/𝟏𝟐/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟐𝟔𝟐𝟔 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟐𝟕𝟕𝟖 aligning with the technical study discussed 📊 A classic example of how technical levels and price action can provide insights for learning purposes only 🎥 Watch the full analysis: [link] 📌 This is not investment advice. Please consult a SEBI-registered advisor before making decisions",
-      "has_media": false,
-      "version": "011c88574a7bf0d5",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-08T06:49:58.505565+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "SRF LIMITED",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-08T10:44:20.861575+00:00"
       }
     }
   ]
