@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T14:57:24.510039+00:00",
+  "updated_at": "2026-12-21T22:31:47.701323+00:00",
   "catalog": {
     "state": "ok",
-    "fetched_at": "2026-12-20T20:55:16.305024+00:00",
+    "fetched_at": "2026-12-21T22:31:47.701323+00:00",
     "source": "NSE EQUITY_L.csv EQ series",
     "stocks": [
       {
@@ -129,6 +129,10 @@
       {
         "sym": "ABLBL",
         "name": "Aditya Birla Lifestyle Brands Limited"
+      },
+      {
+        "sym": "ABMINTLLTD",
+        "name": "ABM International Limited"
       },
       {
         "sym": "ABMKNO",
@@ -281,10 +285,6 @@
       {
         "sym": "AEROFLEX",
         "name": "Aeroflex Industries Limited"
-      },
-      {
-        "sym": "AERONEU",
-        "name": "Aeroflex Neu Limited"
       },
       {
         "sym": "AEROPLANE",
@@ -515,6 +515,10 @@
         "name": "Ambuja Cements Limited"
       },
       {
+        "sym": "AMDIND",
+        "name": "AMD Industries Limited"
+      },
+      {
         "sym": "AMJLAND",
         "name": "Amj Land Holdings Limited"
       },
@@ -553,6 +557,10 @@
       {
         "sym": "ANIKINDS",
         "name": "Anik Industries Limited"
+      },
+      {
+        "sym": "ANMOL",
+        "name": "Anmol India Limited"
       },
       {
         "sym": "ANNAPURNA",
@@ -1727,6 +1735,10 @@
         "name": "Concord Enviro Systems Limited"
       },
       {
+        "sym": "CFEL",
+        "name": "Confidence Futuristic Energetech Limited"
+      },
+      {
         "sym": "CGCL",
         "name": "Capri Global Capital Limited"
       },
@@ -2149,6 +2161,10 @@
       {
         "sym": "DEEDEV",
         "name": "DEE Development Engineers Limited"
+      },
+      {
+        "sym": "DEEP",
+        "name": "Deep Polymers Limited"
       },
       {
         "sym": "DEEPA",
@@ -3247,6 +3263,10 @@
         "name": "GPT Infraprojects Limited"
       },
       {
+        "sym": "GRADIENTE",
+        "name": "Gradiente Infotainment Limited"
+      },
+      {
         "sym": "GRANDOAK",
         "name": "Grand Oak Canyons Distillery Limited"
       },
@@ -3265,6 +3285,10 @@
       {
         "sym": "GRAUWEIL",
         "name": "Grauer & Weil India Limited"
+      },
+      {
+        "sym": "GRAVISSHO",
+        "name": "Graviss Hospitality Limited"
       },
       {
         "sym": "GRAVITA",
@@ -4875,6 +4899,10 @@
         "name": "Ksolves India Limited"
       },
       {
+        "sym": "KSR",
+        "name": "KSR Footwear Limited"
+      },
+      {
         "sym": "KTKBANK",
         "name": "The Karnataka Bank Limited"
       },
@@ -4889,6 +4917,10 @@
       {
         "sym": "KWIL",
         "name": "Kwality Wall's (India) Limited"
+      },
+      {
+        "sym": "LADDERUP",
+        "name": "Ladderup Finance Limited"
       },
       {
         "sym": "LAGNAM",
@@ -5367,6 +5399,10 @@
         "name": "Master Trust Limited"
       },
       {
+        "sym": "MATANGI",
+        "name": "Matangi Rubber Limited"
+      },
+      {
         "sym": "MATRIMONY",
         "name": "Matrimony.Com Limited"
       },
@@ -5433,6 +5469,10 @@
       {
         "sym": "MEDIASSIST",
         "name": "Medi Assist Healthcare Services Limited"
+      },
+      {
+        "sym": "MEDICAMEQ",
+        "name": "Medicamen Biotech Limited"
       },
       {
         "sym": "MEDICAPQ",
@@ -5741,6 +5781,10 @@
       {
         "sym": "MUKESHB",
         "name": "Mukesh Babu Financial Services Limited"
+      },
+      {
+        "sym": "MUKKA",
+        "name": "Mukka Proteins Limited"
       },
       {
         "sym": "MUKTAARTS",
@@ -6471,10 +6515,6 @@
         "name": "Peninsula Land Limited"
       },
       {
-        "sym": "PERMAGN",
-        "name": "Permanent Magnets Limited"
-      },
-      {
         "sym": "PERNIASPOP",
         "name": "Purple Style Labs Limited"
       },
@@ -6893,6 +6933,10 @@
       {
         "sym": "RADAAN",
         "name": "Radaan Mediaworks India Limited"
+      },
+      {
+        "sym": "RADHIKAJWE",
+        "name": "Radhika Jeweltech Limited"
       },
       {
         "sym": "RADIANTCMS",
@@ -7743,6 +7787,10 @@
         "name": "Shri Bajrang Alliance Limited"
       },
       {
+        "sym": "SHEKHAWATI",
+        "name": "Shekhawati Industries Limited"
+      },
+      {
         "sym": "SHEMAROO",
         "name": "Shemaroo Entertainment Limited"
       },
@@ -7913,6 +7961,10 @@
       {
         "sym": "SIKA",
         "name": "Sika Interplant Systems Limited"
+      },
+      {
+        "sym": "SIKKO",
+        "name": "Sikko Industries Limited"
       },
       {
         "sym": "SIL",
@@ -8319,10 +8371,6 @@
         "name": "Sumedha Fiscal Services Limited"
       },
       {
-        "sym": "SUMEETINDS",
-        "name": "Sumeet Industries Limited"
-      },
-      {
         "sym": "SUMICHEM",
         "name": "Sumitomo Chemical India Limited"
       },
@@ -8697,10 +8745,6 @@
       {
         "sym": "TECHNVISN",
         "name": "TechNVision Ventures Limited"
-      },
-      {
-        "sym": "TECILCHEM",
-        "name": "TECIL Chemicals and Hydro Power Limited"
       },
       {
         "sym": "TEGA",
@@ -9395,10 +9439,6 @@
         "name": "Vinny Overseas Limited"
       },
       {
-        "sym": "VINYLINDIA",
-        "name": "Vinyl Chemicals (India) Limited"
-      },
-      {
         "sym": "VIPCLOTHNG",
         "name": "VIP Clothing Limited"
       },
@@ -9802,10 +9842,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138520,
+      "newest_id": 138522,
       "gap_detected": false,
-      "checked_at": "2026-12-21T14:57:24.510039+00:00",
-      "last_success": "2026-12-21T14:57:24.510039+00:00"
+      "checked_at": "2026-12-21T22:31:47.701323+00:00",
+      "last_success": "2026-12-21T22:31:47.701323+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9813,8 +9853,8 @@
       "pages": 1,
       "newest_id": 18621,
       "gap_detected": false,
-      "checked_at": "2026-12-21T14:57:24.510039+00:00",
-      "last_success": "2026-12-21T14:57:24.510039+00:00"
+      "checked_at": "2026-12-21T22:31:47.701323+00:00",
+      "last_success": "2026-12-21T22:31:47.701323+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9822,8 +9862,8 @@
       "pages": 1,
       "newest_id": 44932,
       "gap_detected": false,
-      "checked_at": "2026-12-21T14:57:24.510039+00:00",
-      "last_success": "2026-12-21T14:57:24.510039+00:00"
+      "checked_at": "2026-12-21T22:31:47.701323+00:00",
+      "last_success": "2026-12-21T22:31:47.701323+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9831,35 +9871,35 @@
       "pages": 1,
       "newest_id": 114074,
       "gap_detected": false,
-      "checked_at": "2026-12-21T14:57:24.510039+00:00",
-      "last_success": "2026-12-21T14:57:24.510039+00:00"
+      "checked_at": "2026-12-21T22:31:47.701323+00:00",
+      "last_success": "2026-12-21T22:31:47.701323+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 155961,
+      "newest_id": 155962,
       "gap_detected": false,
-      "checked_at": "2026-12-21T14:57:24.510039+00:00",
-      "last_success": "2026-12-21T14:57:24.510039+00:00"
+      "checked_at": "2026-12-21T22:31:47.701323+00:00",
+      "last_success": "2026-12-21T22:31:47.701323+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65891,
+      "newest_id": 65895,
       "gap_detected": false,
-      "checked_at": "2026-12-21T14:57:24.510039+00:00",
-      "last_success": "2026-12-21T14:57:24.510039+00:00"
+      "checked_at": "2026-12-21T22:31:47.701323+00:00",
+      "last_success": "2026-12-21T22:31:47.701323+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 14013,
+      "newest_id": 14014,
       "gap_detected": false,
-      "checked_at": "2026-12-21T14:57:24.510039+00:00",
-      "last_success": "2026-12-21T14:57:24.510039+00:00"
+      "checked_at": "2026-12-21T22:31:47.701323+00:00",
+      "last_success": "2026-12-21T22:31:47.701323+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9867,22 +9907,99 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-21T14:57:24.510039+00:00",
+      "checked_at": "2026-12-21T22:31:47.701323+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-21",
-    "requests_today": 3,
-    "cooldown_until": "2026-12-21T15:57:24.510039+00:00",
-    "last_success": "2026-12-21T05:59:03.277270+00:00",
-    "last_attempt": "2026-12-21T14:57:24.510039+00:00",
-    "last_error": "HTTP 503",
-    "pending": 113,
-    "status": "error",
-    "message": "Gemini HTTP 503; check API/model access. Rules remain available."
+    "requests_today": 4,
+    "cooldown_until": null,
+    "last_success": "2026-12-21T22:31:47.701323+00:00",
+    "last_attempt": "2026-12-21T22:31:47.701323+00:00",
+    "last_error": null,
+    "pending": 107,
+    "status": "ok",
+    "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65895,
+      "posted_at": "2026-12-21T19:13:31+00:00",
+      "excerpt": "Nifty PSU Bank Index crashed more than 4% amid the delay in raising the FDI limit, putting pressure on Bank Nifty as well. 👀",
+      "has_media": false,
+      "version": "01dfe21b0e2212f7",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-21T22:31:47.701323+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 14014,
+      "posted_at": "2026-12-21T16:34:04+00:00",
+      "excerpt": "Kya Ek Risk Management Par Video banai jaye ❓ 🤩",
+      "has_media": false,
+      "version": "f6ccd1a5bbd528d9",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-21T22:31:47.701323+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65894,
+      "posted_at": "2026-12-21T16:28:15+00:00",
+      "excerpt": "FIIs Net Sell ₹9,429.67 Cr While DIIs Net Buy ₹7,654.64 Cr",
+      "has_media": true,
+      "version": "5124b3d92fccb8d3",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-21T22:31:47.701323+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 155962,
+      "posted_at": "2026-12-21T16:09:14+00:00",
+      "excerpt": "Stock Gainers (SEBI REGISTERED) ⭐️ Live Analysis of 21th DEC 1. OPTION ANALYSIS ADANIGREEN 1100PE 27 TO 31 🔥 ACUTASS 4300CE 175 TO made high 186 🔥 ACUTAAS CHEMICAL 4300CE 180 TO 157 ➖ 2.STOCK FUTURE & EQUITY CASH ANALYSIS DATA PATTERN 5200 TO 5270 🔥 SMT 558 TO made high 593 🔥 APL LTD 1180 TO made high 1188 🔥 WARRE ENGINEERING 2020 TO made low 1995 🔥 RATANVEER ENGINEERING 513 TO 514.55 Note: Those who are tracking our Live Analysis please read our disclaimer Focus On the Right Analysis FOR PRIME  MEMBERSHIP PING @SG005 ✔️",
+      "has_media": false,
+      "version": "b63b0f585645b4ac",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-21T22:31:47.701323+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65893,
+      "posted_at": "2026-12-21T16:02:39+00:00",
+      "excerpt": "NIFTY Defence has given breakout 👀 If it sustains then strong move possible in defence stocks till budget 😊",
+      "has_media": true,
+      "version": "5db67a6c54d27fa3",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-21T22:31:47.701323+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65892,
+      "posted_at": "2026-12-21T15:56:51+00:00",
+      "excerpt": "Iran is shutting down its entire government on Tuesday as blackouts spread and the U.S. blockade squeezes the country. This is why No fresh war possible between IRAN & Israel",
+      "has_media": false,
+      "version": "aabdf7dcb5910c70",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-21T22:31:47.701323+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138521,
+      "posted_at": "2026-12-21T15:53:00+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-21T22:31:47.701323+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 138519,
@@ -10081,7 +10198,18 @@
       "symbol_candidate": "LODHA",
       "stop_loss": 1245.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-21T14:57:24.510039+00:00"
+      "observed_at": "2026-12-21T14:57:24.510039+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "LODHA",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 1245.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T22:31:47.701323+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10204,7 +10332,18 @@
       "symbol_candidate": "DEFENCE",
       "stop_loss": 1450.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-21T14:57:24.510039+00:00"
+      "observed_at": "2026-12-21T14:57:24.510039+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "PARAS DEFENCE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 1450.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T22:31:47.701323+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -14904,7 +15043,18 @@
       "version": "857e0a75b8d1e86a",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "NSE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T22:31:47.701323+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -14915,7 +15065,18 @@
       "version": "2c70e12dd64dcb25",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Zydus life",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T22:31:47.701323+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -14948,7 +15109,18 @@
       "version": "46d23c41ed763f5f",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "BLS INTERNATIONAL SERVICES LTD",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T22:31:47.701323+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -14959,7 +15131,18 @@
       "version": "ec95864f239aefa6",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "GE VERNOVA T&D INDIA LIMITED",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T22:31:47.701323+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -14970,7 +15153,18 @@
       "version": "1cb7b8f4ece66630",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "ARMEE INFOTECH LTD",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T22:31:47.701323+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -14981,7 +15175,18 @@
       "version": "a9871052d5dd032c",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "ABB INDIA LIMITED",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T22:31:47.701323+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -31362,96 +31567,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-09T06:44:26.947438+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 137947,
-      "posted_at": "2026-12-09T04:59:51+00:00",
-      "excerpt": "SCALPING TRADE CUPID Looks Good ABOVE 432 SL 410 Targets 440-445-450 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
-      "has_media": false,
-      "version": "991897dd73927548",
-      "category": "watch",
-      "symbol_candidate": "CUPID",
-      "stop_loss": 410.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-09T06:44:26.947438+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "CUPID",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 410.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-09T08:53:45.678814+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113676,
-      "posted_at": "2026-12-09T04:58:13+00:00",
-      "excerpt": "Nandan Denim ☝️ UC",
-      "has_media": true,
-      "version": "b19a97568080c4c2",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-09T06:44:26.947438+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13881,
-      "posted_at": "2026-12-09T04:57:41+00:00",
-      "excerpt": "Dhoot transmission #SMAWORKSHOP Single day 6% Spike 😎",
-      "has_media": true,
-      "version": "f483eee74b4f50d3",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-09T06:44:26.947438+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65478,
-      "posted_at": "2026-12-09T04:54:56+00:00",
-      "excerpt": "Reason behind aurinopro Rally Cybersecurity",
-      "has_media": false,
-      "version": "9e1c6e37a4fb6419",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-09T04:55:56.774438+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113675,
-      "posted_at": "2026-12-09T04:50:04+00:00",
-      "excerpt": "NANDAN denim may hit 🎯 ✔️ UC",
-      "has_media": false,
-      "version": "7c4613842355d313",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-09T04:55:56.774438+00:00"
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13880,
-      "posted_at": "2026-12-09T04:47:20+00:00",
-      "excerpt": "HCL ke jaisa ek or koi Find kre Safe And smooth ❓ 😁",
-      "has_media": false,
-      "version": "0ade3879b493efa0",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-09T04:55:56.774438+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113674,
-      "posted_at": "2026-12-09T04:46:48+00:00",
-      "excerpt": "Gokex 868 resistance crossed then 876/8 above this 888 last level of resistance Then can see 900+ and above 920/28 moves towards 940/56/965+ possible",
-      "has_media": false,
-      "version": "07477a4190da0996",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-09T04:55:56.774438+00:00"
     }
   ]
 }
