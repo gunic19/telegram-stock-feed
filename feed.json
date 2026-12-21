@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T20:55:16.305024+00:00",
+  "updated_at": "2026-12-21T00:21:22.241297+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-20T20:55:16.305024+00:00",
@@ -9804,8 +9804,8 @@
       "pages": 1,
       "newest_id": 138488,
       "gap_detected": false,
-      "checked_at": "2026-12-20T20:55:16.305024+00:00",
-      "last_success": "2026-12-20T20:55:16.305024+00:00"
+      "checked_at": "2026-12-21T00:21:22.241297+00:00",
+      "last_success": "2026-12-21T00:21:22.241297+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9813,8 +9813,8 @@
       "pages": 1,
       "newest_id": 18618,
       "gap_detected": false,
-      "checked_at": "2026-12-20T20:55:16.305024+00:00",
-      "last_success": "2026-12-20T20:55:16.305024+00:00"
+      "checked_at": "2026-12-21T00:21:22.241297+00:00",
+      "last_success": "2026-12-21T00:21:22.241297+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9822,17 +9822,17 @@
       "pages": 1,
       "newest_id": 44905,
       "gap_detected": false,
-      "checked_at": "2026-12-20T20:55:16.305024+00:00",
-      "last_success": "2026-12-20T20:55:16.305024+00:00"
+      "checked_at": "2026-12-21T00:21:22.241297+00:00",
+      "last_success": "2026-12-21T00:21:22.241297+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 114053,
+      "newest_id": 114054,
       "gap_detected": false,
-      "checked_at": "2026-12-20T20:55:16.305024+00:00",
-      "last_success": "2026-12-20T20:55:16.305024+00:00"
+      "checked_at": "2026-12-21T00:21:22.241297+00:00",
+      "last_success": "2026-12-21T00:21:22.241297+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9840,8 +9840,8 @@
       "pages": 1,
       "newest_id": 155930,
       "gap_detected": false,
-      "checked_at": "2026-12-20T20:55:16.305024+00:00",
-      "last_success": "2026-12-20T20:55:16.305024+00:00"
+      "checked_at": "2026-12-21T00:21:22.241297+00:00",
+      "last_success": "2026-12-21T00:21:22.241297+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9849,8 +9849,8 @@
       "pages": 1,
       "newest_id": 65856,
       "gap_detected": false,
-      "checked_at": "2026-12-20T20:55:16.305024+00:00",
-      "last_success": "2026-12-20T20:55:16.305024+00:00"
+      "checked_at": "2026-12-21T00:21:22.241297+00:00",
+      "last_success": "2026-12-21T00:21:22.241297+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9858,8 +9858,8 @@
       "pages": 1,
       "newest_id": 13995,
       "gap_detected": false,
-      "checked_at": "2026-12-20T20:55:16.305024+00:00",
-      "last_success": "2026-12-20T20:55:16.305024+00:00"
+      "checked_at": "2026-12-21T00:21:22.241297+00:00",
+      "last_success": "2026-12-21T00:21:22.241297+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9867,22 +9867,33 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-20T20:55:16.305024+00:00",
+      "checked_at": "2026-12-21T00:21:22.241297+00:00",
       "last_success": null
     }
   },
   "ai_status": {
-    "day_utc": "2026-12-20",
-    "requests_today": 5,
+    "day_utc": "2026-12-21",
+    "requests_today": 1,
     "cooldown_until": null,
-    "last_success": "2026-12-20T20:55:16.305024+00:00",
-    "last_attempt": "2026-12-20T20:55:16.305024+00:00",
+    "last_success": "2026-12-21T00:21:22.241297+00:00",
+    "last_attempt": "2026-12-21T00:21:22.241297+00:00",
     "last_error": null,
-    "pending": 89,
+    "pending": 81,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 114054,
+      "posted_at": "2026-12-21T00:06:46+00:00",
+      "excerpt": "Suprabhat 🌄 investors 🙏 💐",
+      "has_media": false,
+      "version": "47e392904fdcf2fb",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-21T00:21:22.241297+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 114053,
@@ -12552,7 +12563,18 @@
       "version": "09951ad7bdadea4e",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "NAVINFLUOR",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T00:21:22.241297+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -14776,7 +14798,18 @@
       "version": "c396b5782ef196cf",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-17T03:20:38.596243+00:00"
+      "observed_at": "2026-12-17T03:20:38.596243+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "PATANJALI FOODS",
+        "entry_as_posted": 330.0,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T00:21:22.241297+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -14831,7 +14864,18 @@
       "version": "6661998d8ab15275",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-17T03:20:38.596243+00:00"
+      "observed_at": "2026-12-17T03:20:38.596243+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T00:21:22.241297+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -14875,7 +14919,18 @@
       "version": "d745e6fba938823b",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-17T03:20:38.596243+00:00"
+      "observed_at": "2026-12-17T03:20:38.596243+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T00:21:22.241297+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -14930,7 +14985,18 @@
       "version": "c4f956dc1071b58d",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-17T03:20:38.596243+00:00"
+      "observed_at": "2026-12-17T03:20:38.596243+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T00:21:22.241297+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -16257,7 +16323,18 @@
       "version": "e730ecf4670c8bf0",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-16T16:07:58.313044+00:00"
+      "observed_at": "2026-12-16T16:07:58.313044+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "BAJAJ HEALTHCARE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T00:21:22.241297+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -16290,7 +16367,18 @@
       "version": "2d66d3f56b58ad20",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-16T16:07:58.313044+00:00"
+      "observed_at": "2026-12-16T16:07:58.313044+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Lupin",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T00:21:22.241297+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -16301,7 +16389,18 @@
       "version": "61176b4b0daf5a1a",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-16T16:07:58.313044+00:00"
+      "observed_at": "2026-12-16T16:07:58.313044+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "NESTLE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-21T00:21:22.241297+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -31721,17 +31820,6 @@
       "excerpt": "SYRMA TECH CAN 🔥",
       "has_media": true,
       "version": "a7dd099f330c287e",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-08T08:18:18.150435+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44766,
-      "posted_at": "2026-12-08T06:55:30+00:00",
-      "excerpt": "🔴 OLA ELECTRIC IN FOCUS 📅 08 DECEMBER 2026 🔻 STOCK DOWN 35% FROM JUNE PEAK Ola Electric के shares June के 52-Week High से 35% से ज्यादा गिर चुके हैं. 🔹 STOCK PRICE MOVEMENT March Lifetime Low: ₹22.25 June 52-Week High: ₹49.05 Monday Day Low: ₹31.72 March से June के बीच Stock में करीब 120% की तेजी आई थी. लेकिन इसके बाद आधे से ज्यादा gains खत्म हो गए. 🔹 SALES PERFORMANCE November 2026: 8,771 Units October 2026: 12,192 Units Monthly Sales में गिरावट देखने को मिली. 🔹 MARKET SHARE DECLINE November 2025: करीब 7% October 2026: 5.40% November 2026: 3.94% August 2025 में Company की Market Share 17% से ज्यादा थी. 🔹 FY27 SALES UPDATE FY27 में अब तक Company का Sales Volume 22% नीचे है. 🔹 INCREASING COMP",
-      "has_media": false,
-      "version": "57e90081311b4141",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-08T08:18:18.150435+00:00"
