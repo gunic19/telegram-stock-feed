@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T17:44:38.034568+00:00",
+  "updated_at": "2026-12-22T22:31:41.647303+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-21T22:31:47.701323+00:00",
@@ -9844,8 +9844,8 @@
       "pages": 1,
       "newest_id": 138564,
       "gap_detected": false,
-      "checked_at": "2026-12-22T17:44:38.034568+00:00",
-      "last_success": "2026-12-22T17:44:38.034568+00:00"
+      "checked_at": "2026-12-22T22:31:41.647303+00:00",
+      "last_success": "2026-12-22T22:31:41.647303+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9853,8 +9853,8 @@
       "pages": 1,
       "newest_id": 18624,
       "gap_detected": false,
-      "checked_at": "2026-12-22T17:44:38.034568+00:00",
-      "last_success": "2026-12-22T17:44:38.034568+00:00"
+      "checked_at": "2026-12-22T22:31:41.647303+00:00",
+      "last_success": "2026-12-22T22:31:41.647303+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9862,8 +9862,8 @@
       "pages": 1,
       "newest_id": 44959,
       "gap_detected": false,
-      "checked_at": "2026-12-22T17:44:38.034568+00:00",
-      "last_success": "2026-12-22T17:44:38.034568+00:00"
+      "checked_at": "2026-12-22T22:31:41.647303+00:00",
+      "last_success": "2026-12-22T22:31:41.647303+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9871,8 +9871,8 @@
       "pages": 1,
       "newest_id": 114096,
       "gap_detected": false,
-      "checked_at": "2026-12-22T17:44:38.034568+00:00",
-      "last_success": "2026-12-22T17:44:38.034568+00:00"
+      "checked_at": "2026-12-22T22:31:41.647303+00:00",
+      "last_success": "2026-12-22T22:31:41.647303+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9880,26 +9880,26 @@
       "pages": 1,
       "newest_id": 156009,
       "gap_detected": false,
-      "checked_at": "2026-12-22T17:44:38.034568+00:00",
-      "last_success": "2026-12-22T17:44:38.034568+00:00"
+      "checked_at": "2026-12-22T22:31:41.647303+00:00",
+      "last_success": "2026-12-22T22:31:41.647303+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65926,
+      "newest_id": 65927,
       "gap_detected": false,
-      "checked_at": "2026-12-22T17:44:38.034568+00:00",
-      "last_success": "2026-12-22T17:44:38.034568+00:00"
+      "checked_at": "2026-12-22T22:31:41.647303+00:00",
+      "last_success": "2026-12-22T22:31:41.647303+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 14038,
+      "newest_id": 14039,
       "gap_detected": false,
-      "checked_at": "2026-12-22T17:44:38.034568+00:00",
-      "last_success": "2026-12-22T17:44:38.034568+00:00"
+      "checked_at": "2026-12-22T22:31:41.647303+00:00",
+      "last_success": "2026-12-22T22:31:41.647303+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9907,22 +9907,44 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-22T17:44:38.034568+00:00",
+      "checked_at": "2026-12-22T22:31:41.647303+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-22",
-    "requests_today": 3,
+    "requests_today": 4,
     "cooldown_until": null,
-    "last_success": "2026-12-22T17:44:38.034568+00:00",
-    "last_attempt": "2026-12-22T17:44:38.034568+00:00",
+    "last_success": "2026-12-22T22:31:41.647303+00:00",
+    "last_attempt": "2026-12-22T22:31:41.647303+00:00",
     "last_error": null,
-    "pending": 126,
+    "pending": 118,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65927,
+      "posted_at": "2026-12-22T19:54:10+00:00",
+      "excerpt": "SEBI behind Sagar Defence IPO P/E 246 😡",
+      "has_media": true,
+      "version": "fea88ab3902b7bee",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-22T22:31:41.647303+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 14039,
+      "posted_at": "2026-12-22T19:16:33+00:00",
+      "excerpt": "#Carlsberg IPO Allotment out Check here - [link]",
+      "has_media": false,
+      "version": "f54828dd66d61ea0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-22T22:31:41.647303+00:00"
+    },
     {
       "channel": "STOCKGAINERSS",
       "message_id": 156009,
@@ -11182,7 +11204,18 @@
       "symbol_candidate": "HOLDING",
       "stop_loss": 12500.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-22T10:43:54.470115+00:00"
+      "observed_at": "2026-12-22T10:43:54.470115+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "JSW HOLDING",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 12500.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-22T22:31:41.647303+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -11360,7 +11393,18 @@
       "symbol_candidate": "HOLDING",
       "stop_loss": 12500.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-22T10:43:54.470115+00:00"
+      "observed_at": "2026-12-22T10:43:54.470115+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "JSW HOLDING",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 12500.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-22T22:31:41.647303+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -11439,7 +11483,18 @@
       "symbol_candidate": "HOLDING",
       "stop_loss": 12500.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-22T10:43:54.470115+00:00"
+      "observed_at": "2026-12-22T10:43:54.470115+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "JSW HOLDING",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 12500.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-22T22:31:41.647303+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -18350,7 +18405,18 @@
       "version": "bf246c15bc7156b8",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Abb",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-22T22:31:41.647303+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -18372,7 +18438,18 @@
       "version": "bf246c15bc7156b8",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Abb",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-22T22:31:41.647303+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -18418,7 +18495,18 @@
       "version": "3fbcbc5b25ae74f7",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Godrejcp",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-22T22:31:41.647303+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -18534,7 +18622,18 @@
       "version": "8351a97b954b25df",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-22T22:31:41.647303+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -18580,7 +18679,18 @@
       "version": "607a3c7935263651",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
+      "observed_at": "2026-12-17T10:13:38.003993+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "ABB / SIEMENS / CUMMINS / BHEL",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-22T22:31:41.647303+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -31414,41 +31524,6 @@
       "channel": "stockpro_online",
       "message_id": 138003,
       "posted_at": "2026-12-10T04:40:30+00:00",
-      "excerpt": "POSITIONAL TRADE Arvind LTD Looks Good ABOVE 545 SL 500 Targets 565-575-585-600 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
-      "has_media": false,
-      "version": "1a414b0a679ae93d",
-      "category": "watch",
-      "symbol_candidate": "LTD",
-      "stop_loss": 500.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-10T05:47:32.868880+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "Arvind LTD",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 500.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-10T07:25:08.328049+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65537,
-      "posted_at": "2026-12-10T04:40:10+00:00",
-      "excerpt": "ॐ नमो भगवते वासुदेवाय नमः 🙏",
-      "has_media": false,
-      "version": "05e921ac04d4c49f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-10T05:47:32.868880+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 138002,
-      "posted_at": "2026-12-10T04:37:49+00:00",
       "excerpt": "POSITIONAL TRADE Arvind LTD Looks Good ABOVE 545 SL 500 Targets 565-575-585-600 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with good volume",
       "has_media": false,
       "version": "1a414b0a679ae93d",
