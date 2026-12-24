@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T16:38:28.201969+00:00",
+  "updated_at": "2026-12-24T21:40:37.770065+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-24T09:16:35.449577+00:00",
@@ -9852,8 +9852,8 @@
       "pages": 1,
       "newest_id": 138670,
       "gap_detected": false,
-      "checked_at": "2026-12-24T16:38:28.201969+00:00",
-      "last_success": "2026-12-24T16:38:28.201969+00:00"
+      "checked_at": "2026-12-24T21:40:37.770065+00:00",
+      "last_success": "2026-12-24T21:40:37.770065+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9861,8 +9861,8 @@
       "pages": 1,
       "newest_id": 18630,
       "gap_detected": false,
-      "checked_at": "2026-12-24T16:38:28.201969+00:00",
-      "last_success": "2026-12-24T16:38:28.201969+00:00"
+      "checked_at": "2026-12-24T21:40:37.770065+00:00",
+      "last_success": "2026-12-24T21:40:37.770065+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9870,8 +9870,8 @@
       "pages": 1,
       "newest_id": 45008,
       "gap_detected": false,
-      "checked_at": "2026-12-24T16:38:28.201969+00:00",
-      "last_success": "2026-12-24T16:38:28.201969+00:00"
+      "checked_at": "2026-12-24T21:40:37.770065+00:00",
+      "last_success": "2026-12-24T21:40:37.770065+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9879,17 +9879,17 @@
       "pages": 1,
       "newest_id": 114160,
       "gap_detected": false,
-      "checked_at": "2026-12-24T16:38:28.201969+00:00",
-      "last_success": "2026-12-24T16:38:28.201969+00:00"
+      "checked_at": "2026-12-24T21:40:37.770065+00:00",
+      "last_success": "2026-12-24T21:40:37.770065+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 156082,
+      "newest_id": 156083,
       "gap_detected": false,
-      "checked_at": "2026-12-24T16:38:28.201969+00:00",
-      "last_success": "2026-12-24T16:38:28.201969+00:00"
+      "checked_at": "2026-12-24T21:40:37.770065+00:00",
+      "last_success": "2026-12-24T21:40:37.770065+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9897,8 +9897,8 @@
       "pages": 1,
       "newest_id": 65970,
       "gap_detected": false,
-      "checked_at": "2026-12-24T16:38:28.201969+00:00",
-      "last_success": "2026-12-24T16:38:28.201969+00:00"
+      "checked_at": "2026-12-24T21:40:37.770065+00:00",
+      "last_success": "2026-12-24T21:40:37.770065+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9906,8 +9906,8 @@
       "pages": 1,
       "newest_id": 14084,
       "gap_detected": false,
-      "checked_at": "2026-12-24T16:38:28.201969+00:00",
-      "last_success": "2026-12-24T16:38:28.201969+00:00"
+      "checked_at": "2026-12-24T21:40:37.770065+00:00",
+      "last_success": "2026-12-24T21:40:37.770065+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9915,22 +9915,33 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-24T16:38:28.201969+00:00",
+      "checked_at": "2026-12-24T21:40:37.770065+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-24",
-    "requests_today": 3,
+    "requests_today": 4,
     "cooldown_until": null,
-    "last_success": "2026-12-24T16:38:28.201969+00:00",
-    "last_attempt": "2026-12-24T16:38:28.201969+00:00",
+    "last_success": "2026-12-24T21:40:37.770065+00:00",
+    "last_attempt": "2026-12-24T21:40:37.770065+00:00",
     "last_error": null,
-    "pending": 183,
+    "pending": 175,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 156083,
+      "posted_at": "2026-12-24T17:59:34+00:00",
+      "excerpt": "Stock Gainers (SEBI REGISTERED) ⭐️ Live Analysis of 24th DEC 1. OPTION ANALYSIS BSE 4300CE 40 TO 14.1 BNF 62500CE 700 TO 880 🔥 DATA PATTERN 5200CE 90 TO made high 119 🔥 2.STOCK FUTURE & EQUITY CASH ANALYSIS SUDEEP PHARMA 1488 TO made high 1499 🔥 KMEW 755 TO made high 769 🔥 INTEGRIS 497 TO 580 🔥 Note: Those who are tracking our Live Analysis please read our disclaimer Focus On the Right Analysis FOR PRIME  MEMBERSHIP PING @SG005 ✔️",
+      "has_media": false,
+      "version": "a4795b93d74ccefd",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-24T21:40:37.770065+00:00"
+    },
     {
       "channel": "stockmarketadviser91",
       "message_id": 14084,
@@ -10241,7 +10252,18 @@
       "symbol_candidate": "ENCUBE",
       "stop_loss": 980.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "ENCUBE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 980.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-24T21:40:37.770065+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -10721,7 +10743,18 @@
       "symbol_candidate": "MONOMARK",
       "stop_loss": 88.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "MONOMARK",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 88.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-24T21:40:37.770065+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -10932,7 +10965,18 @@
       "symbol_candidate": "AEROFLEX",
       "stop_loss": 500.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "AEROFLEX",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 500.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-24T21:40:37.770065+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10956,7 +11000,18 @@
       "symbol_candidate": "MUKANDLTD",
       "stop_loss": 135.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "MUKAND",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 135.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-24T21:40:37.770065+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -19235,7 +19290,18 @@
       "version": "3814605f96ed8034",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
+      "observed_at": "2026-12-18T11:15:17.514306+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "BSE LIMITED",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-24T21:40:37.770065+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -19257,7 +19323,18 @@
       "version": "bf4ea06c5e7e631a",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
+      "observed_at": "2026-12-18T11:15:17.514306+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "SFC ENVIRONMENTAL TECHNOLOGIES LTD",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-24T21:40:37.770065+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -19268,7 +19345,18 @@
       "version": "8cfc55a9da439c43",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
+      "observed_at": "2026-12-18T11:15:17.514306+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "KEC INTERNATIONAL",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-24T21:40:37.770065+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -19290,7 +19378,18 @@
       "version": "8064529c0276d330",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
+      "observed_at": "2026-12-18T11:15:17.514306+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "CIPLA",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-24T21:40:37.770065+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -31159,17 +31258,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-12-17T20:50:24.765768+00:00"
       }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65656,
-      "posted_at": "2026-12-14T04:16:12+00:00",
-      "excerpt": "Chaman lal setia can hit 300 soon keep eyes, it can move faster after this deal",
-      "has_media": true,
-      "version": "11654f86675800b9",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
     }
   ]
 }
