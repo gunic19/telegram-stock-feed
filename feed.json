@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T21:40:37.770065+00:00",
+  "updated_at": "2026-12-25T01:56:35.549092+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-24T09:16:35.449577+00:00",
@@ -9852,8 +9852,8 @@
       "pages": 1,
       "newest_id": 138670,
       "gap_detected": false,
-      "checked_at": "2026-12-24T21:40:37.770065+00:00",
-      "last_success": "2026-12-24T21:40:37.770065+00:00"
+      "checked_at": "2026-12-25T01:56:35.549092+00:00",
+      "last_success": "2026-12-25T01:56:35.549092+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9861,8 +9861,8 @@
       "pages": 1,
       "newest_id": 18630,
       "gap_detected": false,
-      "checked_at": "2026-12-24T21:40:37.770065+00:00",
-      "last_success": "2026-12-24T21:40:37.770065+00:00"
+      "checked_at": "2026-12-25T01:56:35.549092+00:00",
+      "last_success": "2026-12-25T01:56:35.549092+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9870,8 +9870,8 @@
       "pages": 1,
       "newest_id": 45008,
       "gap_detected": false,
-      "checked_at": "2026-12-24T21:40:37.770065+00:00",
-      "last_success": "2026-12-24T21:40:37.770065+00:00"
+      "checked_at": "2026-12-25T01:56:35.549092+00:00",
+      "last_success": "2026-12-25T01:56:35.549092+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9879,8 +9879,8 @@
       "pages": 1,
       "newest_id": 114160,
       "gap_detected": false,
-      "checked_at": "2026-12-24T21:40:37.770065+00:00",
-      "last_success": "2026-12-24T21:40:37.770065+00:00"
+      "checked_at": "2026-12-25T01:56:35.549092+00:00",
+      "last_success": "2026-12-25T01:56:35.549092+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9888,8 +9888,8 @@
       "pages": 1,
       "newest_id": 156083,
       "gap_detected": false,
-      "checked_at": "2026-12-24T21:40:37.770065+00:00",
-      "last_success": "2026-12-24T21:40:37.770065+00:00"
+      "checked_at": "2026-12-25T01:56:35.549092+00:00",
+      "last_success": "2026-12-25T01:56:35.549092+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9897,8 +9897,8 @@
       "pages": 1,
       "newest_id": 65970,
       "gap_detected": false,
-      "checked_at": "2026-12-24T21:40:37.770065+00:00",
-      "last_success": "2026-12-24T21:40:37.770065+00:00"
+      "checked_at": "2026-12-25T01:56:35.549092+00:00",
+      "last_success": "2026-12-25T01:56:35.549092+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9906,8 +9906,8 @@
       "pages": 1,
       "newest_id": 14084,
       "gap_detected": false,
-      "checked_at": "2026-12-24T21:40:37.770065+00:00",
-      "last_success": "2026-12-24T21:40:37.770065+00:00"
+      "checked_at": "2026-12-25T01:56:35.549092+00:00",
+      "last_success": "2026-12-25T01:56:35.549092+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9915,18 +9915,18 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-24T21:40:37.770065+00:00",
+      "checked_at": "2026-12-25T01:56:35.549092+00:00",
       "last_success": null
     }
   },
   "ai_status": {
-    "day_utc": "2026-12-24",
-    "requests_today": 4,
+    "day_utc": "2026-12-25",
+    "requests_today": 1,
     "cooldown_until": null,
-    "last_success": "2026-12-24T21:40:37.770065+00:00",
-    "last_attempt": "2026-12-24T21:40:37.770065+00:00",
+    "last_success": "2026-12-25T01:56:35.549092+00:00",
+    "last_attempt": "2026-12-25T01:56:35.549092+00:00",
     "last_error": null,
-    "pending": 175,
+    "pending": 167,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
@@ -11046,7 +11046,18 @@
       "symbol_candidate": "AEROFLEX",
       "stop_loss": 500.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "AEROFLEX",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 500.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T01:56:35.549092+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -11070,7 +11081,18 @@
       "symbol_candidate": "AEROFLEX",
       "stop_loss": 500.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "AEROFLEX",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 500.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T01:56:35.549092+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -11083,7 +11105,18 @@
       "symbol_candidate": "MUKANDLTD",
       "stop_loss": 135.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "MUKAND",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 135.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T01:56:35.549092+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -11140,7 +11173,18 @@
       "symbol_candidate": "MUKANDLTD",
       "stop_loss": 135.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "MUKAND",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 135.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T01:56:35.549092+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -19400,7 +19444,18 @@
       "version": "91e48290f61b9646",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
+      "observed_at": "2026-12-18T11:15:17.514306+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "National Stock Exchange",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T01:56:35.549092+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -19510,7 +19565,18 @@
       "version": "5f4a6d8a19d79fa2",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
+      "observed_at": "2026-12-18T11:15:17.514306+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Mankind",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T01:56:35.549092+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -19521,7 +19587,18 @@
       "version": "27f16cf56b94c717",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
+      "observed_at": "2026-12-18T11:15:17.514306+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T01:56:35.549092+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -19532,7 +19609,18 @@
       "version": "d8e3a6d10d2d7a95",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
+      "observed_at": "2026-12-18T11:15:17.514306+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T01:56:35.549092+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
