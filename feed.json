@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T08:54:16.835424+00:00",
+  "updated_at": "2026-12-25T16:29:05.807898+00:00",
   "catalog": {
     "state": "ok",
-    "fetched_at": "2026-12-24T09:16:35.449577+00:00",
+    "fetched_at": "2026-12-25T16:29:05.807898+00:00",
     "source": "NSE EQUITY_L.csv EQ series",
     "stocks": [
       {
@@ -9850,10 +9850,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138681,
+      "newest_id": 138684,
       "gap_detected": false,
-      "checked_at": "2026-12-25T08:54:16.835424+00:00",
-      "last_success": "2026-12-25T08:54:16.835424+00:00"
+      "checked_at": "2026-12-25T16:29:05.807898+00:00",
+      "last_success": "2026-12-25T16:29:05.807898+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9861,8 +9861,8 @@
       "pages": 1,
       "newest_id": 18630,
       "gap_detected": false,
-      "checked_at": "2026-12-25T08:54:16.835424+00:00",
-      "last_success": "2026-12-25T08:54:16.835424+00:00"
+      "checked_at": "2026-12-25T16:29:05.807898+00:00",
+      "last_success": "2026-12-25T16:29:05.807898+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9870,8 +9870,8 @@
       "pages": 1,
       "newest_id": 45008,
       "gap_detected": false,
-      "checked_at": "2026-12-25T08:54:16.835424+00:00",
-      "last_success": "2026-12-25T08:54:16.835424+00:00"
+      "checked_at": "2026-12-25T16:29:05.807898+00:00",
+      "last_success": "2026-12-25T16:29:05.807898+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9879,8 +9879,8 @@
       "pages": 1,
       "newest_id": 114167,
       "gap_detected": false,
-      "checked_at": "2026-12-25T08:54:16.835424+00:00",
-      "last_success": "2026-12-25T08:54:16.835424+00:00"
+      "checked_at": "2026-12-25T16:29:05.807898+00:00",
+      "last_success": "2026-12-25T16:29:05.807898+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9888,17 +9888,17 @@
       "pages": 1,
       "newest_id": 156083,
       "gap_detected": false,
-      "checked_at": "2026-12-25T08:54:16.835424+00:00",
-      "last_success": "2026-12-25T08:54:16.835424+00:00"
+      "checked_at": "2026-12-25T16:29:05.807898+00:00",
+      "last_success": "2026-12-25T16:29:05.807898+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65972,
+      "newest_id": 65975,
       "gap_detected": false,
-      "checked_at": "2026-12-25T08:54:16.835424+00:00",
-      "last_success": "2026-12-25T08:54:16.835424+00:00"
+      "checked_at": "2026-12-25T16:29:05.807898+00:00",
+      "last_success": "2026-12-25T16:29:05.807898+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9906,8 +9906,8 @@
       "pages": 1,
       "newest_id": 14084,
       "gap_detected": false,
-      "checked_at": "2026-12-25T08:54:16.835424+00:00",
-      "last_success": "2026-12-25T08:54:16.835424+00:00"
+      "checked_at": "2026-12-25T16:29:05.807898+00:00",
+      "last_success": "2026-12-25T16:29:05.807898+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9915,22 +9915,55 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-25T08:54:16.835424+00:00",
+      "checked_at": "2026-12-25T16:29:05.807898+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-25",
-    "requests_today": 2,
+    "requests_today": 3,
     "cooldown_until": null,
-    "last_success": "2026-12-25T08:54:16.835424+00:00",
-    "last_attempt": "2026-12-25T08:54:16.835424+00:00",
+    "last_success": "2026-12-25T16:29:05.807898+00:00",
+    "last_attempt": "2026-12-25T16:29:05.807898+00:00",
     "last_error": null,
-    "pending": 159,
+    "pending": 151,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65975,
+      "posted_at": "2026-12-25T13:54:27+00:00",
+      "excerpt": "BIG BREAKING 🚨 RBI asks banks to refund failed UPI transactions. If the refund is delayed, banks must pay ₹100 for each extra day. Good initiative by RBI",
+      "has_media": false,
+      "version": "3203f90820ad9213",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-25T16:29:05.807898+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65974,
+      "posted_at": "2026-12-25T13:47:55+00:00",
+      "excerpt": "🚨 CYBER ATTACK ALERT 🇮🇳 9 banks reported cyber incidents in 2026 🏛️ PSU: Bank of Maharashtra, Bank of India, SBI, Bank of Baroda, Indian Bank, Punjab & Sind Bank 🏦 Private: Kotak Mahindra Bank, CSB Bank, AU Small Finance Bank 💰 Bank of Maharashtra: ₹92.54…",
+      "has_media": true,
+      "version": "32de2f4757298ebe",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-25T16:29:05.807898+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138682,
+      "posted_at": "2026-12-25T11:05:32+00:00",
+      "excerpt": "❇️ Register for FREE LIVE Learning Session with StockPro Mentors [link] ❇️ 𝗗𝗜𝗦𝗖𝗨𝗦𝗦𝗜𝗢𝗡 𝗧𝗢𝗣𝗜𝗖𝗦- ⚜️ STOP GUESSING! START READING CHARTS! Discover Secret Advanced Charting Tools & Techniques for Smarter Stock Analysis. Date: 26th December 2026 Timings: 1:00 PM - 2:00 PM (Saturday) 📲 Register Now Via This Link [link]",
+      "has_media": true,
+      "version": "486f5df60257df8f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-25T16:29:05.807898+00:00"
+    },
     {
       "channel": "Equiideas",
       "message_id": 114167,
@@ -11645,7 +11678,18 @@
       "symbol_candidate": "PAYTM",
       "stop_loss": 1600.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "PAYTM",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 1600.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T16:29:05.807898+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -11669,7 +11713,18 @@
       "symbol_candidate": "PAYTM",
       "stop_loss": 1600.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "PAYTM",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 1600.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T16:29:05.807898+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -11825,7 +11880,18 @@
       "symbol_candidate": "PRESTIGE",
       "stop_loss": 1630.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "PRESTIGE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 1630.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T16:29:05.807898+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -11871,7 +11937,18 @@
       "symbol_candidate": "FIBE",
       "stop_loss": 180.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "FIBE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 180.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T16:29:05.807898+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -18539,7 +18616,18 @@
       "version": "aea04ced1f49d3a4",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-19T11:04:27.997215+00:00"
+      "observed_at": "2026-12-19T11:04:27.997215+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T16:29:05.807898+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -18627,7 +18715,18 @@
       "version": "77a3ca53410a7f3d",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-19T05:41:23.956120+00:00"
+      "observed_at": "2026-12-19T05:41:23.956120+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T16:29:05.807898+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -18682,7 +18781,18 @@
       "version": "c4923f8c098cff31",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-18T16:50:39.181718+00:00"
+      "observed_at": "2026-12-18T16:50:39.181718+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T16:29:05.807898+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -18737,7 +18847,18 @@
       "version": "5dee269778949265",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-18T16:50:39.181718+00:00"
+      "observed_at": "2026-12-18T16:50:39.181718+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T16:29:05.807898+00:00"
+      }
     },
     {
       "channel": "motilaloswalofficial",
@@ -31344,50 +31465,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-12-17T16:43:07.815924+00:00"
       }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113809,
-      "posted_at": "2026-12-14T04:34:38+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 138146,
-      "posted_at": "2026-12-14T04:33:48+00:00",
-      "excerpt": "BOSCH fresh breakout above 55000",
-      "has_media": true,
-      "version": "bc4c303fee42f78e",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "BOSCH",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-17T16:43:07.815924+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113808,
-      "posted_at": "2026-12-14T04:33:48+00:00",
-      "excerpt": "everyone ran after gokex = game avanti feeds mein ho gaya 😉",
-      "has_media": false,
-      "version": "f003e869131eaa64",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
     }
   ]
 }
