@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T01:56:35.549092+00:00",
+  "updated_at": "2026-12-25T08:54:16.835424+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-24T09:16:35.449577+00:00",
@@ -9850,10 +9850,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138670,
+      "newest_id": 138681,
       "gap_detected": false,
-      "checked_at": "2026-12-25T01:56:35.549092+00:00",
-      "last_success": "2026-12-25T01:56:35.549092+00:00"
+      "checked_at": "2026-12-25T08:54:16.835424+00:00",
+      "last_success": "2026-12-25T08:54:16.835424+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9861,8 +9861,8 @@
       "pages": 1,
       "newest_id": 18630,
       "gap_detected": false,
-      "checked_at": "2026-12-25T01:56:35.549092+00:00",
-      "last_success": "2026-12-25T01:56:35.549092+00:00"
+      "checked_at": "2026-12-25T08:54:16.835424+00:00",
+      "last_success": "2026-12-25T08:54:16.835424+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9870,17 +9870,17 @@
       "pages": 1,
       "newest_id": 45008,
       "gap_detected": false,
-      "checked_at": "2026-12-25T01:56:35.549092+00:00",
-      "last_success": "2026-12-25T01:56:35.549092+00:00"
+      "checked_at": "2026-12-25T08:54:16.835424+00:00",
+      "last_success": "2026-12-25T08:54:16.835424+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 114160,
+      "newest_id": 114167,
       "gap_detected": false,
-      "checked_at": "2026-12-25T01:56:35.549092+00:00",
-      "last_success": "2026-12-25T01:56:35.549092+00:00"
+      "checked_at": "2026-12-25T08:54:16.835424+00:00",
+      "last_success": "2026-12-25T08:54:16.835424+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9888,17 +9888,17 @@
       "pages": 1,
       "newest_id": 156083,
       "gap_detected": false,
-      "checked_at": "2026-12-25T01:56:35.549092+00:00",
-      "last_success": "2026-12-25T01:56:35.549092+00:00"
+      "checked_at": "2026-12-25T08:54:16.835424+00:00",
+      "last_success": "2026-12-25T08:54:16.835424+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65970,
+      "newest_id": 65972,
       "gap_detected": false,
-      "checked_at": "2026-12-25T01:56:35.549092+00:00",
-      "last_success": "2026-12-25T01:56:35.549092+00:00"
+      "checked_at": "2026-12-25T08:54:16.835424+00:00",
+      "last_success": "2026-12-25T08:54:16.835424+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9906,8 +9906,8 @@
       "pages": 1,
       "newest_id": 14084,
       "gap_detected": false,
-      "checked_at": "2026-12-25T01:56:35.549092+00:00",
-      "last_success": "2026-12-25T01:56:35.549092+00:00"
+      "checked_at": "2026-12-25T08:54:16.835424+00:00",
+      "last_success": "2026-12-25T08:54:16.835424+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9915,22 +9915,121 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-25T01:56:35.549092+00:00",
+      "checked_at": "2026-12-25T08:54:16.835424+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-25",
-    "requests_today": 1,
+    "requests_today": 2,
     "cooldown_until": null,
-    "last_success": "2026-12-25T01:56:35.549092+00:00",
-    "last_attempt": "2026-12-25T01:56:35.549092+00:00",
+    "last_success": "2026-12-25T08:54:16.835424+00:00",
+    "last_attempt": "2026-12-25T08:54:16.835424+00:00",
     "last_error": null,
-    "pending": 167,
+    "pending": 159,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 114167,
+      "posted_at": "2026-12-25T05:54:37+00:00",
+      "excerpt": "Lets see if that happens",
+      "has_media": true,
+      "version": "217179d802b0f540",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-25T08:54:16.835424+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114166,
+      "posted_at": "2026-12-25T05:38:52+00:00",
+      "excerpt": "Most People across Street would have Watched \" SHAAN \" movie — there one song was there = Aate Jaate huwe mein saab par nazar Rakhta Hoon = Naam Abdul Hai Mera .. Saab Ki Khabar Rakhta Hoon. Exactly follow that in Stock Market === its 24*7 business not 09.00 to 15.30 keep that in Mind",
+      "has_media": false,
+      "version": "3aec63317e58e819",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-25T08:54:16.835424+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114165,
+      "posted_at": "2026-12-25T05:24:26+00:00",
+      "excerpt": "SUGAR STOCKS Balrampur Chinni Ponni Erode Uttam Sugar Triveni eng Magad sugar Dhampur Awadh Are some stocks to keep in focus",
+      "has_media": false,
+      "version": "b0ea3ae6654ce7a3",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-25T08:54:16.835424+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114164,
+      "posted_at": "2026-12-25T05:06:00+00:00",
+      "excerpt": "Countries across showing different commodity shortage / short supply being reported Pakistan = Sugar India = Sugar Indonesia = Rice Things are just showing signs of El Nino Effect / Impact",
+      "has_media": false,
+      "version": "0fd03597d4fa7864",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-25T08:54:16.835424+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114163,
+      "posted_at": "2026-12-25T04:45:26+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-25T08:54:16.835424+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65972,
+      "posted_at": "2026-12-25T03:35:33+00:00",
+      "excerpt": "Do you want a live session on telegram? TOPIC :: MARKET OUTLOOK: WHERE IS THE OPPORTUNITY AHEAD OF Q3 RESULTS & BUDGET 2027? How Many members are ready ?",
+      "has_media": false,
+      "version": "b7c467067e2223c9",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-25T08:54:16.835424+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65971,
+      "posted_at": "2026-12-25T03:08:38+00:00",
+      "excerpt": "🚨 CYBER ATTACK ALERT 🇮🇳 9 banks reported cyber incidents in 2026 🏛️ PSU: Bank of Maharashtra, Bank of India, SBI, Bank of Baroda, Indian Bank, Punjab & Sind Bank 🏦 Private: Kotak Mahindra Bank, CSB Bank, AU Small Finance Bank 💰 Bank of Maharashtra: ₹92.54 Cr allegedly siphoned in 1,113 fraudulent transactions. ⚠️ Bank of India: Digital banking transactions temporarily suspended after a cyber incident. 🔐 Most other cases involved data exposure, attempted attacks or service disruption, with no major financial loss publicly reported.",
+      "has_media": false,
+      "version": "7837a701d2c44c77",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-25T08:54:16.835424+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114162,
+      "posted_at": "2026-12-25T02:36:41+00:00",
+      "excerpt": "Enjoy your long weekend with your friends and family members 🙏 💐 🎁 🎄 🧑‍🎄",
+      "has_media": false,
+      "version": "1385a1f57cf7ab49",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-25T08:54:16.835424+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114161,
+      "posted_at": "2026-12-25T02:36:19+00:00",
+      "excerpt": "Suprabhat 🌄 investors 🙏 💐",
+      "has_media": false,
+      "version": "47e392904fdcf2fb",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-25T08:54:16.835424+00:00"
+    },
     {
       "channel": "STOCKGAINERSS",
       "message_id": 156083,
@@ -11197,7 +11296,18 @@
       "symbol_candidate": "MUKANDLTD",
       "stop_loss": 135.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "MUKANDLTD",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 135.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T08:54:16.835424+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -11342,7 +11452,18 @@
       "symbol_candidate": "COHANCE",
       "stop_loss": 450.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "COHANCE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 450.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T08:54:16.835424+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -11377,7 +11498,18 @@
       "symbol_candidate": "MMTC",
       "stop_loss": 53.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "MMTC",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 53.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T08:54:16.835424+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -11390,7 +11522,18 @@
       "symbol_candidate": "MMTC",
       "stop_loss": 53.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "MMTC",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 53.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T08:54:16.835424+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -19631,7 +19774,18 @@
       "version": "9fe8e5d6fc1775f3",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
+      "observed_at": "2026-12-18T11:15:17.514306+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "ALKEM",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T08:54:16.835424+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -19653,7 +19807,18 @@
       "version": "5f4a6d8a19d79fa2",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
+      "observed_at": "2026-12-18T11:15:17.514306+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Mankind",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T08:54:16.835424+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -19763,7 +19928,18 @@
       "version": "3bfa693d15a7f31c",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
+      "observed_at": "2026-12-18T11:15:17.514306+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Mankind",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T08:54:16.835424+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -19936,7 +20112,18 @@
       "version": "59c1f8032c0d7eb7",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
+      "observed_at": "2026-12-18T11:15:17.514306+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-25T08:54:16.835424+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -31201,151 +31388,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65661,
-      "posted_at": "2026-12-14T04:31:40+00:00",
-      "excerpt": "Keep eyes on Avanti feed 727 before EU - India FTA next week",
-      "has_media": false,
-      "version": "d3fb4c1290bb1757",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 138145,
-      "posted_at": "2026-12-14T04:30:39+00:00",
-      "excerpt": "POSITIONAL TRADE SYMBIOTEC Looks Good ABOVE 1615 SL 1500 Targets 1650-1700-1750-1800 Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross past barriers with…",
-      "has_media": false,
-      "version": "2273868afaaf5be8",
-      "category": "watch",
-      "symbol_candidate": "SYMBIOTEC",
-      "stop_loss": 1500.0,
-      "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "SYMBIOTEC",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 1500.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-16T23:08:31.547724+00:00"
-      }
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 138144,
-      "posted_at": "2026-12-14T04:28:45+00:00",
-      "excerpt": "MEDPLUS fresh breakout above 661",
-      "has_media": false,
-      "version": "ed4ba86a1e528aab",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "MEDPLUS",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-17T20:50:24.765768+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113807,
-      "posted_at": "2026-12-14T04:25:14+00:00",
-      "excerpt": "AVANTI FEEDS BLAST MODE IS ON IN NEGATIVE MARKETS",
-      "has_media": false,
-      "version": "d889596d31410fa4",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44801,
-      "posted_at": "2026-12-14T04:23:43+00:00",
-      "excerpt": "🔔 GUJARAT VICTORY FORGINGS – LISTING UPDATE 📅 14 DECEMBER 2026 🔹 Gujarat Victory Forgings के shares की stock market में flat listing हुई। 🔹 NSE पर ₹152 (IPO Price) पर list हुआ, जबकि BSE पर ₹151.05 पर debut किया। 🔹 कंपनी का ₹281.2 Cr IPO overall 2.98 times subscribe हुआ था। 🔹 IPO से मिलने वाले funds का इस्तेमाल facility expansion और debt repayment के लिए किया जाएगा। 📌 Source: Moneycontrol",
-      "has_media": false,
-      "version": "3f2d51b4a80b56ae",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65659,
-      "posted_at": "2026-12-14T04:22:52+00:00",
-      "excerpt": "Keep eyes on Avanti feed 727 before EU - India FTA next week",
-      "has_media": false,
-      "version": "d3fb4c1290bb1757",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113806,
-      "posted_at": "2026-12-14T04:21:38+00:00",
-      "excerpt": "buying across NBFC = LIC HSG FIN / LT FINANCE / AB CAPITAL",
-      "has_media": false,
-      "version": "0cf76b2c69a6037a",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 138143,
-      "posted_at": "2026-12-14T04:17:12+00:00",
-      "excerpt": "POSITIONAL TRADE WAAREE Energy Looks Good ABOVE 2395 SL 2350 Targets 20-40-60-80-100-120 points from entry Hold few weeks Please consult your financial advisor before investing All research for educational purposes only. Stock is ready to cross…",
-      "has_media": false,
-      "version": "e97406a2741fedf4",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "watch",
-        "side": "NONE",
-        "stock_text": "WAAREE Energy",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": 2350.0,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-17T20:50:24.765768+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65657,
-      "posted_at": "2026-12-14T04:17:11+00:00",
-      "excerpt": "CLSE double bottom breakout Rice price is rising which will give additional benefits in export",
-      "has_media": true,
-      "version": "df0babcf7ba06208",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "CLSE",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-17T20:50:24.765768+00:00"
-      }
     }
   ]
 }
