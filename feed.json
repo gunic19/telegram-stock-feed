@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T19:05:37.075614+00:00",
+  "updated_at": "2026-12-26T22:45:40.248102+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-26T19:05:37.075614+00:00",
@@ -9852,8 +9852,8 @@
       "pages": 1,
       "newest_id": 138702,
       "gap_detected": false,
-      "checked_at": "2026-12-26T19:05:37.075614+00:00",
-      "last_success": "2026-12-26T19:05:37.075614+00:00"
+      "checked_at": "2026-12-26T22:45:40.248102+00:00",
+      "last_success": "2026-12-26T22:45:40.248102+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9861,8 +9861,8 @@
       "pages": 1,
       "newest_id": 18630,
       "gap_detected": false,
-      "checked_at": "2026-12-26T19:05:37.075614+00:00",
-      "last_success": "2026-12-26T19:05:37.075614+00:00"
+      "checked_at": "2026-12-26T22:45:40.248102+00:00",
+      "last_success": "2026-12-26T22:45:40.248102+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9870,8 +9870,8 @@
       "pages": 1,
       "newest_id": 45008,
       "gap_detected": false,
-      "checked_at": "2026-12-26T19:05:37.075614+00:00",
-      "last_success": "2026-12-26T19:05:37.075614+00:00"
+      "checked_at": "2026-12-26T22:45:40.248102+00:00",
+      "last_success": "2026-12-26T22:45:40.248102+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9879,8 +9879,8 @@
       "pages": 1,
       "newest_id": 114172,
       "gap_detected": false,
-      "checked_at": "2026-12-26T19:05:37.075614+00:00",
-      "last_success": "2026-12-26T19:05:37.075614+00:00"
+      "checked_at": "2026-12-26T22:45:40.248102+00:00",
+      "last_success": "2026-12-26T22:45:40.248102+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9888,8 +9888,8 @@
       "pages": 1,
       "newest_id": 156083,
       "gap_detected": false,
-      "checked_at": "2026-12-26T19:05:37.075614+00:00",
-      "last_success": "2026-12-26T19:05:37.075614+00:00"
+      "checked_at": "2026-12-26T22:45:40.248102+00:00",
+      "last_success": "2026-12-26T22:45:40.248102+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9897,8 +9897,8 @@
       "pages": 1,
       "newest_id": 65981,
       "gap_detected": false,
-      "checked_at": "2026-12-26T19:05:37.075614+00:00",
-      "last_success": "2026-12-26T19:05:37.075614+00:00"
+      "checked_at": "2026-12-26T22:45:40.248102+00:00",
+      "last_success": "2026-12-26T22:45:40.248102+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9906,8 +9906,8 @@
       "pages": 1,
       "newest_id": 14084,
       "gap_detected": false,
-      "checked_at": "2026-12-26T19:05:37.075614+00:00",
-      "last_success": "2026-12-26T19:05:37.075614+00:00"
+      "checked_at": "2026-12-26T22:45:40.248102+00:00",
+      "last_success": "2026-12-26T22:45:40.248102+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9915,18 +9915,18 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-26T19:05:37.075614+00:00",
+      "checked_at": "2026-12-26T22:45:40.248102+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-26",
-    "requests_today": 4,
+    "requests_today": 5,
     "cooldown_until": null,
-    "last_success": "2026-12-26T19:05:37.075614+00:00",
-    "last_attempt": "2026-12-26T19:05:37.075614+00:00",
+    "last_success": "2026-12-26T22:45:40.248102+00:00",
+    "last_attempt": "2026-12-26T22:45:40.248102+00:00",
     "last_error": null,
-    "pending": 114,
+    "pending": 106,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
@@ -14993,7 +14993,18 @@
       "version": "5dc58817f9c97d27",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-22T10:43:54.470115+00:00"
+      "observed_at": "2026-12-22T10:43:54.470115+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T22:45:40.248102+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -15151,7 +15162,18 @@
       "version": "1d4af9d05855f422",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-22T10:43:54.470115+00:00"
+      "observed_at": "2026-12-22T10:43:54.470115+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "LAURUSLAB",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T22:45:40.248102+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -15206,7 +15228,18 @@
       "version": "1cbc82f74b60c107",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-22T10:43:54.470115+00:00"
+      "observed_at": "2026-12-22T10:43:54.470115+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "SJVN",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T22:45:40.248102+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -16586,7 +16619,18 @@
       "version": "c4f956dc1071b58d",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-22T03:29:34.600050+00:00"
+      "observed_at": "2026-12-22T03:29:34.600050+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T22:45:40.248102+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -16663,7 +16707,18 @@
       "version": "ae728b1528218cdc",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-22T03:29:34.600050+00:00"
+      "observed_at": "2026-12-22T03:29:34.600050+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "GQG",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T22:45:40.248102+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -16674,7 +16729,18 @@
       "version": "ea27e049ce8610be",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-22T03:29:34.600050+00:00"
+      "observed_at": "2026-12-22T03:29:34.600050+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Welspun Corp",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T22:45:40.248102+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -16685,7 +16751,18 @@
       "version": "be542d578f7e0eb3",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-22T03:29:34.600050+00:00"
+      "observed_at": "2026-12-22T03:29:34.600050+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "ADANI GROUP",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T22:45:40.248102+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -16740,7 +16817,18 @@
       "version": "7e408f5bfcb9bb68",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-22T03:29:34.600050+00:00"
+      "observed_at": "2026-12-22T03:29:34.600050+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Dabur",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T22:45:40.248102+00:00"
+      }
     },
     {
       "channel": "Equiideas",
