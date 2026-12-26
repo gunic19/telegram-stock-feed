@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T07:51:28.289604+00:00",
+  "updated_at": "2026-12-26T14:35:26.547357+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-25T16:29:05.807898+00:00",
@@ -9850,10 +9850,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138689,
+      "newest_id": 138698,
       "gap_detected": false,
-      "checked_at": "2026-12-26T07:51:28.289604+00:00",
-      "last_success": "2026-12-26T07:51:28.289604+00:00"
+      "checked_at": "2026-12-26T14:35:26.547357+00:00",
+      "last_success": "2026-12-26T14:35:26.547357+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9861,8 +9861,8 @@
       "pages": 1,
       "newest_id": 18630,
       "gap_detected": false,
-      "checked_at": "2026-12-26T07:51:28.289604+00:00",
-      "last_success": "2026-12-26T07:51:28.289604+00:00"
+      "checked_at": "2026-12-26T14:35:26.547357+00:00",
+      "last_success": "2026-12-26T14:35:26.547357+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9870,8 +9870,8 @@
       "pages": 1,
       "newest_id": 45008,
       "gap_detected": false,
-      "checked_at": "2026-12-26T07:51:28.289604+00:00",
-      "last_success": "2026-12-26T07:51:28.289604+00:00"
+      "checked_at": "2026-12-26T14:35:26.547357+00:00",
+      "last_success": "2026-12-26T14:35:26.547357+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9879,8 +9879,8 @@
       "pages": 1,
       "newest_id": 114172,
       "gap_detected": false,
-      "checked_at": "2026-12-26T07:51:28.289604+00:00",
-      "last_success": "2026-12-26T07:51:28.289604+00:00"
+      "checked_at": "2026-12-26T14:35:26.547357+00:00",
+      "last_success": "2026-12-26T14:35:26.547357+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9888,17 +9888,17 @@
       "pages": 1,
       "newest_id": 156083,
       "gap_detected": false,
-      "checked_at": "2026-12-26T07:51:28.289604+00:00",
-      "last_success": "2026-12-26T07:51:28.289604+00:00"
+      "checked_at": "2026-12-26T14:35:26.547357+00:00",
+      "last_success": "2026-12-26T14:35:26.547357+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65978,
+      "newest_id": 65980,
       "gap_detected": false,
-      "checked_at": "2026-12-26T07:51:28.289604+00:00",
-      "last_success": "2026-12-26T07:51:28.289604+00:00"
+      "checked_at": "2026-12-26T14:35:26.547357+00:00",
+      "last_success": "2026-12-26T14:35:26.547357+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9906,8 +9906,8 @@
       "pages": 1,
       "newest_id": 14084,
       "gap_detected": false,
-      "checked_at": "2026-12-26T07:51:28.289604+00:00",
-      "last_success": "2026-12-26T07:51:28.289604+00:00"
+      "checked_at": "2026-12-26T14:35:26.547357+00:00",
+      "last_success": "2026-12-26T14:35:26.547357+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9915,22 +9915,66 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-26T07:51:28.289604+00:00",
+      "checked_at": "2026-12-26T14:35:26.547357+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-26",
-    "requests_today": 2,
+    "requests_today": 3,
     "cooldown_until": null,
-    "last_success": "2026-12-26T07:51:28.289604+00:00",
-    "last_attempt": "2026-12-26T07:51:28.289604+00:00",
+    "last_success": "2026-12-26T14:35:26.547357+00:00",
+    "last_attempt": "2026-12-26T14:35:26.547357+00:00",
     "last_error": null,
-    "pending": 128,
+    "pending": 120,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65980,
+      "posted_at": "2026-12-26T13:57:26+00:00",
+      "excerpt": "🚨 BREAKING: Russia Closes 564 Schools as More Than 1.1 Million Cases of ARVI, Influenza and COVID-19 Are Reported. If it increases then diagnostic stocks may come in focus 👀",
+      "has_media": true,
+      "version": "74b19220bfaa217e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-26T14:35:26.547357+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65979,
+      "posted_at": "2026-12-26T13:55:15+00:00",
+      "excerpt": "🚨 CYBERATTACKS RISING SHARPLY IN INDIA 🇮🇳 Rajasthan Cyberattack Scare: Nearly 160 government websites were taken offline following a suspected ransomware threat. 🖥️ Property registration, e-filing and several other government services were reportedly affected.…",
+      "has_media": true,
+      "version": "4b5bfeaaaac05bab",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-26T14:35:26.547357+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138697,
+      "posted_at": "2026-12-26T13:31:35+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-26T14:35:26.547357+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138696,
+      "posted_at": "2026-12-26T12:49:19+00:00",
+      "excerpt": "🔥 Today's Informative Youtube Video Out ✅ StockPro | WHAT IS THE CHART TRYING TO SAY? [link]",
+      "has_media": false,
+      "version": "6e815d631f8cb7c5",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-26T14:35:26.547357+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 138689,
@@ -16982,7 +17026,18 @@
       "version": "3e230b6be3787c71",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-21T14:57:24.510039+00:00"
+      "observed_at": "2026-12-21T14:57:24.510039+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "NLC INDIA LTD",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T14:35:26.547357+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -17028,7 +17083,18 @@
       "version": "64f3c1ba80f155b1",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-21T14:57:24.510039+00:00"
+      "observed_at": "2026-12-21T14:57:24.510039+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "LG ELECTRONICS INDIA",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T14:35:26.547357+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -17105,7 +17171,18 @@
       "version": "7e51b961020772c9",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-21T14:57:24.510039+00:00"
+      "observed_at": "2026-12-21T14:57:24.510039+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "waareenergy",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T14:35:26.547357+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -17184,7 +17261,18 @@
       "version": "a8c8d6b6de2bb052",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-21T14:57:24.510039+00:00"
+      "observed_at": "2026-12-21T14:57:24.510039+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "TEJAS NETWORKS",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T14:35:26.547357+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -17261,7 +17349,18 @@
       "version": "0cbf3e37599c3361",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-21T14:57:24.510039+00:00"
+      "observed_at": "2026-12-21T14:57:24.510039+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T14:35:26.547357+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -17294,7 +17393,18 @@
       "version": "019d970fea10e127",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-21T14:57:24.510039+00:00"
+      "observed_at": "2026-12-21T14:57:24.510039+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T14:35:26.547357+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -17327,7 +17437,18 @@
       "version": "809960ece1d40960",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-21T14:57:24.510039+00:00"
+      "observed_at": "2026-12-21T14:57:24.510039+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T14:35:26.547357+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -17349,7 +17470,18 @@
       "version": "7e51b961020772c9",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-21T14:57:24.510039+00:00"
+      "observed_at": "2026-12-21T14:57:24.510039+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "waareenergy",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-26T14:35:26.547357+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -31601,72 +31733,6 @@
         "stop_loss": 1870.0,
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-12-16T16:07:58.313044+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113811,
-      "posted_at": "2026-12-14T04:57:55+00:00",
-      "excerpt": "no fresh buying advised",
-      "has_media": false,
-      "version": "51c5e09a0f4a2ffb",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113810,
-      "posted_at": "2026-12-14T04:57:44+00:00",
-      "excerpt": "AVANTI FEEDS BLAST MODE IS ON IN NEGATIVE MARKETS",
-      "has_media": false,
-      "version": "d889596d31410fa4",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65664,
-      "posted_at": "2026-12-14T04:52:56+00:00",
-      "excerpt": "Avanti feed 736 to 814 how huge tgt hits 🎯 Saksoft 153 to 171 how both tgt hitted today Apex frozen given in 325 to 360 in swing Mkt is red but target is done ✅ It was also given for free group but your low knowledge & no guidance spoiled this opportunity Think why you can't make money",
-      "has_media": true,
-      "version": "f3879073ea822bef",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-17T10:13:38.003993+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44803,
-      "posted_at": "2026-12-14T04:51:08+00:00",
-      "excerpt": "📊 BUZZING STOCKS 📅 14 DECEMBER 2026 🔹 Sun Pharma: Shares करीब 2% चढ़े। Organon acquisition से मिलने वाले potential synergy benefits पर फोकस। 🔹 Poonawalla Fincorp: करीब 50 लाख shares का Block Deal हुआ। इसके बाद stock 1% से ज्यादा चढ़ा। 🔹 Black Box: US Data Centre Project के लिए $500 Million+ का order मिलने के बाद shares 3.5% उछले। 🔹 Patanjali Foods: Shares करीब 4% चढ़े। Board 16 December को Buyback Proposal पर विचार करेगा। 🔹 HDFC Life: IRDAI ने ICICI Prudential Mutual Fund को 9.95% तक stake acquire करने की मंजूरी दी। Shares 1.5% चढ़े। 🔹 NLC India: Subsidiary ने SJVN के साथ Haryana में 265 MW / 530 MWh Battery Storage Project के लिए agreement किया। Contract period 12 साल है। 🔹 Prestige Estates",
-      "has_media": false,
-      "version": "ac5530315742c015",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-17T16:43:07.815924+00:00"
       }
     }
   ]
