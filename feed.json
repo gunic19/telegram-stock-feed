@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T02:00:15.594728+00:00",
+  "updated_at": "2026-12-27T08:41:38.837181+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-26T19:05:37.075614+00:00",
@@ -9850,10 +9850,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138702,
+      "newest_id": 138710,
       "gap_detected": false,
-      "checked_at": "2026-12-27T02:00:15.594728+00:00",
-      "last_success": "2026-12-27T02:00:15.594728+00:00"
+      "checked_at": "2026-12-27T08:41:38.837181+00:00",
+      "last_success": "2026-12-27T08:41:38.837181+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9861,8 +9861,8 @@
       "pages": 1,
       "newest_id": 18630,
       "gap_detected": false,
-      "checked_at": "2026-12-27T02:00:15.594728+00:00",
-      "last_success": "2026-12-27T02:00:15.594728+00:00"
+      "checked_at": "2026-12-27T08:41:38.837181+00:00",
+      "last_success": "2026-12-27T08:41:38.837181+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9870,17 +9870,17 @@
       "pages": 1,
       "newest_id": 45008,
       "gap_detected": false,
-      "checked_at": "2026-12-27T02:00:15.594728+00:00",
-      "last_success": "2026-12-27T02:00:15.594728+00:00"
+      "checked_at": "2026-12-27T08:41:38.837181+00:00",
+      "last_success": "2026-12-27T08:41:38.837181+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 114172,
+      "newest_id": 114176,
       "gap_detected": false,
-      "checked_at": "2026-12-27T02:00:15.594728+00:00",
-      "last_success": "2026-12-27T02:00:15.594728+00:00"
+      "checked_at": "2026-12-27T08:41:38.837181+00:00",
+      "last_success": "2026-12-27T08:41:38.837181+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9888,8 +9888,8 @@
       "pages": 1,
       "newest_id": 156083,
       "gap_detected": false,
-      "checked_at": "2026-12-27T02:00:15.594728+00:00",
-      "last_success": "2026-12-27T02:00:15.594728+00:00"
+      "checked_at": "2026-12-27T08:41:38.837181+00:00",
+      "last_success": "2026-12-27T08:41:38.837181+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9897,8 +9897,8 @@
       "pages": 1,
       "newest_id": 65981,
       "gap_detected": false,
-      "checked_at": "2026-12-27T02:00:15.594728+00:00",
-      "last_success": "2026-12-27T02:00:15.594728+00:00"
+      "checked_at": "2026-12-27T08:41:38.837181+00:00",
+      "last_success": "2026-12-27T08:41:38.837181+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9906,8 +9906,8 @@
       "pages": 1,
       "newest_id": 14084,
       "gap_detected": false,
-      "checked_at": "2026-12-27T02:00:15.594728+00:00",
-      "last_success": "2026-12-27T02:00:15.594728+00:00"
+      "checked_at": "2026-12-27T08:41:38.837181+00:00",
+      "last_success": "2026-12-27T08:41:38.837181+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9915,22 +9915,88 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-27T02:00:15.594728+00:00",
+      "checked_at": "2026-12-27T08:41:38.837181+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-27",
-    "requests_today": 1,
+    "requests_today": 2,
     "cooldown_until": null,
-    "last_success": "2026-12-27T02:00:15.594728+00:00",
-    "last_attempt": "2026-12-27T02:00:15.594728+00:00",
+    "last_success": "2026-12-27T08:41:38.837181+00:00",
+    "last_attempt": "2026-12-27T08:41:38.837181+00:00",
     "last_error": null,
-    "pending": 98,
+    "pending": 90,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "Equiideas",
+      "message_id": 114176,
+      "posted_at": "2026-12-27T08:08:55+00:00",
+      "excerpt": "MY BIG TAKE ... HOSPITAL STOCKS ARE THE NEXT = RARE EARTH METAL TYPE OF STOCKS Every dip an opportunity of investment Rational for above ... 💊 Growing Population ... 💊 Limited players and listed hospital stocks 💊 Big Corporates slowly and gradually expanding…",
+      "has_media": false,
+      "version": "6009b3ac264b8d59",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-27T08:41:38.837181+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138710,
+      "posted_at": "2026-12-27T08:05:17+00:00",
+      "excerpt": "We had a wonderful introductory class, You Can Still Register for MASTER TRADER CORSE—Admissions will be closed after today!. 💡 Are You Ready to learn trading & investing in a structured & practical way? 🎯 What You Will Get In Master Trader Course: ✅ 6-7 Months of LIVE Interactive Classes ✅ 10 Months of Dedicated Stock Selection Training ✅ Separate Learning for Equity, F&O and Commodities ✅ 7-9 Expert Mentors — each a specialist in their domain ✅ Dedicated Support Team — you will never feel stuck or alone 👑 Who Is This Course For? 👉 Anyone who wants to trade and invest correctly 👉 People who are tired of guesswork and random tips 👉 Those who want to think and trade like institutions 👉 Anyone",
+      "has_media": false,
+      "version": "6516834b6f43d13d",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-27T08:41:38.837181+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138709,
+      "posted_at": "2026-12-27T08:05:15+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2026-12-27T08:41:38.837181+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114175,
+      "posted_at": "2026-12-27T04:40:42+00:00",
+      "excerpt": "🎄 AVANTI FEEDS 🎄 Stock trading in range 780 to 830/40....needs to break above 846/52 then can see 865/72/880 and once 888/92 crossed 908/16/24/30+ possible 🎄 Downside 780/65 broken can see 752/43/36/28/22/714 Interesting Days ahead 😎",
+      "has_media": true,
+      "version": "056c810876e5d8e9",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-27T08:41:38.837181+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114174,
+      "posted_at": "2026-12-27T04:12:19+00:00",
+      "excerpt": "Enjoy your Sunday ☺️",
+      "has_media": false,
+      "version": "2e2d6b86b696ace0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-27T08:41:38.837181+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114173,
+      "posted_at": "2026-12-27T04:12:15+00:00",
+      "excerpt": "Suprabhat 🌅 investors 🙏 💐",
+      "has_media": false,
+      "version": "246f7ef470dda864",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-27T08:41:38.837181+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65981,
@@ -15762,7 +15828,18 @@
       "version": "6df242a365ff9807",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-22T10:43:54.470115+00:00"
+      "observed_at": "2026-12-22T10:43:54.470115+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "INTEGRIS MEDTECH LIMITED",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T08:41:38.837181+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -15773,7 +15850,18 @@
       "version": "784bc0b65b73746d",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-22T10:43:54.470115+00:00"
+      "observed_at": "2026-12-22T10:43:54.470115+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Astral",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T08:41:38.837181+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -15817,7 +15905,18 @@
       "version": "4d49391af1661fe1",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-22T10:43:54.470115+00:00"
+      "observed_at": "2026-12-22T10:43:54.470115+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T08:41:38.837181+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -15828,7 +15927,18 @@
       "version": "a68c359d77095a1e",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-22T10:43:54.470115+00:00"
+      "observed_at": "2026-12-22T10:43:54.470115+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T08:41:38.837181+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -15850,7 +15960,18 @@
       "version": "0e87fd7694a076bc",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-22T10:43:54.470115+00:00"
+      "observed_at": "2026-12-22T10:43:54.470115+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "TONBO IMAGING INDIA LTD",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T08:41:38.837181+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -15861,7 +15982,18 @@
       "version": "d8ee70479784c0a3",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-22T10:43:54.470115+00:00"
+      "observed_at": "2026-12-22T10:43:54.470115+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "SOCIAL WORTH TECHNOLOGIES LTD",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T08:41:38.837181+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -15883,7 +16015,18 @@
       "version": "bc59f4f513779176",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-22T10:43:54.470115+00:00"
+      "observed_at": "2026-12-22T10:43:54.470115+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T08:41:38.837181+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -15916,7 +16059,18 @@
       "version": "784bc0b65b73746d",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-22T10:43:54.470115+00:00"
+      "observed_at": "2026-12-22T10:43:54.470115+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Astral",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T08:41:38.837181+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -31895,83 +32049,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-12-16T05:16:10.105112+00:00"
       }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65669,
-      "posted_at": "2026-12-14T05:23:37+00:00",
-      "excerpt": "What's app, Instagram, Facebook all down 👇 Microsoft was down IndiGo was down Kotak Bank was down HDFC bank was down Cyberattack picking up every server I m disappointed you missed our cybersecurity stock theme 🥸",
-      "has_media": false,
-      "version": "7123c840d9975eb5",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44805,
-      "posted_at": "2026-12-14T05:22:42+00:00",
-      "excerpt": "🚀 LALBABA ENGINEERING IPO 📅 14 DECEMBER 2026 📊 IPO SUBSCRIPTION STATUS 🔹 Overall Subscription: 2.64 Times 🔹 NII Category: 5.56 Times 🔹 Retail Category: 2.30 Times 💰 IPO DETAILS • Issue Size: ₹967 Cr • Price Band: ₹400–422 per share • Fresh Issue: ₹680 Cr • Offer for Sale: ₹287 Cr 📌 UTILISATION OF FUNDS 🔹 ₹265 Cr – Haldia Manufacturing Facility Expansion. 🔹 ₹250 Cr – Existing Debt Repayment. 📅 IPO Closing: 14 December 2026 📅 Expected Listing: 17 December 2026 (BSE & NSE) 📈 FY26 FINANCIALS • Revenue: ₹1,093.73 Cr • Net Profit: ₹71.36 Cr Source: Moneycontrol",
-      "has_media": false,
-      "version": "22c33b0860518143",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "LALBABA ENGINEERING",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-17T10:13:38.003993+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65668,
-      "posted_at": "2026-12-14T05:19:44+00:00",
-      "excerpt": "What's app, Instagram, Facebook all down 👇 Microsoft was down IndiGo was down Kotak Bank was down HDFC bank was down Cyberattack picking up every server I m disappointed you missed our cybersecurity stock theme 🥸",
-      "has_media": true,
-      "version": "970f61d44d18cf0b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113813,
-      "posted_at": "2026-12-14T05:16:15+00:00",
-      "excerpt": "strong reversal in gokex from days low now",
-      "has_media": false,
-      "version": "d533e152568ebaac",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65667,
-      "posted_at": "2026-12-14T05:10:04+00:00",
-      "excerpt": "Rolex Ring 188 accumulation Support 182 Upside 196-200++ Today's high was 196",
-      "has_media": false,
-      "version": "7241f75a55dcbfb4",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44804,
-      "posted_at": "2026-12-14T05:07:45+00:00",
-      "excerpt": "📊 MOMENTUM STOCKS IN ACTION 📅 14 DECEMBER 2026 🟢 TOP GAINERS 🔹 Laxmi Cotspin: Shares ₹12.88 पर 10.09% उछले और Upper Circuit पर बंद हुए। 🔹 Nandan Denim: Shares ₹2.58 पर 6.17% चढ़े। 🔹 Blue Coast: Shares ₹22.35 पर 4.93% बढ़े। 🔴 TOP LOSERS 🔹 Sundrex Oil: 8.26% गिरकर ₹28 पर पहुंचा। 🔹 Mask Investment: 5.32% गिरकर ₹127.05 पर आया। 🔹 Morarjee Textiles: 4.52% गिरकर ₹5.07 पर पहुंचा। 📌 OTHER STOCK ACTION • Upper Circuit: Shri Keshav Cements, Madhucon Projects और Laxmi Cotspin. • Lower Circuit: E2E Networks, Raymond और ESDS Software. • EIH, Angel One, UNO Minda, Bosch और Axis Bank सहित कई stocks ने 52-Week High बनाया। Source: Moneycontrol",
-      "has_media": false,
-      "version": "76a2864b9e04dc9f",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
     }
   ]
 }
