@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T15:44:33.073567+00:00",
+  "updated_at": "2026-12-27T20:12:24.313092+00:00",
   "catalog": {
     "state": "ok",
-    "fetched_at": "2026-12-26T19:05:37.075614+00:00",
+    "fetched_at": "2026-12-27T20:12:24.313092+00:00",
     "source": "NSE EQUITY_L.csv EQ series",
     "stocks": [
       {
@@ -9850,10 +9850,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138720,
+      "newest_id": 138721,
       "gap_detected": false,
-      "checked_at": "2026-12-27T15:44:33.073567+00:00",
-      "last_success": "2026-12-27T15:44:33.073567+00:00"
+      "checked_at": "2026-12-27T20:12:24.313092+00:00",
+      "last_success": "2026-12-27T20:12:24.313092+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9861,8 +9861,8 @@
       "pages": 1,
       "newest_id": 18630,
       "gap_detected": false,
-      "checked_at": "2026-12-27T15:44:33.073567+00:00",
-      "last_success": "2026-12-27T15:44:33.073567+00:00"
+      "checked_at": "2026-12-27T20:12:24.313092+00:00",
+      "last_success": "2026-12-27T20:12:24.313092+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9870,8 +9870,8 @@
       "pages": 1,
       "newest_id": 45008,
       "gap_detected": false,
-      "checked_at": "2026-12-27T15:44:33.073567+00:00",
-      "last_success": "2026-12-27T15:44:33.073567+00:00"
+      "checked_at": "2026-12-27T20:12:24.313092+00:00",
+      "last_success": "2026-12-27T20:12:24.313092+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9879,8 +9879,8 @@
       "pages": 1,
       "newest_id": 114176,
       "gap_detected": false,
-      "checked_at": "2026-12-27T15:44:33.073567+00:00",
-      "last_success": "2026-12-27T15:44:33.073567+00:00"
+      "checked_at": "2026-12-27T20:12:24.313092+00:00",
+      "last_success": "2026-12-27T20:12:24.313092+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9888,17 +9888,17 @@
       "pages": 1,
       "newest_id": 156084,
       "gap_detected": false,
-      "checked_at": "2026-12-27T15:44:33.073567+00:00",
-      "last_success": "2026-12-27T15:44:33.073567+00:00"
+      "checked_at": "2026-12-27T20:12:24.313092+00:00",
+      "last_success": "2026-12-27T20:12:24.313092+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 65994,
+      "newest_id": 65998,
       "gap_detected": false,
-      "checked_at": "2026-12-27T15:44:33.073567+00:00",
-      "last_success": "2026-12-27T15:44:33.073567+00:00"
+      "checked_at": "2026-12-27T20:12:24.313092+00:00",
+      "last_success": "2026-12-27T20:12:24.313092+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9906,8 +9906,8 @@
       "pages": 1,
       "newest_id": 14087,
       "gap_detected": false,
-      "checked_at": "2026-12-27T15:44:33.073567+00:00",
-      "last_success": "2026-12-27T15:44:33.073567+00:00"
+      "checked_at": "2026-12-27T20:12:24.313092+00:00",
+      "last_success": "2026-12-27T20:12:24.313092+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9915,22 +9915,55 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-27T15:44:33.073567+00:00",
+      "checked_at": "2026-12-27T20:12:24.313092+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-27",
-    "requests_today": 3,
+    "requests_today": 4,
     "cooldown_until": null,
-    "last_success": "2026-12-27T15:44:33.073567+00:00",
-    "last_attempt": "2026-12-27T15:44:33.073567+00:00",
+    "last_success": "2026-12-27T20:12:24.313092+00:00",
+    "last_attempt": "2026-12-27T20:12:24.313092+00:00",
     "last_error": null,
-    "pending": 82,
+    "pending": 74,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65998,
+      "posted_at": "2026-12-27T17:44:30+00:00",
+      "excerpt": "🚨 BIG UP ANNOUNCEMENT for Healthcare segment. UP CM Yogi Adityanath announces removal of the 6-member limit for Ayushman Bharat, potentially expanding ₹5 lakh annual health coverage to more residents. 🔥 📊 UP already has ~9.57 Cr beneficiaries & 6,465+ empanelled hospitals. 📈 Positive for hospital stocks over the long term as the beneficiary base could expand.",
+      "has_media": false,
+      "version": "6b0f92c926f3198b",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-27T20:12:24.313092+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65997,
+      "posted_at": "2026-12-27T17:00:10+00:00",
+      "excerpt": "Eagle Eyes Market Analysis by Arpit SEBI ®️ – Market opportunities for upcoming months & 2027 view",
+      "has_media": true,
+      "version": "8dbe6905d21b455a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-27T20:12:24.313092+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 65996,
+      "posted_at": "2026-12-27T15:52:10+00:00",
+      "excerpt": "Now Cyberattack on Jio payment bank & stolen around 3.6 crore rupees. Keep some cash at home for emergency 👍",
+      "has_media": false,
+      "version": "4e0a97449c20824c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-27T20:12:24.313092+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 65994,
@@ -13081,7 +13114,18 @@
       "version": "626f8a323181098b",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "Union bank",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T20:12:24.313092+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -13092,7 +13136,18 @@
       "version": "f5ad37ecc1868306",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "Manappuram",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T20:12:24.313092+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -13147,7 +13202,18 @@
       "version": "9420e3b0d039edf3",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "Shukra Medtech",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T20:12:24.313092+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -13169,7 +13235,18 @@
       "version": "ca723be6445709e2",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "AEGISLOG",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T20:12:24.313092+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -13180,7 +13257,18 @@
       "version": "0cc99b624070c451",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "AEROFLEX IND",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T20:12:24.313092+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -13191,7 +13279,18 @@
       "version": "0cc99b624070c451",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "AEROFLEX IND",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T20:12:24.313092+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -14859,7 +14958,18 @@
       "version": "d95d1f58558c136a",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-23T02:52:19.981430+00:00"
+      "observed_at": "2026-12-23T02:52:19.981430+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T20:12:24.313092+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -14881,7 +14991,18 @@
       "version": "c4f956dc1071b58d",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-23T02:52:19.981430+00:00"
+      "observed_at": "2026-12-23T02:52:19.981430+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-27T20:12:24.313092+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -31995,50 +32116,6 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113814,
-      "posted_at": "2026-12-14T06:31:01+00:00",
-      "excerpt": "PNB, SBI, other PSU bank shares fall up to 4.5% as SC revises pension norms of retired govt bank officials [link]",
-      "has_media": false,
-      "version": "bef1fa44fadf4d86",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65672,
-      "posted_at": "2026-12-14T06:19:18+00:00",
-      "excerpt": "What's app, Instagram, Facebook all down 👇 Microsoft was down IndiGo was down Kotak Bank was down HDFC bank was down Cyberattack picking up every server I m disappointed you missed our cybersecurity stock theme 🥸",
-      "has_media": false,
-      "version": "7123c840d9975eb5",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44808,
-      "posted_at": "2026-12-14T06:14:30+00:00",
-      "excerpt": "🏦 PSU BANK STOCKS UNDER PRESSURE 📅 14 DECEMBER 2026 🔻 Record Rally के बाद PSU Bank Stocks में Profit Booking देखने को मिली। Nifty PSU Bank Index करीब 2% गिरा। 📉 STOCK PERFORMANCE 🔹 Union Bank: करीब 4% गिरा। 🔹 PNB: 2–3% नीचे। 🔹 Canara Bank: 2–3% नीचे। 🔹 Bank of Maharashtra: 2–3% नीचे। 🔹 Bank of India: 2–3% नीचे। 🔹 SBI और Bank of Baroda: 1% से ज्यादा गिरे। 📌 WHY IN FOCUS? 🔹 Supreme Court ने PSU Banks को करीब 8 लाख retired employees की Pension Update करने का निर्देश दिया। 🔹 RBI और Government Pensioners के समान agreed formula के तहत revised pension और arrears का भुगतान करना होगा। 🔹 Pension Arrears की calculation 1 March 2019 से होगी। 🔹 Banks को इस order का पालन करने के लिए 3 महीने का समय दिया गय",
-      "has_media": false,
-      "version": "152a866131e9f3b3",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-14T14:33:15.432597+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-17T03:20:38.596243+00:00"
-      }
     }
   ]
 }
