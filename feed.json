@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T20:12:24.313092+00:00",
+  "updated_at": "2026-12-28T00:02:09.448839+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-27T20:12:24.313092+00:00",
@@ -9852,8 +9852,8 @@
       "pages": 1,
       "newest_id": 138721,
       "gap_detected": false,
-      "checked_at": "2026-12-27T20:12:24.313092+00:00",
-      "last_success": "2026-12-27T20:12:24.313092+00:00"
+      "checked_at": "2026-12-28T00:02:09.448839+00:00",
+      "last_success": "2026-12-28T00:02:09.448839+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9861,8 +9861,8 @@
       "pages": 1,
       "newest_id": 18630,
       "gap_detected": false,
-      "checked_at": "2026-12-27T20:12:24.313092+00:00",
-      "last_success": "2026-12-27T20:12:24.313092+00:00"
+      "checked_at": "2026-12-28T00:02:09.448839+00:00",
+      "last_success": "2026-12-28T00:02:09.448839+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9870,8 +9870,8 @@
       "pages": 1,
       "newest_id": 45008,
       "gap_detected": false,
-      "checked_at": "2026-12-27T20:12:24.313092+00:00",
-      "last_success": "2026-12-27T20:12:24.313092+00:00"
+      "checked_at": "2026-12-28T00:02:09.448839+00:00",
+      "last_success": "2026-12-28T00:02:09.448839+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9879,8 +9879,8 @@
       "pages": 1,
       "newest_id": 114176,
       "gap_detected": false,
-      "checked_at": "2026-12-27T20:12:24.313092+00:00",
-      "last_success": "2026-12-27T20:12:24.313092+00:00"
+      "checked_at": "2026-12-28T00:02:09.448839+00:00",
+      "last_success": "2026-12-28T00:02:09.448839+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9888,8 +9888,8 @@
       "pages": 1,
       "newest_id": 156084,
       "gap_detected": false,
-      "checked_at": "2026-12-27T20:12:24.313092+00:00",
-      "last_success": "2026-12-27T20:12:24.313092+00:00"
+      "checked_at": "2026-12-28T00:02:09.448839+00:00",
+      "last_success": "2026-12-28T00:02:09.448839+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9897,8 +9897,8 @@
       "pages": 1,
       "newest_id": 65998,
       "gap_detected": false,
-      "checked_at": "2026-12-27T20:12:24.313092+00:00",
-      "last_success": "2026-12-27T20:12:24.313092+00:00"
+      "checked_at": "2026-12-28T00:02:09.448839+00:00",
+      "last_success": "2026-12-28T00:02:09.448839+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9906,8 +9906,8 @@
       "pages": 1,
       "newest_id": 14087,
       "gap_detected": false,
-      "checked_at": "2026-12-27T20:12:24.313092+00:00",
-      "last_success": "2026-12-27T20:12:24.313092+00:00"
+      "checked_at": "2026-12-28T00:02:09.448839+00:00",
+      "last_success": "2026-12-28T00:02:09.448839+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9915,18 +9915,18 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-27T20:12:24.313092+00:00",
+      "checked_at": "2026-12-28T00:02:09.448839+00:00",
       "last_success": null
     }
   },
   "ai_status": {
-    "day_utc": "2026-12-27",
-    "requests_today": 4,
+    "day_utc": "2026-12-28",
+    "requests_today": 1,
     "cooldown_until": null,
-    "last_success": "2026-12-27T20:12:24.313092+00:00",
-    "last_attempt": "2026-12-27T20:12:24.313092+00:00",
+    "last_success": "2026-12-28T00:02:09.448839+00:00",
+    "last_attempt": "2026-12-28T00:02:09.448839+00:00",
     "last_error": null,
-    "pending": 74,
+    "pending": 66,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
@@ -13301,7 +13301,18 @@
       "version": "c2ec0fb62db9c769",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "AEROFLEX IND",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-28T00:02:09.448839+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -13358,7 +13369,18 @@
       "version": "99587c985576d236",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-28T00:02:09.448839+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -13483,7 +13505,18 @@
       "version": "eea03472dfdc3c28",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "NAM INDIA",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 968.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-28T00:02:09.448839+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -13542,7 +13575,18 @@
       "version": "a1a53339160b14f9",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "SOCIAL WORTH TECHNOLOGIES LTD",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-28T00:02:09.448839+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -13597,7 +13641,18 @@
       "version": "190ec6f10e26cec8",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "OYO",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-28T00:02:09.448839+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -13652,7 +13707,18 @@
       "version": "4003d4d7efdfcaf5",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-28T00:02:09.448839+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -13674,7 +13740,18 @@
       "version": "824549e7c76a9c07",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "Manappuram",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-28T00:02:09.448839+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -13707,7 +13784,18 @@
       "version": "53f1b79367dd4014",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "TEMPSENS INSTRUMENTS INDIA LIMITED",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-28T00:02:09.448839+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
