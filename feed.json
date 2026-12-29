@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T16:25:04.603906+00:00",
+  "updated_at": "2026-12-29T00:47:02.953299+00:00",
   "catalog": {
     "state": "ok",
-    "fetched_at": "2026-12-27T20:12:24.313092+00:00",
+    "fetched_at": "2026-12-29T00:47:02.953299+00:00",
     "source": "NSE EQUITY_L.csv EQ series",
     "stocks": [
       {
@@ -443,6 +443,10 @@
         "name": "Alivus Life Sciences Limited"
       },
       {
+        "sym": "ALKALI",
+        "name": "Alkali Metals Limited"
+      },
+      {
         "sym": "ALKEM",
         "name": "Alkem Laboratories Limited"
       },
@@ -461,6 +465,10 @@
       {
         "sym": "ALLTIME",
         "name": "All Time Plastics Limited"
+      },
+      {
+        "sym": "ALMONDZ",
+        "name": "Almondz Global Securities Limited"
       },
       {
         "sym": "ALOKINDS",
@@ -557,6 +565,10 @@
       {
         "sym": "ANIKINDS",
         "name": "Anik Industries Limited"
+      },
+      {
+        "sym": "ANJALILAB",
+        "name": "Anjali LabTech Limited"
       },
       {
         "sym": "ANMOL",
@@ -869,10 +881,6 @@
       {
         "sym": "ASTRAZEN",
         "name": "AstraZeneca Pharma India Limited"
-      },
-      {
-        "sym": "ATALREAL",
-        "name": "Atal Realtech Limited"
       },
       {
         "sym": "ATAM",
@@ -1463,6 +1471,10 @@
         "name": "BN Agrochem Limited"
       },
       {
+        "sym": "BODALCHEM",
+        "name": "Bodal Chemicals Limited"
+      },
+      {
         "sym": "BOHRAIND",
         "name": "Bohra Industries Limited"
       },
@@ -1945,6 +1957,10 @@
       {
         "sym": "CORDELIA",
         "name": "Waterways Leisure Tourism Limited"
+      },
+      {
+        "sym": "CORDSCABLE",
+        "name": "Cords Cable Industries Limited"
       },
       {
         "sym": "COROMANDEL",
@@ -4175,6 +4191,10 @@
         "name": "IRM Energy Limited"
       },
       {
+        "sym": "ISFT",
+        "name": "Intrasoft Technologies Limited"
+      },
+      {
         "sym": "ISGEC",
         "name": "Isgec Heavy Engineering Limited"
       },
@@ -5347,6 +5367,10 @@
         "name": "Mangalam Organics Limited"
       },
       {
+        "sym": "MANUGRAPH",
+        "name": "Manugraph India Limited"
+      },
+      {
         "sym": "MANYAVAR",
         "name": "Vedant Fashions Limited"
       },
@@ -5589,6 +5613,10 @@
       {
         "sym": "MITSU",
         "name": "Mitsu Chem Plast Limited"
+      },
+      {
+        "sym": "MITTAL",
+        "name": "Mittal Life Style Limited"
       },
       {
         "sym": "MKEXIM",
@@ -8847,6 +8875,10 @@
         "name": "Tilaknagar Industries Limited"
       },
       {
+        "sym": "TIERAMET",
+        "name": "Tieramet Limited"
+      },
+      {
         "sym": "TIGERLOGS",
         "name": "Tiger Logistics (India) Limited"
       },
@@ -8857,6 +8889,10 @@
       {
         "sym": "TIINDIA",
         "name": "Tube Investments of India Limited"
+      },
+      {
+        "sym": "TIJARIA",
+        "name": "Tijaria Polypipes Limited"
       },
       {
         "sym": "TIL",
@@ -9089,6 +9125,10 @@
       {
         "sym": "UBL",
         "name": "United Breweries Limited"
+      },
+      {
+        "sym": "UCAL",
+        "name": "UCAL LIMITED"
       },
       {
         "sym": "UCOBANK",
@@ -9469,6 +9509,10 @@
       {
         "sym": "VISACHROME",
         "name": "VISA Chrome Limited"
+      },
+      {
+        "sym": "VISAKAIND",
+        "name": "Visaka Industries Limited"
       },
       {
         "sym": "VISHAL",
@@ -9852,8 +9896,8 @@
       "pages": 1,
       "newest_id": 138767,
       "gap_detected": false,
-      "checked_at": "2026-12-28T16:25:04.603906+00:00",
-      "last_success": "2026-12-28T16:25:04.603906+00:00"
+      "checked_at": "2026-12-29T00:47:02.953299+00:00",
+      "last_success": "2026-12-29T00:47:02.953299+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9861,8 +9905,8 @@
       "pages": 1,
       "newest_id": 18633,
       "gap_detected": false,
-      "checked_at": "2026-12-28T16:25:04.603906+00:00",
-      "last_success": "2026-12-28T16:25:04.603906+00:00"
+      "checked_at": "2026-12-29T00:47:02.953299+00:00",
+      "last_success": "2026-12-29T00:47:02.953299+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9870,8 +9914,8 @@
       "pages": 1,
       "newest_id": 45030,
       "gap_detected": false,
-      "checked_at": "2026-12-28T16:25:04.603906+00:00",
-      "last_success": "2026-12-28T16:25:04.603906+00:00"
+      "checked_at": "2026-12-29T00:47:02.953299+00:00",
+      "last_success": "2026-12-29T00:47:02.953299+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9879,17 +9923,17 @@
       "pages": 1,
       "newest_id": 114202,
       "gap_detected": false,
-      "checked_at": "2026-12-28T16:25:04.603906+00:00",
-      "last_success": "2026-12-28T16:25:04.603906+00:00"
+      "checked_at": "2026-12-29T00:47:02.953299+00:00",
+      "last_success": "2026-12-29T00:47:02.953299+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 156109,
+      "newest_id": 156110,
       "gap_detected": false,
-      "checked_at": "2026-12-28T16:25:04.603906+00:00",
-      "last_success": "2026-12-28T16:25:04.603906+00:00"
+      "checked_at": "2026-12-29T00:47:02.953299+00:00",
+      "last_success": "2026-12-29T00:47:02.953299+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9897,8 +9941,8 @@
       "pages": 1,
       "newest_id": 66015,
       "gap_detected": false,
-      "checked_at": "2026-12-28T16:25:04.603906+00:00",
-      "last_success": "2026-12-28T16:25:04.603906+00:00"
+      "checked_at": "2026-12-29T00:47:02.953299+00:00",
+      "last_success": "2026-12-29T00:47:02.953299+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9906,8 +9950,8 @@
       "pages": 1,
       "newest_id": 14104,
       "gap_detected": false,
-      "checked_at": "2026-12-28T16:25:04.603906+00:00",
-      "last_success": "2026-12-28T16:25:04.603906+00:00"
+      "checked_at": "2026-12-29T00:47:02.953299+00:00",
+      "last_success": "2026-12-29T00:47:02.953299+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9915,22 +9959,33 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-28T16:25:04.603906+00:00",
+      "checked_at": "2026-12-29T00:47:02.953299+00:00",
       "last_success": null
     }
   },
   "ai_status": {
-    "day_utc": "2026-12-28",
-    "requests_today": 3,
+    "day_utc": "2026-12-29",
+    "requests_today": 1,
     "cooldown_until": null,
-    "last_success": "2026-12-28T16:25:04.603906+00:00",
-    "last_attempt": "2026-12-28T16:25:04.603906+00:00",
+    "last_success": "2026-12-29T00:47:02.953299+00:00",
+    "last_attempt": "2026-12-29T00:47:02.953299+00:00",
     "last_error": null,
-    "pending": 86,
+    "pending": 78,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 156110,
+      "posted_at": "2026-12-28T18:30:53+00:00",
+      "excerpt": "Stock Gainers (SEBI REGISTERED) ⭐️ Live Analysis of 28th DEC 1. OPTION ANALYSIS PAYTM 1600CE 14 TO made high 16.65 🔥 2.STOCK FUTURE & EQUITY CASH ANALYSIS SMT 658 TO made high 666 🔥 URBAN COMPANY 201 TO 201.91 Note: Those who are tracking our Live Analysis please read our disclaimer Focus On the Right Analysis FOR PRIME  MEMBERSHIP PING @SG005 ✔️",
+      "has_media": false,
+      "version": "5dd3a0624e8d76b9",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-29T00:47:02.953299+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 138767,
@@ -10129,7 +10184,18 @@
       "symbol_candidate": "COM",
       "stop_loss": 980.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-28T16:25:04.603906+00:00"
+      "observed_at": "2026-12-28T16:25:04.603906+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "SONA COM",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 980.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-29T00:47:02.953299+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -11106,7 +11172,18 @@
       "symbol_candidate": "ENGINEERING",
       "stop_loss": 480.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-28T06:04:42.910440+00:00"
+      "observed_at": "2026-12-28T06:04:42.910440+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "HARSHA ENGINEERING",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 480.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-29T00:47:02.953299+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -11119,7 +11196,18 @@
       "symbol_candidate": "RAMKY",
       "stop_loss": 350.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-28T06:04:42.910440+00:00"
+      "observed_at": "2026-12-28T06:04:42.910440+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "RANKY INFRA (RAMKY)",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 350.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-29T00:47:02.953299+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -11154,7 +11242,18 @@
       "symbol_candidate": "RAMKY",
       "stop_loss": 350.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-28T06:04:42.910440+00:00"
+      "observed_at": "2026-12-28T06:04:42.910440+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "RANKY INFRA (RAMKY)",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 350.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-29T00:47:02.953299+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -15802,7 +15901,18 @@
       "version": "8bcaae5f0632b19a",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "NAM INDIA (NAM_INDIA)",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 968.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-29T00:47:02.953299+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -15813,7 +15923,18 @@
       "version": "f72fe7faa6cfeaee",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "Nifty",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-29T00:47:02.953299+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -15824,7 +15945,18 @@
       "version": "d047f1f02c95efec",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-29T00:47:02.953299+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -15868,7 +16000,18 @@
       "version": "4d49391af1661fe1",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-23T09:49:41.822190+00:00"
+      "observed_at": "2026-12-23T09:49:41.822190+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-29T00:47:02.953299+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -31967,17 +32110,6 @@
       "excerpt": "India US deal done , tariff was 50% last year now 17% , few sector have 0 tariff",
       "has_media": true,
       "version": "e197ea88bb84d842",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-15T11:40:21.789728+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113843,
-      "posted_at": "2026-12-15T04:09:47+00:00",
-      "excerpt": "SRF ... KEY CHEMICAL COMPANY TO GAIN AS THEY ARE US CENTRIC",
-      "has_media": false,
-      "version": "e467512bd721c397",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-15T11:40:21.789728+00:00"
