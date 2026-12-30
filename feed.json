@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T17:37:42.445202+00:00",
+  "updated_at": "2026-12-30T22:59:10.799397+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-30T02:48:36.661485+00:00",
@@ -9908,8 +9908,8 @@
       "pages": 1,
       "newest_id": 138855,
       "gap_detected": false,
-      "checked_at": "2026-12-30T17:37:42.445202+00:00",
-      "last_success": "2026-12-30T17:37:42.445202+00:00"
+      "checked_at": "2026-12-30T22:59:10.799397+00:00",
+      "last_success": "2026-12-30T22:59:10.799397+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9917,8 +9917,8 @@
       "pages": 1,
       "newest_id": 18637,
       "gap_detected": false,
-      "checked_at": "2026-12-30T17:37:42.445202+00:00",
-      "last_success": "2026-12-30T17:37:42.445202+00:00"
+      "checked_at": "2026-12-30T22:59:10.799397+00:00",
+      "last_success": "2026-12-30T22:59:10.799397+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9926,8 +9926,8 @@
       "pages": 1,
       "newest_id": 45074,
       "gap_detected": false,
-      "checked_at": "2026-12-30T17:37:42.445202+00:00",
-      "last_success": "2026-12-30T17:37:42.445202+00:00"
+      "checked_at": "2026-12-30T22:59:10.799397+00:00",
+      "last_success": "2026-12-30T22:59:10.799397+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9935,8 +9935,8 @@
       "pages": 1,
       "newest_id": 114260,
       "gap_detected": false,
-      "checked_at": "2026-12-30T17:37:42.445202+00:00",
-      "last_success": "2026-12-30T17:37:42.445202+00:00"
+      "checked_at": "2026-12-30T22:59:10.799397+00:00",
+      "last_success": "2026-12-30T22:59:10.799397+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9944,8 +9944,8 @@
       "pages": 1,
       "newest_id": 156182,
       "gap_detected": false,
-      "checked_at": "2026-12-30T17:37:42.445202+00:00",
-      "last_success": "2026-12-30T17:37:42.445202+00:00"
+      "checked_at": "2026-12-30T22:59:10.799397+00:00",
+      "last_success": "2026-12-30T22:59:10.799397+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9953,8 +9953,8 @@
       "pages": 1,
       "newest_id": 66064,
       "gap_detected": false,
-      "checked_at": "2026-12-30T17:37:42.445202+00:00",
-      "last_success": "2026-12-30T17:37:42.445202+00:00"
+      "checked_at": "2026-12-30T22:59:10.799397+00:00",
+      "last_success": "2026-12-30T22:59:10.799397+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9962,8 +9962,8 @@
       "pages": 1,
       "newest_id": 14131,
       "gap_detected": false,
-      "checked_at": "2026-12-30T17:37:42.445202+00:00",
-      "last_success": "2026-12-30T17:37:42.445202+00:00"
+      "checked_at": "2026-12-30T22:59:10.799397+00:00",
+      "last_success": "2026-12-30T22:59:10.799397+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9971,18 +9971,18 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-30T17:37:42.445202+00:00",
+      "checked_at": "2026-12-30T22:59:10.799397+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2026-12-30",
-    "requests_today": 3,
+    "requests_today": 4,
     "cooldown_until": null,
-    "last_success": "2026-12-30T17:37:42.445202+00:00",
-    "last_attempt": "2026-12-30T17:37:42.445202+00:00",
+    "last_success": "2026-12-30T22:59:10.799397+00:00",
+    "last_attempt": "2026-12-30T22:59:10.799397+00:00",
     "last_error": null,
-    "pending": 128,
+    "pending": 120,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
@@ -10644,7 +10644,18 @@
       "symbol_candidate": "PHARMA",
       "stop_loss": 180.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-30T09:59:01.817888+00:00"
+      "observed_at": "2026-12-30T09:59:01.817888+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "UJIN PHARMA",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 180.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T22:59:10.799397+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -10745,7 +10756,18 @@
       "symbol_candidate": "PHARMA",
       "stop_loss": 180.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-30T09:59:01.817888+00:00"
+      "observed_at": "2026-12-30T09:59:01.817888+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "UJIN PHARMA",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 180.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T22:59:10.799397+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -11033,7 +11055,18 @@
       "symbol_candidate": "PAYTM",
       "stop_loss": 1600.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-30T09:59:01.817888+00:00"
+      "observed_at": "2026-12-30T09:59:01.817888+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "PAYTM",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 1600.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T22:59:10.799397+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -11068,7 +11101,18 @@
       "symbol_candidate": "GLAND",
       "stop_loss": 3200.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-30T09:59:01.817888+00:00"
+      "observed_at": "2026-12-30T09:59:01.817888+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "GLAND PHARMA",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 3200.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T22:59:10.799397+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -16454,7 +16498,18 @@
       "version": "3348e36d1e0e2474",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "NSE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T22:59:10.799397+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -16465,7 +16520,18 @@
       "version": "039e678831c13670",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "SAHAJANAND MEDICAL TECHNOLOGIES LIMITED",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T22:59:10.799397+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -16476,7 +16542,18 @@
       "version": "f2b3af0cf9e668f5",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "ASTRA MICROWAVE PRODUCTS LIMITED",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T22:59:10.799397+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -16487,7 +16564,18 @@
       "version": "faa26b983ed33a00",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "GUJARAT VICTORY FORGIBGS LIMITED",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T22:59:10.799397+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
