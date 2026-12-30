@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T22:10:29.966990+00:00",
+  "updated_at": "2026-12-30T02:48:36.661485+00:00",
   "catalog": {
     "state": "ok",
-    "fetched_at": "2026-12-29T00:47:02.953299+00:00",
+    "fetched_at": "2026-12-30T02:48:36.661485+00:00",
     "source": "NSE EQUITY_L.csv EQ series",
     "stocks": [
       {
@@ -5519,6 +5519,10 @@
         "name": "Megastar Foods Limited"
       },
       {
+        "sym": "MEHTAHITEC",
+        "name": "Mehta Hitech Industries Limited"
+      },
+      {
         "sym": "MEIL",
         "name": "Mangal Electrical Industries Limited"
       },
@@ -7655,6 +7659,10 @@
         "name": "Som Distilleries & Breweries Limited"
       },
       {
+        "sym": "SDE",
+        "name": "Sagar Defence Engineering Limited"
+      },
+      {
         "sym": "SEAMECLTD",
         "name": "Seamec Limited"
       },
@@ -8483,6 +8491,10 @@
         "name": "Suprajit Engineering Limited"
       },
       {
+        "sym": "SUPREET",
+        "name": "Supreet Chemicals Limited"
+      },
+      {
         "sym": "SUPREME",
         "name": "Supreme Holdings & Hospitality (India) Limited"
       },
@@ -8739,7 +8751,7 @@
         "name": "Transport Corporation of India Limited"
       },
       {
-        "sym": "TCIEXP",
+        "sym": "TCIEXG",
         "name": "TCI Express Limited"
       },
       {
@@ -9894,10 +9906,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138811,
+      "newest_id": 138812,
       "gap_detected": false,
-      "checked_at": "2026-12-29T22:10:29.966990+00:00",
-      "last_success": "2026-12-29T22:10:29.966990+00:00"
+      "checked_at": "2026-12-30T02:48:36.661485+00:00",
+      "last_success": "2026-12-30T02:48:36.661485+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9905,17 +9917,17 @@
       "pages": 1,
       "newest_id": 18635,
       "gap_detected": false,
-      "checked_at": "2026-12-29T22:10:29.966990+00:00",
-      "last_success": "2026-12-29T22:10:29.966990+00:00"
+      "checked_at": "2026-12-30T02:48:36.661485+00:00",
+      "last_success": "2026-12-30T02:48:36.661485+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 45052,
+      "newest_id": 45054,
       "gap_detected": false,
-      "checked_at": "2026-12-29T22:10:29.966990+00:00",
-      "last_success": "2026-12-29T22:10:29.966990+00:00"
+      "checked_at": "2026-12-30T02:48:36.661485+00:00",
+      "last_success": "2026-12-30T02:48:36.661485+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9923,26 +9935,26 @@
       "pages": 1,
       "newest_id": 114230,
       "gap_detected": false,
-      "checked_at": "2026-12-29T22:10:29.966990+00:00",
-      "last_success": "2026-12-29T22:10:29.966990+00:00"
+      "checked_at": "2026-12-30T02:48:36.661485+00:00",
+      "last_success": "2026-12-30T02:48:36.661485+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 156149,
+      "newest_id": 156150,
       "gap_detected": false,
-      "checked_at": "2026-12-29T22:10:29.966990+00:00",
-      "last_success": "2026-12-29T22:10:29.966990+00:00"
+      "checked_at": "2026-12-30T02:48:36.661485+00:00",
+      "last_success": "2026-12-30T02:48:36.661485+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 66046,
+      "newest_id": 66047,
       "gap_detected": false,
-      "checked_at": "2026-12-29T22:10:29.966990+00:00",
-      "last_success": "2026-12-29T22:10:29.966990+00:00"
+      "checked_at": "2026-12-30T02:48:36.661485+00:00",
+      "last_success": "2026-12-30T02:48:36.661485+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9950,8 +9962,8 @@
       "pages": 1,
       "newest_id": 14116,
       "gap_detected": false,
-      "checked_at": "2026-12-29T22:10:29.966990+00:00",
-      "last_success": "2026-12-29T22:10:29.966990+00:00"
+      "checked_at": "2026-12-30T02:48:36.661485+00:00",
+      "last_success": "2026-12-30T02:48:36.661485+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9959,22 +9971,77 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-29T22:10:29.966990+00:00",
+      "checked_at": "2026-12-30T02:48:36.661485+00:00",
       "last_success": null
     }
   },
   "ai_status": {
-    "day_utc": "2026-12-29",
-    "requests_today": 4,
+    "day_utc": "2026-12-30",
+    "requests_today": 1,
     "cooldown_until": null,
-    "last_success": "2026-12-29T22:10:29.966990+00:00",
-    "last_attempt": "2026-12-29T22:10:29.966990+00:00",
+    "last_success": "2026-12-30T02:48:36.661485+00:00",
+    "last_attempt": "2026-12-30T02:48:36.661485+00:00",
     "last_error": null,
-    "pending": 107,
+    "pending": 102,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 45054,
+      "posted_at": "2026-12-30T02:46:55+00:00",
+      "excerpt": "📈 PRE-MARKET UPDATE 📅 30 DECEMBER 2026 🔔 GIFT NIFTY 25,444 | +66 Points | +0.25% GIFT Nifty में तेजी के चलते आज Sensex और Nifty की शुरुआत हल्की बढ़त के साथ होने के संकेत हैं। 🌍 GLOBAL MARKET CUES 🔴 MSCI Asia-Pacific: -0.55% 🔴 Nikkei 225: -0.23% 🔴 KOSPI: -1.30% 🇺🇸 US MARKET 🔴 Nasdaq: -0.61% 🔴 S&P 500: -0.34% 🔴 Dow Jones: -0.05% 🛢 CRUDE OIL UPDATE 🟢 Brent Crude: $88.57/barrel (-0.90%) 🟢 WTI Crude: $78.48/barrel (-0.57%) 📊 PREVIOUS MARKET CLOSING 📅 29 DECEMBER 🔴 SENSEX: 82,182 (-337.10 | -0.40%) 🔴 NIFTY 50: 25,274.90 (-115.80 | -0.50%) 🔎 MARKET FACTORS • AI सेक्टर को लेकर नई चिंताओं के कारण Asian Markets में कमजोरी देखने को मिली। • Crude Oil की कीमतों में गिरावट और FII की खरीदारी से भारतीय बाजा",
+      "has_media": false,
+      "version": "9d19e4bc98e9d12a",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-30T02:48:36.661485+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 45053,
+      "posted_at": "2026-12-30T02:39:56+00:00",
+      "excerpt": "🌅 Good Morning Friends 📊 FII - DII CASH ACTIVITY 📅 29 DECEMBER 2026 🔵 FII ACTIVITY 🟢 Cash Buy: ₹13,090 Cr 🔴 Cash Sell: ₹8,359 Cr ✅ Net Buy: +₹4,731 Cr 🟠 DII ACTIVITY 🟢 Cash Buy: ₹14,085 Cr 🔴 Cash Sell: ₹16,179 Cr ❌ Net Sell: -₹2,094 Cr 📌 FII ने बाजार में ₹4,731 Cr की Net Buying की, जबकि DII ने ₹2,094 Cr की Net Selling की। Source: Moneycontrol",
+      "has_media": false,
+      "version": "a5adec40b34884ad",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-30T02:48:36.661485+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 156150,
+      "posted_at": "2026-12-30T02:39:36+00:00",
+      "excerpt": "🙏 GOOD MORNING ALL 🌻 🌺 Have A Profitable Day today 🌹 NOTE: POSTS HERE ARE BASED ON MY RESEARCH AND ARE FOR EDUCATIONAL PURPOSES ONLY. We are not liable for any Profit or Loss. PLEASE CONSULT YOUR FINANCIAL ADVISOR BEFORE BUYING OR SELLING. THANKS! ✨ Few useful Abbreviations for new traders: SL: Stop Loss TGT: Target CMP: Current Market PRICE BTST: Buy Today Sell Tomorrow STBT: Sell Today Buy Tomorrow The profit/loss figures mentioned are indicative and based on assumptions. Futures: Single Lot OPTIONS: Single lot Index: 4-5lots",
+      "has_media": false,
+      "version": "c4f956dc1071b58d",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2026-12-30T02:48:36.661485+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66047,
+      "posted_at": "2026-12-30T02:36:48+00:00",
+      "excerpt": "Cyberattack rising every week one bank is affected & this is huge loss for banks - high withdrawal from Bank - low deposit in banks - High banking cybersecurity Maintenance cost - Low liquidity in banking Overall Profit margin & outlook of banks will…",
+      "has_media": false,
+      "version": "5a7d65cb5c3e88b0",
+      "category": "news",
+      "reason": "Possible company news; AI/name and original require verification.",
+      "observed_at": "2026-12-30T02:48:36.661485+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138812,
+      "posted_at": "2026-12-30T02:02:42+00:00",
+      "excerpt": "❇️ Register for Today's LIVE Market Session with StockPro Chief Mentor Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) [link] ❇️ 𝗗𝗜𝗦𝗖𝗨𝗦𝗦𝗜𝗢𝗡 𝗧𝗢𝗣𝗜𝗖𝗦- ⚜️ Early Morning Stock Market Discussions ⚜️ Early Morning Stock Selection Session ⚜️ LIVE QnA Regarding upcoming Master Trader Course? Timings: 10:00 AM -11:00 AM (Today) 📲 Register Now Via This Link [link]",
+      "has_media": true,
+      "version": "a2e04f2a38c1e509",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-30T02:48:36.661485+00:00"
+    },
     {
       "channel": "STOCKGAINERSS",
       "message_id": 156149,
@@ -10451,6 +10518,17 @@
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-29T16:00:02.606290+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66038,
+      "posted_at": "2026-12-29T07:58:22+00:00",
+      "excerpt": "Fresh stock technical view Indoborax 388 Possible upside 440-450 Support 350 It provides lithium oxide for Lithium battery 🔋 Govt pushing lithium battery",
+      "has_media": false,
+      "version": "565253753bd36867",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2026-12-30T02:48:36.661485+00:00"
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -11183,7 +11261,18 @@
       "symbol_candidate": "BOSCHLTD",
       "stop_loss": 2830.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-29T07:45:30.615100+00:00"
+      "observed_at": "2026-12-29T07:45:30.615100+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "BOSCHLTD",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 2830.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T02:48:36.661485+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -11218,7 +11307,18 @@
       "symbol_candidate": "BOSCHLTD",
       "stop_loss": 2830.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-29T07:45:30.615100+00:00"
+      "observed_at": "2026-12-29T07:45:30.615100+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "BOSCHLTD",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 2830.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T02:48:36.661485+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -11253,7 +11353,18 @@
       "symbol_candidate": "TECHNO",
       "stop_loss": 180.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-29T07:45:30.615100+00:00"
+      "observed_at": "2026-12-29T07:45:30.615100+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "TIME TECHNO",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 180.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T02:48:36.661485+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -11299,7 +11410,18 @@
       "symbol_candidate": "TECHNO",
       "stop_loss": 180.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-29T07:45:30.615100+00:00"
+      "observed_at": "2026-12-29T07:45:30.615100+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "TIME TECHNO",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 180.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T02:48:36.661485+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -16076,7 +16198,18 @@
       "version": "da361ab6dcd42b48",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-24T02:28:18.431559+00:00"
+      "observed_at": "2026-12-24T02:28:18.431559+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "NIFTY 50",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T02:48:36.661485+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -16087,7 +16220,18 @@
       "version": "049d4e1bfdac00c0",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-24T02:28:18.431559+00:00"
+      "observed_at": "2026-12-24T02:28:18.431559+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T02:48:36.661485+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -16340,7 +16484,18 @@
       "version": "67a5326c155885d2",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-23T16:54:54.353644+00:00"
+      "observed_at": "2026-12-23T16:54:54.353644+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T02:48:36.661485+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -16389,7 +16544,18 @@
       "entry_as_posted": 4299.0,
       "first_target": 4441.89,
       "stop_loss": 4228.0,
-      "observed_at": "2026-12-23T16:54:54.353644+00:00"
+      "observed_at": "2026-12-23T16:54:54.353644+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "call",
+        "side": "BUY",
+        "stock_text": "BSE",
+        "entry_as_posted": 4299.0,
+        "first_target": 4441.89,
+        "stop_loss": 4228.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2026-12-30T02:48:36.661485+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -31680,94 +31846,6 @@
       "excerpt": "BIG MOVES IN DEFENSE EXPECTED",
       "has_media": false,
       "version": "f488eaabb3313850",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155811,
-      "posted_at": "2026-12-16T03:44:30+00:00",
-      "excerpt": "Gap down opening",
-      "has_media": false,
-      "version": "34dd84b2962333a4",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113867,
-      "posted_at": "2026-12-16T03:44:22+00:00",
-      "excerpt": "FMCG STOCKS , POLYMER , CRUDE DERIVATIVE IN FOCUS",
-      "has_media": false,
-      "version": "4e1cc7382bc94bd8",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113866,
-      "posted_at": "2026-12-16T03:43:59+00:00",
-      "excerpt": "DIP IN CRUDE IS BIG POSITIVE FOR INDIAN MARKETS AND ALSO STRENGTH IN RUPEE",
-      "has_media": false,
-      "version": "c8b1a965682a7832",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00"
-    },
-    {
-      "channel": "motilaloswalofficial",
-      "message_id": 18608,
-      "posted_at": "2026-12-16T03:36:22+00:00",
-      "excerpt": "📊 Market Update – 16 December 2026 🔴 GIFT NIFTY GIFT Nifty was trading around 25,859, down approximately 34 points (-0.13%) at 7:00 AM, indicating a mildly negative opening for Indian markets. Asian markets are trading lower, following overnight weakness on Wall Street. Profit-booking and selling pressure in global equities are weighing on investor sentiment. Brent crude is trading around $83.61 per barrel, remaining relatively stable after recent declines. 🌍 Global Cues US markets ended sharply lower on Tuesday amid continued profit-booking and weakness in technology stocks. Nasdaq: -0.87% S&P 500: -1.30% Dow Jones: -1.62% 📈 Options Data & Key Levels Nifty 50 Support: 25,800 – 25,700 Resist",
-      "has_media": false,
-      "version": "ba9d8cc2b22b171c",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-20T07:03:04.663194+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65748,
-      "posted_at": "2026-12-16T03:28:05+00:00",
-      "excerpt": "🇮🇳 🇺🇸 India–US Trade Deal ✅ FIIs Buying Continues 📈 But the BIG question is… WHEN WILL PORTFOLIO STOCKS START RUNNING? 🚀 Don't miss to watch video otherwise you will get confused or frustrated in the market 💭 Check below 👇 [link]",
-      "has_media": false,
-      "version": "5fd5296f462528b2",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-16T05:16:10.105112+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-20T07:03:04.663194+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65747,
-      "posted_at": "2026-12-16T03:23:25+00:00",
-      "excerpt": "Gift nifty is indicating 150 points gap down opening because of global market fall. Nifty small support 25800 if sustained below then 25500 may come. Brent crude 83$. Dollar index near 106 negative for commodities & currency 💵 Fiis buying continues so…",
-      "has_media": false,
-      "version": "ee87077fd712b438",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-16T05:16:10.105112+00:00"
