@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T19:06:18.934773+00:00",
+  "updated_at": "2027-01-01T00:26:03.630505+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2026-12-31T03:38:45.627257+00:00",
@@ -9908,8 +9908,8 @@
       "pages": 1,
       "newest_id": 138891,
       "gap_detected": false,
-      "checked_at": "2026-12-31T19:06:18.934773+00:00",
-      "last_success": "2026-12-31T19:06:18.934773+00:00"
+      "checked_at": "2027-01-01T00:26:03.630505+00:00",
+      "last_success": "2027-01-01T00:26:03.630505+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9917,8 +9917,8 @@
       "pages": 1,
       "newest_id": 18638,
       "gap_detected": false,
-      "checked_at": "2026-12-31T19:06:18.934773+00:00",
-      "last_success": "2026-12-31T19:06:18.934773+00:00"
+      "checked_at": "2027-01-01T00:26:03.630505+00:00",
+      "last_success": "2027-01-01T00:26:03.630505+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9926,8 +9926,8 @@
       "pages": 1,
       "newest_id": 45094,
       "gap_detected": false,
-      "checked_at": "2026-12-31T19:06:18.934773+00:00",
-      "last_success": "2026-12-31T19:06:18.934773+00:00"
+      "checked_at": "2027-01-01T00:26:03.630505+00:00",
+      "last_success": "2027-01-01T00:26:03.630505+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9935,8 +9935,8 @@
       "pages": 1,
       "newest_id": 114277,
       "gap_detected": false,
-      "checked_at": "2026-12-31T19:06:18.934773+00:00",
-      "last_success": "2026-12-31T19:06:18.934773+00:00"
+      "checked_at": "2027-01-01T00:26:03.630505+00:00",
+      "last_success": "2027-01-01T00:26:03.630505+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9944,8 +9944,8 @@
       "pages": 1,
       "newest_id": 156221,
       "gap_detected": false,
-      "checked_at": "2026-12-31T19:06:18.934773+00:00",
-      "last_success": "2026-12-31T19:06:18.934773+00:00"
+      "checked_at": "2027-01-01T00:26:03.630505+00:00",
+      "last_success": "2027-01-01T00:26:03.630505+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
@@ -9953,17 +9953,17 @@
       "pages": 1,
       "newest_id": 66096,
       "gap_detected": false,
-      "checked_at": "2026-12-31T19:06:18.934773+00:00",
-      "last_success": "2026-12-31T19:06:18.934773+00:00"
+      "checked_at": "2027-01-01T00:26:03.630505+00:00",
+      "last_success": "2027-01-01T00:26:03.630505+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 14142,
+      "newest_id": 14143,
       "gap_detected": false,
-      "checked_at": "2026-12-31T19:06:18.934773+00:00",
-      "last_success": "2026-12-31T19:06:18.934773+00:00"
+      "checked_at": "2027-01-01T00:26:03.630505+00:00",
+      "last_success": "2027-01-01T00:26:03.630505+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9971,22 +9971,33 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2026-12-31T19:06:18.934773+00:00",
+      "checked_at": "2027-01-01T00:26:03.630505+00:00",
       "last_success": null
     }
   },
   "ai_status": {
-    "day_utc": "2026-12-31",
-    "requests_today": 3,
+    "day_utc": "2027-01-01",
+    "requests_today": 1,
     "cooldown_until": null,
-    "last_success": "2026-12-31T19:06:18.934773+00:00",
-    "last_attempt": "2026-12-31T19:06:18.934773+00:00",
+    "last_success": "2027-01-01T00:26:03.630505+00:00",
+    "last_attempt": "2027-01-01T00:26:03.630505+00:00",
     "last_error": null,
-    "pending": 131,
+    "pending": 123,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 14143,
+      "posted_at": "2026-12-31T19:31:41+00:00",
+      "excerpt": "✨ Happy New Year 2026 ✨ New year, new goals, new opportunities 📈 This year, we will continue to grow in the market with discipline, patience, and proper logic. Thank you for being a part of Stock Market Adviser family 🤝 Let’s make this year profitable and powerful 💰 🔥 — Stock Market Adviser",
+      "has_media": false,
+      "version": "e0956025a92ec9d1",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-01T00:26:03.630505+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 66096,
@@ -10275,7 +10286,18 @@
       "symbol_candidate": "MPIMANIPAL",
       "stop_loss": 280.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-31T11:40:20.902813+00:00"
+      "observed_at": "2026-12-31T11:40:20.902813+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "MANIPAL PAYMENT (MPIMANIPAL)",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 280.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T00:26:03.630505+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -10761,7 +10783,18 @@
       "symbol_candidate": "PHARMA",
       "stop_loss": 180.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-31T11:40:20.902813+00:00"
+      "observed_at": "2026-12-31T11:40:20.902813+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "UJIN PHARMA",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 180.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T00:26:03.630505+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -10884,7 +10917,18 @@
       "symbol_candidate": "IND",
       "stop_loss": 19700.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-31T11:40:20.902813+00:00"
+      "observed_at": "2026-12-31T11:40:20.902813+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "SOLAR IND",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 19700.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T00:26:03.630505+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -10897,7 +10941,18 @@
       "symbol_candidate": "FINANCE",
       "stop_loss": 1080.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2026-12-31T11:40:20.902813+00:00"
+      "observed_at": "2026-12-31T11:40:20.902813+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "BAJAJ FINANCE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 1080.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T00:26:03.630505+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -19062,7 +19117,18 @@
       "version": "9a689b5ff86094ce",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "GMDC",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T00:26:03.630505+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -19119,7 +19185,18 @@
       "version": "b193e06e9fe7fa4b",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "jubilant ingrevia",
+        "entry_as_posted": null,
+        "first_target": 680.0,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T00:26:03.630505+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -19222,7 +19299,18 @@
       "version": "52742ec70e61ebbe",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "ASTRAMICRA",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T00:26:03.630505+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -19380,7 +19468,18 @@
       "version": "4c27aa0bceae72bc",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-24T09:16:35.449577+00:00"
+      "observed_at": "2026-12-24T09:16:35.449577+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "jk paper",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T00:26:03.630505+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -31586,17 +31685,6 @@
       "excerpt": "bank nifty = since morning had been saying ......aaj ka ekka",
       "has_media": false,
       "version": "c05dd01f7426aa49",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-17T10:13:38.003993+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 113963,
-      "posted_at": "2026-12-17T06:35:10+00:00",
-      "excerpt": "NIFTY ANY TIME GREEN ??? SENSEX AND BANK NIFTY PUSHING UPWARDS",
-      "has_media": false,
-      "version": "62a1bdeb33f240b4",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-17T10:13:38.003993+00:00"
