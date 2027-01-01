@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T16:01:39.040583+00:00",
+  "updated_at": "2027-01-01T22:11:26.827085+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2027-01-01T07:34:20.998579+00:00",
@@ -9906,10 +9906,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138938,
+      "newest_id": 138939,
       "gap_detected": false,
-      "checked_at": "2027-01-01T16:01:39.040583+00:00",
-      "last_success": "2027-01-01T16:01:39.040583+00:00"
+      "checked_at": "2027-01-01T22:11:26.827085+00:00",
+      "last_success": "2027-01-01T22:11:26.827085+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9917,8 +9917,8 @@
       "pages": 1,
       "newest_id": 18638,
       "gap_detected": false,
-      "checked_at": "2027-01-01T16:01:39.040583+00:00",
-      "last_success": "2027-01-01T16:01:39.040583+00:00"
+      "checked_at": "2027-01-01T22:11:26.827085+00:00",
+      "last_success": "2027-01-01T22:11:26.827085+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
@@ -9926,8 +9926,8 @@
       "pages": 1,
       "newest_id": 45095,
       "gap_detected": false,
-      "checked_at": "2027-01-01T16:01:39.040583+00:00",
-      "last_success": "2027-01-01T16:01:39.040583+00:00"
+      "checked_at": "2027-01-01T22:11:26.827085+00:00",
+      "last_success": "2027-01-01T22:11:26.827085+00:00"
     },
     "Equiideas": {
       "state": "ok",
@@ -9935,26 +9935,26 @@
       "pages": 1,
       "newest_id": 114299,
       "gap_detected": false,
-      "checked_at": "2027-01-01T16:01:39.040583+00:00",
-      "last_success": "2027-01-01T16:01:39.040583+00:00"
+      "checked_at": "2027-01-01T22:11:26.827085+00:00",
+      "last_success": "2027-01-01T22:11:26.827085+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
-      "pages": 2,
-      "newest_id": 156303,
+      "pages": 1,
+      "newest_id": 156304,
       "gap_detected": false,
-      "checked_at": "2027-01-01T16:01:39.040583+00:00",
-      "last_success": "2027-01-01T16:01:39.040583+00:00"
+      "checked_at": "2027-01-01T22:11:26.827085+00:00",
+      "last_success": "2027-01-01T22:11:26.827085+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 66130,
+      "newest_id": 66133,
       "gap_detected": false,
-      "checked_at": "2027-01-01T16:01:39.040583+00:00",
-      "last_success": "2027-01-01T16:01:39.040583+00:00"
+      "checked_at": "2027-01-01T22:11:26.827085+00:00",
+      "last_success": "2027-01-01T22:11:26.827085+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
@@ -9962,8 +9962,8 @@
       "pages": 1,
       "newest_id": 14159,
       "gap_detected": false,
-      "checked_at": "2027-01-01T16:01:39.040583+00:00",
-      "last_success": "2027-01-01T16:01:39.040583+00:00"
+      "checked_at": "2027-01-01T22:11:26.827085+00:00",
+      "last_success": "2027-01-01T22:11:26.827085+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9971,22 +9971,55 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2027-01-01T16:01:39.040583+00:00",
+      "checked_at": "2027-01-01T22:11:26.827085+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2027-01-01",
-    "requests_today": 3,
+    "requests_today": 4,
     "cooldown_until": null,
-    "last_success": "2027-01-01T16:01:39.040583+00:00",
-    "last_attempt": "2027-01-01T16:01:39.040583+00:00",
+    "last_success": "2027-01-01T22:11:26.827085+00:00",
+    "last_attempt": "2027-01-01T22:11:26.827085+00:00",
     "last_error": null,
-    "pending": 165,
+    "pending": 157,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 156304,
+      "posted_at": "2027-01-01T19:58:00+00:00",
+      "excerpt": "Stock Gainers (SEBI REGISTERED) ⭐️ Live Analysis of 1st JAN 1. OPTION ANALYSIS CUPID 300CE 20 TO 20+ ONGC 220CE 2.8 TO made high 3.1 🔥 TD POWER SYSTEM 600CE 19 TO 26 🔥 DELHIVERY 420PE 10 TO 8.4 EICHER MOT 8800CE 255 TO 298 🔥 ATHER ENERGY 2400CE 22 TO made high 28 🔥 SENSEX 8280PE 830 TO made high 861 🔥 2.STOCK FUTURE & EQUITY CASH ANALYSIS FORCE MOT 28020 TO made high 28350 🔥 FIEM IND 2135 TO 2140 MCX 4050 TO made high 4023 🔥 URBON COMPANY 201 TO 215 🔥 MOTILAL OSWAL (FUT) 1396 TO 1388 RENTO MOTO 662 TO 660 🔥 CUPID 227.8 TO 215 🔥 Note: Those who are tracking our Live Analysis please read our disclaimer Focus On the Right Analysis FOR PRIME  MEMBERSHIP PING @SG005 ✔️",
+      "has_media": false,
+      "version": "f952f9ec4032dc4d",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-01T22:11:26.827085+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66133,
+      "posted_at": "2027-01-01T17:29:39+00:00",
+      "excerpt": "Samir Arora (Helios capital) believes India in a good spot for 2027",
+      "has_media": true,
+      "version": "1792a9ce8a962c13",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-01T22:11:26.827085+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66132,
+      "posted_at": "2027-01-01T17:00:35+00:00",
+      "excerpt": "🚨 DECEMBER AUTO SALES TODAY! Keep your eyes on the AUTO sector 👀 🚗",
+      "has_media": true,
+      "version": "dffaf65f00b8a768",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-01T22:11:26.827085+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 66130,
@@ -10921,7 +10954,18 @@
       "symbol_candidate": "BEML",
       "stop_loss": 2400.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2027-01-01T07:34:20.998579+00:00"
+      "observed_at": "2027-01-01T07:34:20.998579+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "BEML",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 2400.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T22:11:26.827085+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -11209,7 +11253,18 @@
       "symbol_candidate": "BEML",
       "stop_loss": 2400.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2027-01-01T07:34:20.998579+00:00"
+      "observed_at": "2027-01-01T07:34:20.998579+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "BEML",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 2400.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T22:11:26.827085+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -11266,7 +11321,18 @@
       "symbol_candidate": "EICHER",
       "stop_loss": 8000.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2027-01-01T07:34:20.998579+00:00"
+      "observed_at": "2027-01-01T07:34:20.998579+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "EICHER",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 8000.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T22:11:26.827085+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -11323,7 +11389,18 @@
       "symbol_candidate": "FINANCE",
       "stop_loss": 1080.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2027-01-01T07:34:20.998579+00:00"
+      "observed_at": "2027-01-01T07:34:20.998579+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "BAJAJ FINANCE",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 1080.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T22:11:26.827085+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -18151,7 +18228,18 @@
       "version": "bf06d0cf5f9197cf",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-28T06:04:42.910440+00:00"
+      "observed_at": "2026-12-28T06:04:42.910440+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "APAR ADVERTISERS",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T22:11:26.827085+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -18279,7 +18367,18 @@
       "entry_as_posted": 989.35,
       "first_target": 1072.05,
       "stop_loss": 948.0,
-      "observed_at": "2026-12-28T06:04:42.910440+00:00"
+      "observed_at": "2026-12-28T06:04:42.910440+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "call",
+        "side": "BUY",
+        "stock_text": "SHILPAMED",
+        "entry_as_posted": 989.35,
+        "first_target": 1072.05,
+        "stop_loss": 948.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T22:11:26.827085+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -19289,7 +19388,18 @@
       "version": "b42c47dbe460fbcb",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-26T19:05:37.075614+00:00"
+      "observed_at": "2026-12-26T19:05:37.075614+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T22:11:26.827085+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -19311,7 +19421,18 @@
       "version": "ac1967f3615bf1da",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-26T19:05:37.075614+00:00"
+      "observed_at": "2026-12-26T19:05:37.075614+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-01T22:11:26.827085+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -31200,39 +31321,6 @@
       "excerpt": "63880 bank nifty future .. needs to cross 63940/980 and then 64050 above 64080/120 can see more upward moves towards 64300",
       "has_media": false,
       "version": "8412d15149ee36e9",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44892,
-      "posted_at": "2026-12-18T05:39:42+00:00",
-      "excerpt": "📢 ANJALI LABTECH IPO – DAY 1 UPDATE 📅 18 December 2026 Surat-based Anjali Labtech IPO opened for subscription and received 25% subscription by 10:30 AM on Day 1. 🔹 Issue Size: ₹1,100 Cr 🔹 Price Band: ₹512–539 per share 🔹 Fresh Issue: ₹925 Cr 🔹 Offer for Sale: ₹175 Cr 📊 CATEGORY-WISE SUBSCRIPTION • Non-Institutional Investors: 49% • Retail Investors: 27% • Overall Subscription: 25% 🔹 IPO Opening: 18 December 2026 🔹 IPO Closing: 22 December 2026 🔹 Tentative Listing: 28 December 2026 🏢 ABOUT THE COMPANY Anjali Labtech operates in the lab-grown diamond industry and manufactures MPCVD machines used in lab-grown diamond production. 🔹 Anchor Funding: ₹330 Cr 🔹 Anchor Investors: 35 investors, includ",
-      "has_media": false,
-      "version": "153f2dc3580689dc",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 114008,
-      "posted_at": "2026-12-18T05:38:22+00:00",
-      "excerpt": "BIG REFORM BILL ON MONDAY = BANKING REFORM INCRESING FII LIMIT IN PSU BIG BLAST EXPECTED IN PSU BANKS",
-      "has_media": false,
-      "version": "4158f892b62c0007",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 114007,
-      "posted_at": "2026-12-18T05:37:34+00:00",
-      "excerpt": "Power stocks strong buying led by powergrid, ntpc",
-      "has_media": false,
-      "version": "5a4c6b94c1c33312",
       "category": "review",
       "reason": "Unclassified public post; manual review required.",
       "observed_at": "2026-12-18T11:15:17.514306+00:00"
