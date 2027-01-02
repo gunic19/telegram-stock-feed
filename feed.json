@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T09:40:14.462806+00:00",
+  "updated_at": "2027-01-02T16:40:29.506956+00:00",
   "catalog": {
     "state": "ok",
     "fetched_at": "2027-01-02T09:40:14.462806+00:00",
@@ -9906,10 +9906,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138948,
+      "newest_id": 138954,
       "gap_detected": false,
-      "checked_at": "2027-01-02T09:40:14.462806+00:00",
-      "last_success": "2027-01-02T09:40:14.462806+00:00"
+      "checked_at": "2027-01-02T16:40:29.506956+00:00",
+      "last_success": "2027-01-02T16:40:29.506956+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9917,26 +9917,26 @@
       "pages": 1,
       "newest_id": 18638,
       "gap_detected": false,
-      "checked_at": "2027-01-02T09:40:14.462806+00:00",
-      "last_success": "2027-01-02T09:40:14.462806+00:00"
+      "checked_at": "2027-01-02T16:40:29.506956+00:00",
+      "last_success": "2027-01-02T16:40:29.506956+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 45097,
+      "newest_id": 45099,
       "gap_detected": false,
-      "checked_at": "2027-01-02T09:40:14.462806+00:00",
-      "last_success": "2027-01-02T09:40:14.462806+00:00"
+      "checked_at": "2027-01-02T16:40:29.506956+00:00",
+      "last_success": "2027-01-02T16:40:29.506956+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 114302,
+      "newest_id": 114303,
       "gap_detected": false,
-      "checked_at": "2027-01-02T09:40:14.462806+00:00",
-      "last_success": "2027-01-02T09:40:14.462806+00:00"
+      "checked_at": "2027-01-02T16:40:29.506956+00:00",
+      "last_success": "2027-01-02T16:40:29.506956+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
@@ -9944,26 +9944,26 @@
       "pages": 1,
       "newest_id": 156306,
       "gap_detected": false,
-      "checked_at": "2027-01-02T09:40:14.462806+00:00",
-      "last_success": "2027-01-02T09:40:14.462806+00:00"
+      "checked_at": "2027-01-02T16:40:29.506956+00:00",
+      "last_success": "2027-01-02T16:40:29.506956+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 66144,
+      "newest_id": 66149,
       "gap_detected": false,
-      "checked_at": "2027-01-02T09:40:14.462806+00:00",
-      "last_success": "2027-01-02T09:40:14.462806+00:00"
+      "checked_at": "2027-01-02T16:40:29.506956+00:00",
+      "last_success": "2027-01-02T16:40:29.506956+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 14160,
+      "newest_id": 14164,
       "gap_detected": false,
-      "checked_at": "2027-01-02T09:40:14.462806+00:00",
-      "last_success": "2027-01-02T09:40:14.462806+00:00"
+      "checked_at": "2027-01-02T16:40:29.506956+00:00",
+      "last_success": "2027-01-02T16:40:29.506956+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9971,22 +9971,110 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2027-01-02T09:40:14.462806+00:00",
+      "checked_at": "2027-01-02T16:40:29.506956+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2027-01-02",
-    "requests_today": 2,
+    "requests_today": 3,
     "cooldown_until": null,
-    "last_success": "2027-01-02T09:40:14.462806+00:00",
-    "last_attempt": "2027-01-02T09:40:14.462806+00:00",
+    "last_success": "2027-01-02T16:40:29.506956+00:00",
+    "last_attempt": "2027-01-02T16:40:29.506956+00:00",
     "last_error": null,
-    "pending": 141,
+    "pending": 135,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66149,
+      "posted_at": "2027-01-02T15:04:03+00:00",
+      "excerpt": "US oil surges over 15% to nearly $93 in weekend trading What will happen in Brent crude... Would it open above 100$ ?",
+      "has_media": false,
+      "version": "ab03d88173742b0f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T16:40:29.506956+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66148,
+      "posted_at": "2027-01-02T14:56:27+00:00",
+      "excerpt": "JUST IN: 🇺🇸 🇮🇷 US President Donald Trump says Iran has no navy, no air force, no economy and no money. Trump regular joke 😁 😁",
+      "has_media": true,
+      "version": "705209711e6e3e3c",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T16:40:29.506956+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 14164,
+      "posted_at": "2027-01-02T14:19:19+00:00",
+      "excerpt": "US IRAN WAR Panic Hone ki Jarurat nahi hai, Kyuki Ye giravat me Good Stocks Buy karne ka moka milega down me ✅",
+      "has_media": false,
+      "version": "a68f321adfafdc98",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2027-01-02T16:40:29.506956+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114303,
+      "posted_at": "2027-01-02T13:38:56+00:00",
+      "excerpt": "Do not jump to buy or make position in commodities be it Gold / Silver / Oil they have already seen a bump up before war broke out .... so wait for the prices to stabilize then take a call",
+      "has_media": false,
+      "version": "aec3c45b18b4e5ea",
+      "category": "review",
+      "reason": "Ambiguous or update/news; verify original post.",
+      "observed_at": "2027-01-02T16:40:29.506956+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138951,
+      "posted_at": "2027-01-02T13:02:52+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2027-01-02T16:40:29.506956+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66147,
+      "posted_at": "2027-01-02T12:09:18+00:00",
+      "excerpt": "US and Israeli airstrikes on Iran escalate regional conflict.... WTI crude futures jumped nearly 8% in weekend trading. Waiting for IRAN retaliation on gulf energy infrastructure 👀",
+      "has_media": false,
+      "version": "70da892429cb372d",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T16:40:29.506956+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66146,
+      "posted_at": "2027-01-02T11:45:57+00:00",
+      "excerpt": "US and Israeli airstrikes on Iran escalate regional conflict.... WTI crude futures jumped nearly 8% in weekend trading. Waiting for IRAN retaliation on gulf energy infrastructure 👀",
+      "has_media": true,
+      "version": "3a7bf9dbfe920f5e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T16:40:29.506956+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66145,
+      "posted_at": "2027-01-02T11:40:49+00:00",
+      "excerpt": "IRAN’S QALIBAF ON X: WE WILL AVENGE THE BLOOD OF OUR BROTHERS",
+      "has_media": false,
+      "version": "60a739c6d16c5a30",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T16:40:29.506956+00:00"
+    },
     {
       "channel": "stockpro_online",
       "message_id": 138948,
@@ -10671,7 +10759,18 @@
       "symbol_candidate": "LTD",
       "stop_loss": 400.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2027-01-01T16:01:39.040583+00:00"
+      "observed_at": "2027-01-01T16:01:39.040583+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "EMAMI LTD",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 400.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T16:40:29.506956+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -10860,7 +10959,18 @@
       "symbol_candidate": "IND",
       "stop_loss": 19700.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2027-01-01T16:01:39.040583+00:00"
+      "observed_at": "2027-01-01T16:01:39.040583+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "SOLAR IND",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 19700.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T16:40:29.506956+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -10906,7 +11016,18 @@
       "symbol_candidate": "PHARMA",
       "stop_loss": 180.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2027-01-01T16:01:39.040583+00:00"
+      "observed_at": "2027-01-01T16:01:39.040583+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "UJIN PHARMA",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 180.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T16:40:29.506956+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -18110,7 +18231,18 @@
       "version": "ead7d59420ae019a",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-28T16:25:04.603906+00:00"
+      "observed_at": "2026-12-28T16:25:04.603906+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "news",
+        "side": "NONE",
+        "stock_text": "ACCORD TRANSFORMER & SWITCHGEAR LTD",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T16:40:29.506956+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -19432,7 +19564,18 @@
       "version": "10b65f956b8430d8",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-28T06:04:42.910440+00:00"
+      "observed_at": "2026-12-28T06:04:42.910440+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T16:40:29.506956+00:00"
+      }
     },
     {
       "channel": "GHANSHYAMTECH",
@@ -19454,7 +19597,18 @@
       "version": "6d47ad58afac29ae",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-28T06:04:42.910440+00:00"
+      "observed_at": "2026-12-28T06:04:42.910440+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T16:40:29.506956+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -19498,7 +19652,18 @@
       "version": "988d805af2ad8e8e",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-28T06:04:42.910440+00:00"
+      "observed_at": "2026-12-28T06:04:42.910440+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T16:40:29.506956+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -19531,7 +19696,18 @@
       "version": "c4f956dc1071b58d",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-28T06:04:42.910440+00:00"
+      "observed_at": "2026-12-28T06:04:42.910440+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T16:40:29.506956+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -31301,149 +31477,6 @@
         "stop_loss": null,
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-12-24T16:38:28.201969+00:00"
-      }
-    },
-    {
-      "channel": "stockmarketadviser91",
-      "message_id": 13992,
-      "posted_at": "2026-12-18T07:15:33+00:00",
-      "excerpt": "ADANI ENERGY SOLUTIONS LTD – SUBSIDIARY EXECUTES 2500 MW POWER PURCHASE AGREEMENT ⚡ Powerpulse Trading Solutions Limited (PTSL), a wholly owned subsidiary of the company, has executed a Power Purchase Agreement with West Bengal State Electricity Distribution Co. Limited (WBSEDCL). • Capacity: 2500 MW (including Greenshoe option of 750 MW) RE RTC power • Client: West Bengal State Electricity Distribution Co. Limited (WBSEDCL) • Tenure: 25 years from Scheduled Commencement Date of Supply",
-      "has_media": false,
-      "version": "bb3c4dbc45f2c9c5",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 138413,
-      "posted_at": "2026-12-18T07:10:23+00:00",
-      "excerpt": "BSE LIMITED ✅ 𝟏𝟓/𝟏𝟎/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟑𝟒𝟒𝟔 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟒𝟐𝟔𝟑.𝟖 aligning with the technical study discussed 📊 A classic example of how technical levels and price action can provide insights for learning purposes only 🎥 Watch the full analysis: [link] 📌 This is not investment advice. Please consult a SEBI-registered advisor before making decisions",
-      "has_media": false,
-      "version": "3814605f96ed8034",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "BSE LIMITED",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-24T21:40:37.770065+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44898,
-      "posted_at": "2026-12-18T07:05:29+00:00",
-      "excerpt": "🏦 PSU BANK STOCKS RALLY UP TO 3.5% 📅 18 December 2026 PSU bank stocks rallied after reports that the government is planning to introduce a Bill in the next Parliament session to increase the FDI limit in public sector banks from 20% to 49%. 📈 STOCK-WISE PERFORMANCE 🔹 Bank of India: +3.5% (₹170.50) 🔹 Union Bank of India: +2.7% 🔹 Punjab National Bank: +2.7% 🔹 Indian Bank: +2% to +2.5% 🔹 Canara Bank: +2% to +2.5% 🔹 Bank of Baroda: +2% to +2.5% 🔹 SBI: +1.5% (₹1,099.40) 🔹 Central Bank of India: +1.5% 📊 SECTOR PERFORMANCE 🔹 Nifty PSU Bank Index: +2.1% at 9,479 🔹 Nifty Private Bank Index: +0.06% 🔹 Nifty Bank: +0.5% 📌 KEY DEVELOPMENT The proposed Banking Governance Reform Bill 2026 may also include ",
-      "has_media": false,
-      "version": "2a5fa17acc396369",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "stockpro_online",
-      "message_id": 138412,
-      "posted_at": "2026-12-18T07:04:58+00:00",
-      "excerpt": "SFC ENVIRONMENTAL TECHNOLOGIES LTD ✅ 𝟏𝟕/𝟏𝟐/𝟐𝟎𝟐𝟔,we shared an educational chart analysis highlighting a key level around 𝟏𝟔𝟖 ✅ 𝗧𝗼𝗱𝗮𝘆, 𝘁𝗵𝗲 𝘀𝘁𝗼𝗰𝗸 𝘁𝗼𝘂𝗰𝗵𝗲𝗱 𝗮 𝗵𝗶𝗴𝗵 𝗼𝗳 ₹𝟏𝟕𝟑 aligning with the technical study discussed 📊 A classic example of how technical levels and price action can provide insights for learning purposes only 🎥 Watch the full analysis: [link] 📌 This is not investment advice. Please consult a SEBI-registered advisor before making decisions",
-      "has_media": false,
-      "version": "bf4ea06c5e7e631a",
-      "category": "watch",
-      "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "SFC ENVIRONMENTAL TECHNOLOGIES LTD",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-24T21:40:37.770065+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44897,
-      "posted_at": "2026-12-18T06:58:49+00:00",
-      "excerpt": "📢 KEC INTERNATIONAL SECURES ₹2,135 Cr ORDERS 📅 18 December 2026 KEC International shares rallied up to 3% to ₹305.80 after securing new orders worth ₹2,135 Cr across multiple business segments. 🔹 TOTAL ORDER WINS: ₹2,135 Cr 📊 SEGMENT-WISE DEVELOPMENTS 1️⃣ TRANSMISSION & DISTRIBUTION • Orders across East Asia Pacific, Middle East and Americas. • 500 kV transmission line project in Thailand. • 220 kV transmission lines in UAE. • Supply of towers, hardware and poles in the Americas. 2️⃣ CABLES & CONDUCTORS • Multiple orders secured in domestic and international markets. 3️⃣ CIVIL BUSINESS • Secured an order in India's Metals & Mining segment from a leading Indian conglomerate. 📈 ORDER INTAKE UP",
-      "has_media": false,
-      "version": "8cfc55a9da439c43",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "KEC INTERNATIONAL",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-24T21:40:37.770065+00:00"
-      }
-    },
-    {
-      "channel": "eagleeyesmarketanalysis",
-      "message_id": 65846,
-      "posted_at": "2026-12-18T06:55:58+00:00",
-      "excerpt": "Marksans pharma is giving strong reversal 👀",
-      "has_media": false,
-      "version": "e1e64bb893828f8b",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155915,
-      "posted_at": "2026-12-18T06:42:08+00:00",
-      "excerpt": "CIPLA BREAKOUT",
-      "has_media": true,
-      "version": "8064529c0276d330",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "CIPLA",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-24T21:40:37.770065+00:00"
-      }
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44896,
-      "posted_at": "2026-12-18T06:41:47+00:00",
-      "excerpt": "🚀 NSE SHARES HIT FRESH RECORD HIGH 📅 18 December 2026 National Stock Exchange (NSE) shares rose 5% to a fresh record high of ₹2,749 on BSE, extending their winning streak to nine consecutive sessions. 🔹 Record High: ₹2,749 🔹 Gain in 9 Sessions: Over 15% 🔹 Gain Over Issue Price: 54% 🔹 Issue Price: ₹1,785 🔹 Market Capitalisation: ₹6.67 Lakh Cr 📊 Q2 FY27 PERFORMANCE • Net Profit: ₹2,578 Cr (+23% YoY) • Transaction Charge Revenue: ₹3,035 Cr (+9% YoY) • Total Income: ₹4,554 Cr (+9% YoY) 📌 NSE shares have gained around 68% from their reported low of ₹1,640.25. Higher trading activity and improved financial performance are among the factors highlighted in the report. Source: Economic Times",
-      "has_media": false,
-      "version": "91e48290f61b9646",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "news",
-        "side": "NONE",
-        "stock_text": "National Stock Exchange",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-25T01:56:35.549092+00:00"
       }
     }
   ]
