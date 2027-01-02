@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T02:45:08.715913+00:00",
+  "updated_at": "2027-01-02T09:40:14.462806+00:00",
   "catalog": {
     "state": "ok",
-    "fetched_at": "2027-01-01T07:34:20.998579+00:00",
+    "fetched_at": "2027-01-02T09:40:14.462806+00:00",
     "source": "NSE EQUITY_L.csv EQ series",
     "stocks": [
       {
@@ -9906,10 +9906,10 @@
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 138939,
+      "newest_id": 138948,
       "gap_detected": false,
-      "checked_at": "2027-01-02T02:45:08.715913+00:00",
-      "last_success": "2027-01-02T02:45:08.715913+00:00"
+      "checked_at": "2027-01-02T09:40:14.462806+00:00",
+      "last_success": "2027-01-02T09:40:14.462806+00:00"
     },
     "motilaloswalofficial": {
       "state": "ok",
@@ -9917,53 +9917,53 @@
       "pages": 1,
       "newest_id": 18638,
       "gap_detected": false,
-      "checked_at": "2027-01-02T02:45:08.715913+00:00",
-      "last_success": "2027-01-02T02:45:08.715913+00:00"
+      "checked_at": "2027-01-02T09:40:14.462806+00:00",
+      "last_success": "2027-01-02T09:40:14.462806+00:00"
     },
     "GHANSHYAMTECH": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 45095,
+      "newest_id": 45097,
       "gap_detected": false,
-      "checked_at": "2027-01-02T02:45:08.715913+00:00",
-      "last_success": "2027-01-02T02:45:08.715913+00:00"
+      "checked_at": "2027-01-02T09:40:14.462806+00:00",
+      "last_success": "2027-01-02T09:40:14.462806+00:00"
     },
     "Equiideas": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 114301,
+      "newest_id": 114302,
       "gap_detected": false,
-      "checked_at": "2027-01-02T02:45:08.715913+00:00",
-      "last_success": "2027-01-02T02:45:08.715913+00:00"
+      "checked_at": "2027-01-02T09:40:14.462806+00:00",
+      "last_success": "2027-01-02T09:40:14.462806+00:00"
     },
     "STOCKGAINERSS": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 156304,
+      "newest_id": 156306,
       "gap_detected": false,
-      "checked_at": "2027-01-02T02:45:08.715913+00:00",
-      "last_success": "2027-01-02T02:45:08.715913+00:00"
+      "checked_at": "2027-01-02T09:40:14.462806+00:00",
+      "last_success": "2027-01-02T09:40:14.462806+00:00"
     },
     "eagleeyesmarketanalysis": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 66136,
+      "newest_id": 66144,
       "gap_detected": false,
-      "checked_at": "2027-01-02T02:45:08.715913+00:00",
-      "last_success": "2027-01-02T02:45:08.715913+00:00"
+      "checked_at": "2027-01-02T09:40:14.462806+00:00",
+      "last_success": "2027-01-02T09:40:14.462806+00:00"
     },
     "stockmarketadviser91": {
       "state": "ok",
       "message": "Latest public preview checked",
       "pages": 1,
-      "newest_id": 14159,
+      "newest_id": 14160,
       "gap_detected": false,
-      "checked_at": "2027-01-02T02:45:08.715913+00:00",
-      "last_success": "2027-01-02T02:45:08.715913+00:00"
+      "checked_at": "2027-01-02T09:40:14.462806+00:00",
+      "last_success": "2027-01-02T09:40:14.462806+00:00"
     },
     "stockboxtradinggg": {
       "state": "error",
@@ -9971,22 +9971,198 @@
       "pages": 1,
       "newest_id": 0,
       "gap_detected": true,
-      "checked_at": "2027-01-02T02:45:08.715913+00:00",
+      "checked_at": "2027-01-02T09:40:14.462806+00:00",
       "last_success": null
     }
   },
   "ai_status": {
     "day_utc": "2027-01-02",
-    "requests_today": 1,
+    "requests_today": 2,
     "cooldown_until": null,
-    "last_success": "2027-01-02T02:45:08.715913+00:00",
-    "last_attempt": "2027-01-02T02:45:08.715913+00:00",
+    "last_success": "2027-01-02T09:40:14.462806+00:00",
+    "last_attempt": "2027-01-02T09:40:14.462806+00:00",
     "last_error": null,
-    "pending": 149,
+    "pending": 141,
     "status": "ok",
     "message": "AI processed 8/8 shortlisted posts; outputs unverified."
   },
   "events": [
+    {
+      "channel": "stockpro_online",
+      "message_id": 138948,
+      "posted_at": "2027-01-02T09:37:37+00:00",
+      "excerpt": "Register for Sunday's FREE LIVE Learning Session with StockPro Mentors Dr. Seema Jain- PhD IIT Delhi (SEBI Registered Research Analyst) 📈 [link] Topics- Let Your Existing Portfolio Work for You – Generate a Monthly Income Stream! 💰 Date: 3rd January 2027 Timings: 1:00 PM -2:00 PM (Sunday) Register now to avoid missing out—Sunday’s class has limited seats ⏳ [link]",
+      "has_media": true,
+      "version": "6c95b6e97b46bdd4",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138946,
+      "posted_at": "2027-01-02T09:00:05+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66144,
+      "posted_at": "2027-01-02T08:09:50+00:00",
+      "excerpt": "US SUSPENDS HORMUZ TRANSIT SUPPORT AS IRAN CONFLICT REIGNITES",
+      "has_media": false,
+      "version": "4e8e3c22d220b2b0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66143,
+      "posted_at": "2027-01-02T07:53:08+00:00",
+      "excerpt": "BIG BREAKING: 🇺🇸 🇮🇱 🇮🇷 US and Israel officially launch strikes on Iran in attempt to assassinate Iranian leadership. 🇺🇸 🇮🇱 🇮🇷 US and Israel launch large-scale attack on Iran with explosions heard throughout: • Ilam • Qazvin • Tehran • Isfahan • Marivan • Mashhad",
+      "has_media": false,
+      "version": "e43ea61f5b29f019",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66142,
+      "posted_at": "2027-01-02T07:12:33+00:00",
+      "excerpt": "🚨 PM MODI TO CHAIR HIGH-LEVEL SECURITY MEETING OVER IRAN CONFLICT! PM Narendra Modi will chair the Cabinet Committee on Security (CCS) meeting to assess the escalating US-Israel-Iran conflict and its implications for India. Key concerns include the safety of Indians abroad, energy security, regional stability and potential economic disruptions.",
+      "has_media": false,
+      "version": "fbfcb08e165f533f",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66141,
+      "posted_at": "2027-01-02T06:31:36+00:00",
+      "excerpt": "JUST IN: 🇮🇷 🇺🇸 🇮🇱 Iran's IRGC says it will teach the US and Israel a lesson they won't forget for years. \"The aggressor enemy chose to start this war, but by the grace of God, when and how it ends will be up to your brave sons.\" Now focus on crude prices if…",
+      "has_media": true,
+      "version": "b7d6fbb2653179c1",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "Equiideas",
+      "message_id": 114302,
+      "posted_at": "2027-01-02T06:31:26+00:00",
+      "excerpt": "Friday morning commentary 01.01.2027 🙏",
+      "has_media": true,
+      "version": "ba44e245cfc48502",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "stockmarketadviser91",
+      "message_id": 14160,
+      "posted_at": "2027-01-02T05:42:21+00:00",
+      "excerpt": "BIG BREAKING WEST ASIA WAR US & ISRAEL CARRY OUT MASSIVE STRIKES ON IRAN Trump says US forces used missiles, aircraft and drones in the latest strikes on Iran US Central Command says operations against Iran's IRGC are underway; urges civilians to stay indoors Israel targeted Iran's Supreme Leader Ayatollah Mojtaba Khamenei in Mashhad, Fox News reports; fate remains unclear Iran fires missiles towards Israel; IRGC says it also targeted fuel depots at US air bases in the UAE and Qatar Hundreds of US and Israeli warplanes involved; operation could last several days, a senior US official tells Fox News",
+      "has_media": false,
+      "version": "51c4ab183ed7463e",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 45097,
+      "posted_at": "2027-01-02T04:10:55+00:00",
+      "excerpt": "21 दिन, 21 चुनौतियां | DAY 1 – क्या आपमें Trader बनने का Discipline है? [link]",
+      "has_media": false,
+      "version": "9ac45371ece1f7d5",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66140,
+      "posted_at": "2027-01-02T03:53:24+00:00",
+      "excerpt": "Brent crude 5% up but the market recovered.. something fishy 👀 Market was near support that's why small bounce seen after brutal selling as told in the morning.",
+      "has_media": false,
+      "version": "251c56978929c244",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66139,
+      "posted_at": "2027-01-02T03:48:56+00:00",
+      "excerpt": "JUST IN: 🇺🇸 🇮🇱 🇮🇷 US and Israel targeted the head of Iran's IRGC Ahmad Vahidi. He is said to be the \"mastermind behind Iran's attacks on ships in the Strait of Hormuz and ballistic missile strikes on Israel.",
+      "has_media": false,
+      "version": "c7004a400de93300",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66138,
+      "posted_at": "2027-01-02T03:48:33+00:00",
+      "excerpt": "BIG BREAKING: 🇺🇸 🇮🇱 🇮🇷 US and Israel officially launch strikes on Iran in attempt to assassinate Iranian leadership. 🇺🇸 🇮🇱 🇮🇷 US and Israel launch large-scale attack on Iran with explosions heard throughout: • Ilam • Qazvin • Tehran • Isfahan • Marivan • Mashhad",
+      "has_media": false,
+      "version": "e43ea61f5b29f019",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "GHANSHYAMTECH",
+      "message_id": 45096,
+      "posted_at": "2027-01-02T03:44:30+00:00",
+      "excerpt": "USA vs IRAN: क्या MARKET में फिर से तबाही आने वाली है? | Stock Market Analysis [link]",
+      "has_media": false,
+      "version": "761dfc6b38fb6fd0",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "eagleeyesmarketanalysis",
+      "message_id": 66137,
+      "posted_at": "2027-01-02T03:21:28+00:00",
+      "excerpt": "JUST IN: 🇺🇸 🇮🇱 🇮🇷 US and Israel targeted the head of Iran's IRGC Ahmad Vahidi. He is said to be the \"mastermind behind Iran's attacks on ships in the Strait of Hormuz and ballistic missile strikes on Israel.",
+      "has_media": false,
+      "version": "c7004a400de93300",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "STOCKGAINERSS",
+      "message_id": 156306,
+      "posted_at": "2027-01-02T03:13:03+00:00",
+      "excerpt": "CRUDE OIL 6% up Highly Negative for Indian Stock Market",
+      "has_media": false,
+      "version": "1e1ed4d5f7db6797",
+      "category": "review",
+      "reason": "Unclassified public post; manual review required.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
+    {
+      "channel": "stockpro_online",
+      "message_id": 138940,
+      "posted_at": "2027-01-02T03:05:43+00:00",
+      "excerpt": "",
+      "has_media": true,
+      "version": "e85145a2aa024eec",
+      "category": "review",
+      "reason": "Media or no readable text; open the original post.",
+      "observed_at": "2027-01-02T09:40:14.462806+00:00"
+    },
     {
       "channel": "eagleeyesmarketanalysis",
       "message_id": 66136,
@@ -10471,7 +10647,18 @@
       "symbol_candidate": "TRENT",
       "stop_loss": 3332.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2027-01-01T16:01:39.040583+00:00"
+      "observed_at": "2027-01-01T16:01:39.040583+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "TRENT",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 3332.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T09:40:14.462806+00:00"
+      }
     },
     {
       "channel": "stockpro_online",
@@ -11652,7 +11839,18 @@
       "symbol_candidate": "BEML",
       "stop_loss": 2400.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2027-01-01T07:34:20.998579+00:00"
+      "observed_at": "2027-01-01T07:34:20.998579+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "BEML",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 2400.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T09:40:14.462806+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -11687,7 +11885,18 @@
       "symbol_candidate": "EICHER",
       "stop_loss": 8000.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2027-01-01T07:34:20.998579+00:00"
+      "observed_at": "2027-01-01T07:34:20.998579+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "EICHER",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 8000.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T09:40:14.462806+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -11821,7 +12030,18 @@
       "symbol_candidate": "IND",
       "stop_loss": 19700.0,
       "reason": "Conditional looks-good-above setup; exact NSE symbol and AI assessment require verification.",
-      "observed_at": "2027-01-01T07:34:20.998579+00:00"
+      "observed_at": "2027-01-01T07:34:20.998579+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "SOLAR IND",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": 19700.0,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T09:40:14.462806+00:00"
+      }
     },
     {
       "channel": "STOCKGAINERSS",
@@ -18992,7 +19212,18 @@
       "version": "bd19a0c9a62798d6",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-28T06:04:42.910440+00:00"
+      "observed_at": "2026-12-28T06:04:42.910440+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "DRREDDY",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T09:40:14.462806+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -19047,7 +19278,18 @@
       "version": "374f01dafc832c39",
       "category": "watch",
       "reason": "Watch wording detected; confirm symbol and context.",
-      "observed_at": "2026-12-28T06:04:42.910440+00:00"
+      "observed_at": "2026-12-28T06:04:42.910440+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "noise",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T09:40:14.462806+00:00"
+      }
     },
     {
       "channel": "Equiideas",
@@ -19069,7 +19311,18 @@
       "version": "190ec6f10e26cec8",
       "category": "review",
       "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-28T06:04:42.910440+00:00"
+      "observed_at": "2026-12-28T06:04:42.910440+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "watch",
+        "side": "NONE",
+        "stock_text": "OYO",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T09:40:14.462806+00:00"
+      }
     },
     {
       "channel": "eagleeyesmarketanalysis",
@@ -19146,7 +19399,18 @@
       "version": "a6011167391479d8",
       "category": "news",
       "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-28T06:04:42.910440+00:00"
+      "observed_at": "2026-12-28T06:04:42.910440+00:00",
+      "ai_attempts": 1,
+      "ai": {
+        "kind": "review",
+        "side": "NONE",
+        "stock_text": "",
+        "entry_as_posted": null,
+        "first_target": null,
+        "stop_loss": null,
+        "model": "gemini-3.1-flash-lite",
+        "processed_at": "2027-01-02T09:40:14.462806+00:00"
+      }
     },
     {
       "channel": "stockmarketadviser91",
@@ -31181,237 +31445,6 @@
         "model": "gemini-3.1-flash-lite",
         "processed_at": "2026-12-25T01:56:35.549092+00:00"
       }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155914,
-      "posted_at": "2026-12-18T06:36:47+00:00",
-      "excerpt": "ping @SG005 TO JOIN",
-      "has_media": false,
-      "version": "d7472fe3a8bcd9d2",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155913,
-      "posted_at": "2026-12-18T06:36:39+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155912,
-      "posted_at": "2026-12-18T06:36:26+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155911,
-      "posted_at": "2026-12-18T06:35:56+00:00",
-      "excerpt": "",
-      "has_media": true,
-      "version": "e85145a2aa024eec",
-      "category": "review",
-      "reason": "Media or no readable text; open the original post.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 114019,
-      "posted_at": "2026-12-18T06:19:36+00:00",
-      "excerpt": "LIC HOUSING 578/82 CROSSED CAN SEE 588/94/600+ = POSITIONAL = NO FUTURE OR OPTION BUYING ADVISED",
-      "has_media": false,
-      "version": "501aa918534b11f6",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 114018,
-      "posted_at": "2026-12-18T06:16:31+00:00",
-      "excerpt": "EXCELLENT REVERSAL IN INDIGO AVIATION FROM LOWER LEVELS",
-      "has_media": false,
-      "version": "c507fd33ad6dae2e",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44895,
-      "posted_at": "2026-12-18T06:13:16+00:00",
-      "excerpt": "📉 SVATANTRA MICROFIN IPO SUBSCRIBED 63% 📅 18 December 2026 Ananya Birla-led Svatantra Microfin IPO received 63% subscription on the final day of bidding, with retail and NII participation remaining weak. 🔹 IPO Size: ₹2,115 Cr 🔹 Total Shares Offered: 14.28 Cr 🔹 Bids Received: 8.98 Cr shares 🔹 Anchor Investor Fundraising: ₹631 Cr 📊 CATEGORY-WISE SUBSCRIPTION • QIB: 1.42 times • Retail: 34% • NII: 24% • Overall: 63% 🔹 Major Anchor Investors: • SBI Mutual Fund • ICICI Prudential Mutual Fund • International Finance Corporation (IFC) 📌 Institutional demand supported the subscription, while retail and non-institutional participation remained below the offered quota. Note: Figures are based on NSE d",
-      "has_media": false,
-      "version": "70ed8c20e5e10042",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 114017,
-      "posted_at": "2026-12-18T06:11:59+00:00",
-      "excerpt": "MORE THE PUSH TOWARDS 25800/820 SPOT = MORE STRONGER THE SHORT COVERING",
-      "has_media": false,
-      "version": "ee716ef65091fb69",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "GHANSHYAMTECH",
-      "message_id": 44894,
-      "posted_at": "2026-12-18T06:10:56+00:00",
-      "excerpt": "📊 UJIN PHARMA IPO – DAY 2 UPDATE 📅 18 December 2026 Ujin Pharma IPO received 50% subscription by 11:00 AM on Day 2, with NII investors leading the demand. 🔹 Issue Size: ₹293 Cr 🔹 Price Band: ₹145–153 per share 🔹 Valuation: Approx. ₹1,172 Cr 🔹 IPO Closing Date: 21 December 2026 📊 CATEGORY-WISE SUBSCRIPTION • NII: 1.43 times • Retail: 27% • Overall: 50% 🔹 IPO Structure: • Fresh Issue: 1.18 Cr shares • Offer for Sale: 72.82 lakh shares 📌 NII investors are currently driving subscription demand, while retail participation remains relatively moderate. Note: Subscription figures are as of 11:00 AM on 18 December. Source: Moneycontrol",
-      "has_media": false,
-      "version": "0c3301c975054358",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155910,
-      "posted_at": "2026-12-18T06:00:59+00:00",
-      "excerpt": "Mankind Mankind 2840 ce only above 50 support 35 view 80 Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "5f4a6d8a19d79fa2",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "Mankind",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-25T01:56:35.549092+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 114016,
-      "posted_at": "2026-12-18T05:56:15+00:00",
-      "excerpt": "bpcl + ioc + ongc + hpcl + oil india = merger on cards",
-      "has_media": false,
-      "version": "27f16cf56b94c717",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-25T01:56:35.549092+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 114015,
-      "posted_at": "2026-12-18T05:55:45+00:00",
-      "excerpt": "ANOTHER BIG REFORM - IS MERGER OF OIL COMPANIES TO MAKE A LARGER BIG OIL COMPANY = SINGLE ENTITY",
-      "has_media": false,
-      "version": "d8e3a6d10d2d7a95",
-      "category": "news",
-      "reason": "Possible company news; AI/name and original require verification.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "noise",
-        "side": "NONE",
-        "stock_text": "",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-25T01:56:35.549092+00:00"
-      }
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155909,
-      "posted_at": "2026-12-18T05:55:25+00:00",
-      "excerpt": "ALKEM alkem cash above 5380 support 5300 view 5450 Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "9fe8e5d6fc1775f3",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "ALKEM",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-25T08:54:16.835424+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 114014,
-      "posted_at": "2026-12-18T05:53:04+00:00",
-      "excerpt": "BIG BANG REFORMS IN BUDGET EXPECTED = TO PUSH PRODUCTIVITY TO MEET DEMAND FROM TRADE DEAL = MARKET BUZZ",
-      "has_media": false,
-      "version": "d600e621f9553c90",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
-    },
-    {
-      "channel": "STOCKGAINERSS",
-      "message_id": 155908,
-      "posted_at": "2026-12-18T05:52:35+00:00",
-      "excerpt": "Mankind Mankind 2840 ce only above 50 support 35 view 80 Disclaimer :- Above calls are Not Buy or Sell Levels,These opinions are for educational purposes only, based on research. Consult your financial advisor before investing.",
-      "has_media": false,
-      "version": "5f4a6d8a19d79fa2",
-      "category": "review",
-      "reason": "Ambiguous or update/news; verify original post.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00",
-      "ai_attempts": 1,
-      "ai": {
-        "kind": "review",
-        "side": "NONE",
-        "stock_text": "Mankind",
-        "entry_as_posted": null,
-        "first_target": null,
-        "stop_loss": null,
-        "model": "gemini-3.1-flash-lite",
-        "processed_at": "2026-12-25T08:54:16.835424+00:00"
-      }
-    },
-    {
-      "channel": "Equiideas",
-      "message_id": 114013,
-      "posted_at": "2026-12-18T05:51:29+00:00",
-      "excerpt": "63880 bank nifty future .. needs to cross 63940/980 and then 64050 above 64080/120 can see more upward moves towards 64300",
-      "has_media": true,
-      "version": "fedbc2b6c023ac0c",
-      "category": "review",
-      "reason": "Unclassified public post; manual review required.",
-      "observed_at": "2026-12-18T11:15:17.514306+00:00"
     }
   ]
 }
